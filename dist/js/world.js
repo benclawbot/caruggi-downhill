@@ -1,3 +1,4 @@
+import {facadeFinish,skyline,roofTints} from './facade-palette.js';
 import {gardenMargins} from './hillside.js';
 import * as T from '../vendor/three.module.min.js';
 import {sampleCourse,length as courseLength,features,zones} from '../course.mjs';
@@ -6,8 +7,9 @@ import {atlasUV} from './materials.js';
 import {addLandmarks} from './landmarks.js';
 import {addStreetDetail,replacesStreetBlock} from './street-detail.js';
 import {addStreetBuilding} from './building-kit.js';
+import {addRampDetail,addCellDetail,hasDeck} from './surface-detail.js';
 export const CHUNK=40;
-const pal=[0xe3b497,0xe2c082,0xdba78d,0xd1bca2,0xcda478,0xdcb68a,0xe8d5b5,0xc49479,0xe2c3a1],roof=[0xdbaa8a,0xd8b6a4,0xce9784,0xebc4ac];
+const pal=skyline,roof=roofTints;
 export function qAt(s){let q=sampleCourse(clamp(s,0,courseLength));if(s>=0&&s<=courseLength)return q;let d=s-clamp(s,0,courseLength);return{...q,x:q.x+Math.sin(q.heading)*d,z:q.z-Math.cos(q.heading)*d,y:q.y+(s<0?0:q.grade*.15)*d}}
 const ca=(q)=>Math.cos(q.heading),sa=(q)=>Math.sin(q.heading);
 export function point(s,l=0,h=0,absolute=null){let q=qAt(s);return[q.x+ca(q)*l,absolute===null?q.y-l*Math.tan(clamp(q.bank||0,-.55,.55))+h:absolute,q.z+sa(q)*l]}
@@ -45,21 +47,25 @@ function tree(b,s,l,height,r){const q=qAt(s),back=Math.max(0,Math.abs(l)-q.width
  if(large){const R=[Math.cos(ang),0,Math.sin(ang)],F=[-R[2],0,R[0]],pt=(x,y,z)=>add(o,add(mul(R,x),add([0,y,0],mul(F,z))));const girth=height*(.018+r()*.007),lean=(r()-.5)*.39,h=.49+r()*.07;let O=pt(0,-.08,0),M=pt(lean*.46,height*.30,.09),C=pt(lean,height*h,-.10);b.cyl('wood',O,M,girth,girth*.8,0x756f5d,7);b.cyl('wood',M,C,girth*.8,girth*.55,0x7e7967,7);for(let j=0;j<4;j++){const a=j*2.4+s*.1,d=height*(.115+r()*.085);let A=pt(lean*.7,height*(h-.11+j*.046),-.04),B=pt(lean+Math.cos(a)*d*.5,height*(h+.055),Math.sin(a)*d*.48),Z=pt(lean+Math.cos(a)*d,height*(h+.235),Math.sin(a)*d);b.cyl('wood',A,B,girth*.41,girth*.24,0x7b7664,5);b.cyl('wood',B,Z,girth*.24,girth*.09,0x817b65,5)}u[1]+=(u[7]-u[1])*.32;u[3]=u[1];}
  const base=large?height*.33:0,crown=height-base;for(let j=0;j<(large?3:2);j++){const a=ang+j*(large?1.08:1.42),rr=[Math.cos(a)*w/2,0,Math.sin(a)*w/2],lean=[Math.sin(a)*w*.09,0,-Math.cos(a)*w*.09],O=add(o,[0,base+(large?.065*j:0),0]),p0=sub(O,rr),p1=add(O,rr);b.quad('foliage',p0,p1,add(add(p1,lean),[0,crown,0]),add(add(p0,lean),[0,crown,0]),color,u)}}
 function person(b,s,l,h,r,dir){let o=envPoint(s,l,.03),q=qAt(s),f=frame(s);let v=Math.floor(r()*8),rr=add(mul(f.long,.74*(1+(r()-.5)*.14)),mul(f.right,(r()-.5)*.34)),off=[0,h*1.05,0];const a=sub(o,rr),a1=add(o,rr);b.quad('crowd',a,a1,add(a1,off),add(a,off),0xffffff,atlasUV(v,4,2,.002))}
-function road(b,s0,s1){let s=s0;while(s<s1-.00001){let q=qAt(s+.0001),feature=q.feature,isStep=q.surface==='stairs',tread=feature?.tread||(q.zone==='nicolosio'?.57:.52),anchor=feature?.from??zones[q.zoneIndex].from,ix=Math.floor((s-anchor+1e-6)/tread),stepStart=anchor+ix*tread,stepEnd=stepStart+tread;let n=Math.min(isStep?stepEnd:s+1.75,s1);for(const f of features){for(const k of ['from','lip','gapTo','woodFrom','to'])if(Number.isFinite(f[k])&&f[k]>s+.00001&&f[k]<n-.00001)n=f[k]}for(const zone of zones)if(zone.from>s+.00001&&zone.from<n-.00001)n=zone.from;const actualNose=!isStep||Math.abs(n-stepEnd)<.0002||qAt(n+.001).surface!=='stairs';
+function road(b,s0,s1,detailBatch=b){let s=s0;while(s<s1-.00001){let q=qAt(s+.0001),feature=q.feature,isStep=q.surface==='stairs',tread=feature?.tread||(q.zone==='nicolosio'?.57:.52),anchor=feature?.from??zones[q.zoneIndex].from,ix=Math.floor((s-anchor+1e-6)/tread),stepStart=anchor+ix*tread,stepEnd=stepStart+tread;let n=Math.min(isStep?stepEnd:s+1.75,s1);for(const f of features){for(const k of ['from','lip','gapTo','woodFrom','to'])if(Number.isFinite(f[k])&&f[k]>s+.00001&&f[k]<n-.00001)n=f[k]}for(const zone of zones)if(zone.from>s+.00001&&zone.from<n-.00001)n=zone.from;const actualNose=!isStep||Math.abs(n-stepEnd)<.0002||qAt(n+.001).surface!=='stairs';
  let r=qAt(n),a=qAt(s),w0=a.width/2,w1=r.width/2;let key=(q.material||q.surface||'stone');if(q.surface==='stairs'&&key==='stairs')key='stair';if(key==='paving')key='cobble';if(key==='stone')key='flagstone';let c=key==='wood'?(q.feature?.id==='pratone-sharkfin'||q.feature?.type==='wallride'||q.feature?.id==='carbonara-sharkfin'?0x706b66:0xdbcaab):0xf4eeea;
  // Broad sight shadows and darker drainage channels are baked across the carriageway.
  const narrow=q.width<4.0,open=['garden','terrace','square','finish'].includes(q.theme);let strip=[-1,-.84,.25,.91,1],ambient=(l)=>open?.99:(.78+.21*(.5+.5*Math.sin(s*.055+q.x*.063))+((l+1)*.022));
  let pt=(t,l)=>point(t,l,0);for(let j=0;j<4;j++){let l0=strip[j],l1=strip[j+1],p0=pt(s,w0*l0),p1=pt(s,w0*l1),p2=pt(n,w1*l1),p3=pt(n,w1*l0),actualP2=p2,actualP3=p3;let uvRoad=[w0*l0,s,w0*l1,s,w1*l1,n,w1*l0,n];
  if(isStep){let ph=sampleCourse(Math.max(0,stepStart)),baseY=ph.y,bank=Math.tan(ph.bank);if(stepStart<0)baseY=q.y;const wear=l=>-.014*Math.pow(Math.abs(l),4)-.002+.003*Math.sin(ix*.71+l*2.1);p0=[p0[0],baseY-w0*l0*bank+wear(l0),p0[2]];p1=[p1[0],baseY-w0*l1*bank+wear(l1),p1[2]];p2=[p2[0],baseY-w1*l1*bank+wear(l1),p2[2]];p3=[p3[0],baseY-w1*l0*bank+wear(l0),p3[2]];if(actualNose)b.quad('stair',actualP3,actualP2,p2,p3,0xb9b8ae,uv(w1*(l1-l0),Math.abs(actualP3[1]-p3[1])+.02))}
  let sh=[ambient(l0)*(j===0?.81:1),ambient(l1)*(j===3?.81:1),ambient(l1)*(j===3?.81:1),ambient(l0)*(j===0?.81:1)];
- b.quad(key,p0,p1,p2,p3,c,uvRoad,sh);
+ // Dedicated physical boards replace the old runway-like plane. The
+ // subdeck is recessed, visible only in the millimetre-wide seams.
+ if(key==='wood'&&hasDeck((s+n)*.5))b.quad('wood',...[p0,p1,p2,p3].map(v=>add(v,[0,-.045,0])),0x655c4d,uvRoad,sh);
+ else b.quad(key,p0,p1,p2,p3,c,uvRoad,sh);
+ addCellDetail(detailBatch,q,s,n,j,l0,l1,[p0,p1,p2,p3],(w0+w1)*.5,isStep);
  if(isStep&&actualNose){let strip=(q.material==='creuza'?.082:feature?.id==='station-chute'?.06:.115)+.009*Math.sin(ix*1.24);let k0=mix(p0,p3,clamp(1-strip/(n-s),0,1)),k1=mix(p1,p2,clamp(1-strip/(n-s),0,1));b.quad('stair_nose',add(k0,[0,.003,0]),add(k1,[0,.003,0]),add(p2,[0,.001,0]),add(p3,[0,.001,0]),0xc7bfb1,[w0*l0,ix*.81,w0*l1,ix*.81,w1*l1,ix*.81+strip,w1*l0,ix*.81+strip])}
  }
  for(const side of [-1,1]){let ground=open?envPoint:point,near0=ground(s,w0*side,-.026),near1=ground(n,w1*side,-.026);let verge=open?6.4:4.8;let far0=ground(s,(w0+verge)*side,-.035),far1=ground(n,(w1+verge)*side,-.035);if(open&&key==='wood'&&feature?.lip){let e0=point(s,w0*side,.01),e1=point(n,w1*side,.01);b.quad('wood',add(e0,[0,-.21,0]),add(e1,[0,-.21,0]),e1,e0,0x857764,uv(n-s,.21));}b.quad(q.theme==='garden'?'dirt':open?'flagstone':'stair',near0,near1,far1,far0,q.theme==='garden'?0xbfc194:0xd5cebf,[s,0,n,0,n,verge,s,verge]);if(open&&['garden','terrace'].includes(q.theme)){let e0=envPoint(s,(w0+verge+18)*side,-1.7),e1=envPoint(n,(w1+verge+18)*side,-1.7);b.quad('dirt',far0,far1,e1,e0,0xa2a377,[s,verge,n,verge,n,verge+18,s,verge+18]);}if(!open&&!feature?.woodFrom){let p0=point(s,(w0+.24)*side,.065),p1=point(n,(w1+.24)*side,.065);b.quad('stair',near0,near1,p1,p0,0xd0ccba,uv(n-s,.28))}}
  for(const side of [-1,1]){let verge=open?6.4:4.8,wide=open&&['garden','terrace'].includes(q.theme)?verge+18:verge,dip=wide>verge?-1.7:-.035;let ground=open?envPoint:point,d0=ground(s,(w0+wide)*side,dip),d1=ground(n,(w1+wide)*side,dip);b.quad('stone',add(d0,[0,-19,0]),add(d1,[0,-19,0]),d1,d0,0x96998c,[s,0,n,0,n,19,s,19]);}
  s=n}}
 function trimBand(b,s0,s1,lat,y,height,proj,side,c){let d=lat-side*proj;facadeQuad(b,'plaster',s0,s1,d,y,y+height,c,s1-s0,height);b.quad('stone',point(s0,lat,0,y+height),point(s1,lat,0,y+height),point(s1,d,0,y+height),point(s0,d,0,y+height),c,uv(s1-s0,proj))}
-function building(b,a,bb,side,l,r,theme){const mid=(a+bb)/2,fw=bb-a;let q=qAt(mid),ystore=Math.min(qAt(a).y,qAt(bb).y)-1,base=Math.max(qAt(a).y,qAt(bb).y)+.15,n=theme==='residential'?2+Math.floor(r()*3):2+Math.floor(r()*4);let floor=2.49+r()*.94,top=base+n*floor+.62,depth=4+r()*4,face=side*l,back=(l+depth)*side,co=pal[Math.floor(r()*pal.length)],arch=r(),windows=Math.max(2,Math.round(fw/(2.15+r()*.92)));if(theme==='finish'||theme==='square'){n=3+Math.floor(r()*3);top=base+n*floor+.55}
+function building(b,a,bb,side,l,r,theme){const mid=(a+bb)/2,fw=bb-a;let q=qAt(mid),ystore=Math.min(qAt(a).y,qAt(bb).y)-1,base=Math.max(qAt(a).y,qAt(bb).y)+.15,n=theme==='residential'?2+Math.floor(r()*3):2+Math.floor(r()*4);let floor=2.49+r()*.94,top=base+n*floor+.62,depth=4+r()*4,face=side*l,back=(l+depth)*side,co=facadeFinish(q.zone,r(),.51,.37).wall,arch=r(),windows=Math.max(2,Math.round(fw/(2.15+r()*.92)));if(theme==='finish'||theme==='square'){n=3+Math.floor(r()*3);top=base+n*floor+.55}
  facadeQuad(b,arch<.072?'stone':arch<.35?'plaster_spalled':'plaster',a,bb,face,ystore-2,top,co,fw,top-ystore+2,[.61,.68,1,1]);const po=(s,l,y)=>point(s,l,0,y);for(let s of [a,bb])b.quad('farFacade',po(s,face,ystore-2),po(s,back,ystore-2),po(s,back,top),po(s,face,top),co,uv(depth,top-ystore+2),[.66,.69,.94,.93]);facadeQuad(b,'farFacade',a,bb,back,ystore-2,top,co,fw,top-ystore+2);
  facadeQuad(b,arch>.57?'plaster_spalled':'stone',a,bb,face-side*.014,ystore-2,base-.26+.79*arch,arch>.57?0xb3a38c:0xb1ae9c,fw,base-ystore+2);
  trimBand(b,a-.08,bb+.08,face,top-.15,.18,.21,side,0xd8cbb1);trimBand(b,a,bb,face,base+floor-.10,.09,.1,side,0xc9baa0);
@@ -102,5 +108,8 @@ export function buildChunk(id,mats){let from=id*CHUNK,to=Math.min((id+1)*CHUNK,c
  if(!open&&long>8&&id%3===1&&!creuza){cable(b,start+long*.27,start+long*.44)}
  if(zone==='terrace'&&from<62.1){const aa=Math.max(6,start),zz=Math.min(62.1,stop);if(zz>aa)launchFence(b,aa,zz)}
  zoneSeg=stop;}
- special(b,from,to,r);gardenMargins(b,from,to,qAt,envPoint,point);addLandmarks(b,from,to);addStreetDetail(b,from,to);if(from===courseLength)terminus(b);const g=b.mesh(mats);g.name='street '+id;g.userData.streetBuildings=houses;return g}
+ special(b,from,to,r);gardenMargins(b,from,to,qAt,envPoint,point);addLandmarks(b,from,to);addStreetDetail(b,from,to);addRampDetail(b,from,to);if(from===courseLength)terminus(b);const g=b.mesh(mats);g.name='street '+id;g.userData.streetBuildings=houses;return g}
 
+
+// Reuses the production road tessellation; no duplicate approximation in QA.
+export function surfaceDetailBatch(from,to){const b=new Batch();road({quad(){}},from,to,b);const boards=addRampDetail(b,from,to);return {b,boards}}

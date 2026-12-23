@@ -1,6 +1,6 @@
 ![Caruggi Downhill — Genova urban MTB time trial](docs/cover/caruggi-downhill-hero.jpg)
 
-# Caruggi Downhill — V2
+# Caruggi Downhill — V3
 
 **[Play in your browser](https://caruggi-downhill.benclawbot.chatgpt.site/)** · [Course map & references](docs/course-reference.md) · [Real engine captures](docs/qa/README.md) · [POV comparison: matched and missing](docs/reference-comparison.md)
 
@@ -12,17 +12,17 @@ The course is **2,200 metres long** with **279 metres of descent**, 14 sectors, 
 
 | Action | Touch | Keyboard | Standard gamepad |
 |---|---|---|---|
-| Steer | Drag the left rocker | A, D or ←, → | Left stick or D-pad |
-| Brake | Hold **Brake** | S or ↓ | Left trigger or B |
-| Hop | **Hop** | Space | A |
-| Pause / resume | Pause / Continue | P or Escape | Start |
+| Steer | Tilt the phone | A, D or ←, → | Left stick or D-pad |
+| Brake | Touch and hold anywhere except Jump | S or ↓ | Left trigger or B |
+| Hop | Tap **Jump** | Space | A |
+| Pause / resume | Hold **Jump** (1.3 s) / Continue | P or Escape | Start |
 | Recover | Pause → Back to checkpoint | R | Select the option in the pause menu |
 
-Pedalling is automatic; **brake before the tighter turns**. Light steering assistance is on by default and can be switched off. In flight the tyres lose steering and braking authority: set up the landing before the lip. Sound starts with a permitted user gesture; mute it in the menu or with M. The first ride requests fullscreen where the browser permits it; F also requests fullscreen. There are reduced-motion, graphics and touch-control settings. Complete runs and preferences are stored locally, without a sign-in or leaderboard.
+On a phone, tilt is the sole steering input. The initial ride starts after motion permission and neutral-position calibration. The only in-ride button is Jump; tapping it jumps and holding it pauses. Touch and hold the rest of the ride screen to brake, including while a second finger taps Jump. No gyro data is stored or sent. On devices that deny or lack a motion sensor, the game clearly asks the player to enable it rather than silently replacing the requested controls. Pedalling is automatic; **brake before the tighter turns**. Light steering assistance is on by default and can be switched off. In flight the tyres lose steering and braking authority: set up the landing before the lip. Sound starts with a permitted user gesture; mute it in the menu or with M. The first ride requests fullscreen where the browser permits it; F also requests fullscreen. There are reduced-motion, graphics and touch-control settings. Complete runs and preferences are stored locally, without a sign-in or leaderboard.
 
 ## How close to the real ride?
 
-V2 retains the reference-led layout and changes the landscape, riding model and camera. The setting and landmark sequence follow the 2024 Genoa event and the [specific rider POV](https://youtu.be/iWWUSiERE2I). The starting terrace, red-brick *creuze* with stone nosings, garden bank, Cavallo hairpin, Costa road gap, Castelletto drop, Carbonara bank and final city sectors are identifiable. The geometry is authored for riding with touch, a keyboard or a pad. It is **not a surveyed reproduction, an official event product, or a frame-for-frame match**. The linked reference comparison distinguishes direct visual evidence from reconstruction. No reference-video pictures, logos, audio or footage ship in the game.
+V3 retains the V2 reference-led layout and physics and changes the landscape, riding model and camera. The setting and landmark sequence follow the 2024 Genoa event and the [specific rider POV](https://youtu.be/iWWUSiERE2I). The starting terrace, red-brick *creuze* with stone nosings, garden bank, Cavallo hairpin, Costa road gap, Castelletto drop, Carbonara bank and final city sectors are identifiable. The geometry is authored for riding with touch, a keyboard or a pad. It is **not a surveyed reproduction, an official event product, or a frame-for-frame match**. The linked reference comparison distinguishes direct visual evidence from reconstruction. No reference-video pictures, logos, audio or footage ship in the game.
 
 ![San Simone from the actual 3D renderer](docs/qa/egl-0122.jpg)
 
@@ -45,7 +45,7 @@ The start script uses Python 3's standard static-file server. A static host can 
 - Original Web Audio wind, tyre, road, drivetrain, freehub, brake, crowd and impact layers. Speed-dependent helmet pressure and air turbulence communicate acceleration without fake engine sounds. The app never opens a microphone.
 - [Visual verification](docs/qa/README.md), [artwork provenance](docs/cover/README.md) and [course geometry](dist/course.mjs).
 
-[V2 changes and speed benchmarks](docs/v2-change-notes.md)
+[V3 controls and visual upgrades](docs/v3-change-notes.md) · [V2 speed benchmarks](docs/v2-change-notes.md)
 
 ## Verify
 

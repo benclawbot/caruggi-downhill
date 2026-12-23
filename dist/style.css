@@ -8,3 +8,14 @@
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 body[data-mode=loading] #game{background:#3d4238 url('./assets/loading.webp') center 62% / cover no-repeat}body[data-mode=loading] #scene{visibility:hidden}
+
+/* Phone controls: no steering pad or separate brake button. The entire game
+   surface receives braking contact; only Jump has an interactive overlay. */
+.mobile-how{display:none}.mobile-controls .mobile-how{display:block;font-size:12px;color:#f4ecd7;margin:8px 0 0;line-height:1.35}
+.mobile-controls #pause{display:none!important}.mobile-controls .race-right{pointer-events:none}
+.mobile-controls #touch{pointer-events:none}.mobile-controls .touch-right{pointer-events:auto}
+.mobile-controls .touch-right #hop{width:84px;height:67px;border-radius:24px;background:#213329d9;border-color:#fff1d5a8;font-size:20px;touch-action:none}
+.mobile-controls #brakeCue{position:absolute;bottom:max(22px,env(safe-area-inset-bottom));left:max(16px,env(safe-area-inset-left));padding:8px 12px;border:1px solid #ffb68599;background:#492d2499;color:#ffc292;font:700 17px var(--head);letter-spacing:.15em;border-radius:4px;pointer-events:none}
+.mobile-controls .readout{bottom:max(102px,calc(env(safe-area-inset-bottom) + 85px))}
+.mobile-controls[data-mode=finish] #touch,.mobile-controls[data-mode=pause] #touch{display:none}
+@media(orientation:landscape) and (max-height:580px){.mobile-controls .touch-right #hop{height:58px;width:75px}.mobile-controls .readout{bottom:82px}.mobile-controls .mobile-how{font-size:10px;margin:4px 0 0}}

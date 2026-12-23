@@ -3,8 +3,8 @@
 import {sampleCourse} from '../course.mjs';
 import {add,sub,mul,unit,rand,mix} from './mesh.js';
 import {atlasUV} from './materials.js';
+import {facadeFinish,roofTints} from './facade-palette.js';
 const PI=Math.PI,cl=(n,a,b)=>Math.max(a,Math.min(b,n)),UV=(x,y,z,w)=>[x,y,z,y,z,w,x,w];
-const plaster=[0xd4ad93,0xc3acc0,0xd8bc96,0xd4a691,0xc6b6a1,0xd9c3a5,0xc5ab8d,0xc6b99e,0xd2ad83];
 const station=s=>{const q=sampleCourse(s);if(q.s===s)return q;const t=s-q.s;return {...q,x:q.x+Math.sin(q.heading)*t,z:q.z-Math.cos(q.heading)*t}};
 const loc=(s,d,y)=>{const v=station(s);return[v.x+v.rx*d,y,v.z+v.rz*d]};
 function panel(b,k,a,z,t,h,C,U,sh=null){b.quad(k,a,z,t,h,C,U,sh)}
@@ -14,17 +14,19 @@ export function addStreetBuilding(b,a,z,side,l,theme){
  const m=(a+z)/2,len=z-a,Q=sampleCourse(m),isPal=theme==='square'||theme==='finish',inside=theme==='caruggi'||theme==='tunnel',resident=theme==='residential';
  const rr=rand((Math.round(a*17)*1103+Math.round(z/2)*41+side*89)>>>0),K=side,d=side*l;
  const va=sampleCourse(a),vz=sampleCourse(z),seed=rr(),bot=Math.min(va.y,vz.y)-1.1,base=Math.max(va.y,vz.y)+.11,rows=isPal?4+Number(seed>.69):resident?2+Math.floor(seed*2.85):2+Math.floor(seed*3.85),floor=(isPal?3.15:2.81)+rr()*.43,top=base+rows*floor+.23+rr()*.66,depth=4.3+rr()*3.9;
- const chrom=plaster[Math.floor(rr()*plaster.length)],trim=[0xe0cbac,0xd1c1ae,0xb6ad9a,0xd4c8b4,0xcfc1a4][Math.floor(rr()*5)],shutter=[0xf1f1dd,0xf2eee4,0xe2eddf,0xf0e9cf,0xe4ebdf][Math.floor(rr()*5)];
+ const finish=facadeFinish(Q.zone,rr(),rr(),rr()),chrom=finish.wall,trim=finish.trim,shutter=finish.shutter;
+ metrics.pigment=finish.name;metrics.wallTint=chrom;metrics.joinery=finish.joinery;
+
  const glass=[0xf5efe5,0xf1ebde,0xf0efe6,0xf6f1e7][Math.floor(rr()*4)],wall=rr()>.54?'plaster_spalled':'plaster',cap=seed>.79?'stone':'stair',salt=rr()*27;
  const full=Math.max(2,Math.round(len/(2.75+rr()*.31))),pitch=len/full,door=Math.floor(rr()*full),phase=rr();
  const O=(s,e,y)=>loc(s,d+K*e,y),axis=(s)=>{let q=sampleCourse(s);return {x:[Math.sin(q.heading),0,-Math.cos(q.heading)],r:[q.rx*K,0,q.rz*K]}}; 
- const fQ=(mat,x,z,e,y,h,c,stain=true)=>{if(z-x<.001||h-y<.001)return;b.quad(mat,O(x,e,y),O(z,e,y),O(z,e,h),O(x,e,h),c,UV(x+salt,y,z+salt,h),stain?[.88,.89,1,1]:null)};
+ const fQ=(mat,x,z,e,y,h,c,stain=true)=>{if(z-x<.001||h-y<.001)return;b.quad(mat,O(x,e,y),O(z,e,y),O(z,e,h),O(x,e,h),c,(mat==='plaster'||mat==='plaster_spalled')?UV((x+salt)*finish.grainScale,(y+finish.grainOrigin)*finish.grainScale,(z+salt)*finish.grainScale,(h+finish.grainOrigin)*finish.grainScale):UV(x+salt,y,z+salt,h),stain?[.88,.89,1,1]:null)};
  const box=(key,s,e,y,w,h,t,col)=>{const v=axis(s);b.box(key,O(s,e,y),mul(v.x,w*.5),[0,h*.5,0],mul(v.r,t*.5),col)};
  const cornice=(y,th,proj,color,key='stair')=>{const zz=z-.006,aa=a+.006,at=y+th;
   b.quad(key,O(aa,-proj,y),O(zz,-proj,y),O(zz,-proj,at),O(aa,-proj,at),color,UV(0,0,len,th));b.quad(key,O(aa,-.006,y+.03),O(zz,-.006,y+.03),O(zz,-proj,y),O(aa,-proj,y),0xb9ac95,UV(0,0,len,proj));b.quad(key,O(aa,-proj,at),O(zz,-proj,at),O(zz,.03,at+.02),O(aa,.03,at+.02),color,UV(0,0,len,proj));};
  // Irregular side walls and pitched tile roofs; occasionally a corniced rooftop stairwell.
  for(const t of [a,z]){b.quad('farFacade',O(t,0,bot),O(t,depth,bot),O(t,depth,top),O(t,0,top),chrom,UV(0,0,depth,top-bot),[.69,.70,.96,.93])}
- fQ('farFacade',a,z,depth,bot,top,chrom); const roofRise=.60+rr()*1.30,spine=depth*(.36+rr()*.21),style=rr(),ridgeRise=(style<.15?.31:roofRise),roofTint=[0xc58e70,0xb27d62,0xce9c80,0xbe8971][Math.floor(rr()*4)];
+ fQ('farFacade',a,z,depth,bot,top,chrom); const roofRise=.60+rr()*1.30,spine=depth*(.36+rr()*.21),style=rr(),ridgeRise=(style<.15?.31:roofRise),roofTint=roofTints[Math.floor(rr()*roofTints.length)];
  for(const [e,lower] of [[-.19,top+.09],[depth+.20,top+(style>.78?.53:.09)]]){b.quad('roof',O(a-.06,e,lower),O(z+.06,e,lower),O(z+.06,spine,top+ridgeRise),O(a-.06,spine,top+ridgeRise),roofTint,UV(salt,0,salt+len,Math.abs(spine-e)));}
  for(const t of [a,z])b.quad('plaster',O(t,-.16,top+.08),O(t,depth+.16,top+.08),O(t,spine,top+ridgeRise-.016),O(t,spine,top+ridgeRise-.016),chrom,UV(0,0,depth,ridgeRise));
  if(seed>.53&&len>5){const unit=m+(phase-.5)*len*.59,y=top+ridgeRise*.81;box('brick',unit,spine,y+.365,.39,.89,.47,0xad8571);box('roof',unit,spine,y+.87,.55,.105,.64,0xb4896a);if(seed>.84){const Y=top+.25;box('plaster',m-len*.27,depth*.63,Y+.29,1.25,.65,1.08,0xc8baa3);box('roof',m-len*.27,depth*.63,Y+.68,1.43,.125,1.26,roofTint)}}

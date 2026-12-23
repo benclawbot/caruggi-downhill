@@ -1,0 +1,20 @@
+{
+  "painted_shutter": {
+    "albedo": "v3-shutter-substrate.jpg",
+    "normal": "v2-painted_shutter-n.jpg",
+    "roughness": "v2-painted_shutter-r.jpg",
+    "repeatMeters": [
+      0.64,
+      0.59
+    ],
+    "resolution": [
+      512,
+      512,
+      256
+    ],
+    "albedoColorSpace": "sRGB",
+    "normalConvention": "OpenGL +Y",
+    "source": "Original game-authored neutral worn louvre relief; applied neighborhood-specific enamel is per facade",
+    "normalStrength": 0.79
+  }
+}

@@ -46,7 +46,7 @@ test('adaptive mobile loads the pre-sized profile; high override swaps only chan
  const m=await makeMaterials(),r={capabilities:capability,artTextureProfile:'compact'};
  const p1=upgradeMaterials(m,r),p2=upgradeMaterials(m,r);assert.equal(p1,p2);
  await p1;assert.equal(m.assetStatus.profile,'compact');assert.deepEqual(m.assetStatus.errors,[]);assert.equal(m.assetStatus.requested,75);
- const budget=JSON.parse(fs.readFileSync(path.join(dir,'../docs/art/v2/texture-budget.json')));
+ const v3budget=path.join(dir,'../docs/art/v3/texture-budget.json');const budget=JSON.parse(fs.readFileSync(fs.existsSync(v3budget)?v3budget:path.join(dir,'../docs/art/v2/texture-budget.json')));
  const checked=new Set();
  for(const mat of Object.values(m))for(const [k,cs] of [['map',T.SRGBColorSpace],['normalMap',T.NoColorSpace],['roughnessMap',T.NoColorSpace]]){
   const t=mat?.[k];if(!t?.userData.caruggiArtURL)continue;const url=t.userData.caruggiArtURL, name=path.basename(url);

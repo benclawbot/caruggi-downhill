@@ -1,0 +1,226 @@
+{
+  "baseline": "approved V2; identical real rider simulation, on-road pose, viewport and FOV for both",
+  "suites": {
+    "after": {
+      "views": 13,
+      "nativeDraws": 7247,
+      "shaderStages": 42,
+      "programs": 21,
+      "mapsLoaded": 76,
+      "profile": "full",
+      "viewport": [
+        1200,
+        675
+      ]
+    },
+    "portrait": {
+      "views": 9,
+      "nativeDraws": 4186,
+      "shaderStages": 42,
+      "programs": 21,
+      "mapsLoaded": 76,
+      "profile": "compact",
+      "viewport": [
+        430,
+        860
+      ]
+    },
+    "hero": {
+      "views": 9,
+      "nativeDraws": 4891,
+      "shaderStages": 42,
+      "programs": 21,
+      "mapsLoaded": 76,
+      "profile": "full",
+      "viewport": [
+        1920,
+        1080
+      ]
+    }
+  },
+  "pairedCameraChecks": {
+    "25": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 31.85
+    },
+    "122": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 45.77
+    },
+    "431": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 36.85
+    },
+    "435": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 36.68
+    },
+    "735": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 53.51
+    },
+    "790": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 56.93
+    },
+    "1057": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 71.87
+    },
+    "1194.5": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 46.36
+    },
+    "1222": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 40.32
+    },
+    "1318": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 51.01
+    },
+    "1585": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 64.86
+    },
+    "1710": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 52.61
+    },
+    "2142": {
+      "xyzYawPitchRollMaxError": 0.0,
+      "kmh": 44.96
+    }
+  },
+  "visualRegions": {
+    "435": {
+      "subject": "dark timber bank",
+      "normalizedRoi": [
+        0.26,
+        0.53,
+        0.84,
+        0.77
+      ],
+      "meanLightnessBefore": 29.13,
+      "meanLightnessAfter": 35.77,
+      "meanChromaBefore": 12.77,
+      "meanChromaAfter": 15.84,
+      "meanPixelDeltaE76": 8.19,
+      "whiteClippedFraction": 0.0,
+      "blackClippedFraction": 1.77e-05
+    },
+    "735": {
+      "subject": "wooden course construction",
+      "normalizedRoi": [
+        0.31,
+        0.51,
+        0.76,
+        0.72
+      ],
+      "meanLightnessBefore": 39.12,
+      "meanLightnessAfter": 45.5,
+      "meanChromaBefore": 19.96,
+      "meanChromaAfter": 24.39,
+      "meanPixelDeltaE76": 10.17,
+      "whiteClippedFraction": 0.0,
+      "blackClippedFraction": 0.0
+    },
+    "790": {
+      "subject": "near residential facade",
+      "normalizedRoi": [
+        0.02,
+        0.1,
+        0.35,
+        0.49
+      ],
+      "meanLightnessBefore": 28.77,
+      "meanLightnessAfter": 36.46,
+      "meanChromaBefore": 8.42,
+      "meanChromaAfter": 15.83,
+      "meanPixelDeltaE76": 15.88,
+      "whiteClippedFraction": 0.0,
+      "blackClippedFraction": 0.0
+    },
+    "1194.5": {
+      "subject": "rose arch facade",
+      "normalizedRoi": [
+        0.74,
+        0.12,
+        0.99,
+        0.54
+      ],
+      "meanLightnessBefore": 38.31,
+      "meanLightnessAfter": 41.28,
+      "meanChromaBefore": 17.2,
+      "meanChromaAfter": 30.28,
+      "meanPixelDeltaE76": 14.36,
+      "whiteClippedFraction": 0.0,
+      "blackClippedFraction": 0.0
+    },
+    "1318": {
+      "subject": "near road surface",
+      "normalizedRoi": [
+        0.13,
+        0.59,
+        0.82,
+        0.78
+      ],
+      "meanLightnessBefore": 25.42,
+      "meanLightnessAfter": 33.68,
+      "meanChromaBefore": 3.7,
+      "meanChromaAfter": 5.08,
+      "meanPixelDeltaE76": 9.18,
+      "whiteClippedFraction": 0.0,
+      "blackClippedFraction": 0.0
+    },
+    "1585": {
+      "subject": "residential stairs, frontage",
+      "normalizedRoi": [
+        0.01,
+        0.1,
+        0.35,
+        0.5
+      ],
+      "meanLightnessBefore": 20.56,
+      "meanLightnessAfter": 29.41,
+      "meanChromaBefore": 9.45,
+      "meanChromaAfter": 20.37,
+      "meanPixelDeltaE76": 14.79,
+      "whiteClippedFraction": 0.0,
+      "blackClippedFraction": 0.0
+    },
+    "1710": {
+      "subject": "light wood deck",
+      "normalizedRoi": [
+        0.38,
+        0.48,
+        0.62,
+        0.68
+      ],
+      "meanLightnessBefore": 35.06,
+      "meanLightnessAfter": 46.75,
+      "meanChromaBefore": 6.91,
+      "meanChromaAfter": 7.91,
+      "meanPixelDeltaE76": 12.26,
+      "whiteClippedFraction": 0.0,
+      "blackClippedFraction": 5.14e-05
+    },
+    "2142": {
+      "subject": "finish street facade",
+      "normalizedRoi": [
+        0.67,
+        0.05,
+        0.98,
+        0.51
+      ],
+      "meanLightnessBefore": 39.33,
+      "meanLightnessAfter": 40.89,
+      "meanChromaBefore": 17.81,
+      "meanChromaAfter": 31.13,
+      "meanPixelDeltaE76": 22.9,
+      "whiteClippedFraction": 0.0,
+      "blackClippedFraction": 0.0
+    }
+  },
+  "limits": "Colour metrics are screen-space samples after game lighting and JPEG, not paint specifications or perceptual success scores."
+}

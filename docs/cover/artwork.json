@@ -1,11 +1,11 @@
 {
   "title": "Caruggi Downhill",
-  "stationMetres": 2142,
-  "sector": "Salita San Nicolosio",
-  "capture": "egl-2142.jpg",
-  "captureSha256": "013d6d67248364fe1b084b18a6fb94c6d8a70fc6b7330c9a75388790d498fec8",
+  "stationMetres": 735,
+  "sector": "Via Domenico Chiodo",
+  "capture": "egl-0735.jpg",
+  "captureSha256": "a928a41b25efd0a884ec1ebabccbff0891862e1862bc7432ee2d7f519f4a568b",
   "gallerySource": "egl-1710.jpg",
-  "gallerySourceSha256": "2cd3394c9f50e57946d15cf5d7ded081c756c7451db5a7d8796031fa380670af",
+  "gallerySourceSha256": "a3c3ee84ff4b17159e3d3b89c02f96d0287b6bd78e193eb614445f43ab76d5b9",
   "galleryStyle": "unlettered native game frame, 16:9",
   "heroStyle": "repository cover: original editorial typography and elevation line beside native gameplay frame, 3:1",
   "outputs": {
@@ -14,36 +14,36 @@
         1920,
         640
       ],
-      "bytes": 323645,
-      "sha256": "8871b732ea11f0310798bb5dc17966c261e54a9af94bd6c3a0dd10fa387059dc"
+      "bytes": 335416,
+      "sha256": "da104d5555fe8beb4ea99f4833a3cde740e4bb1da348034cb6fe56c90ef9ac1d"
     },
     "caruggi-downhill-hero.webp": {
       "size": [
         1920,
         640
       ],
-      "bytes": 147964,
-      "sha256": "aec29e2a4f125abf0a78ba274708dfbe5710a295396887f0cd758806bc7dea1b"
+      "bytes": 152718,
+      "sha256": "fa11379b689c6b96a382c3bb60454270d3d61e14399515b6a3a4f19f440a029b"
     },
     "caruggi-downhill-gallery.webp": {
       "size": [
         1920,
         1080
       ],
-      "bytes": 293778,
-      "sha256": "4d9f03ed59295ec993429cd0e85007954d40aaa5ea09ee7fee275f34d7a43dfe"
+      "bytes": 333838,
+      "sha256": "2f723b98146add701bf4038f00ca7a0dfab8f1724e16461508e8bdd9959e4252"
     },
     "caruggi-downhill-gallery.jpg": {
       "size": [
         1920,
         1080
       ],
-      "bytes": 649136,
-      "sha256": "2cd3394c9f50e57946d15cf5d7ded081c756c7451db5a7d8796031fa380670af"
+      "bytes": 704537,
+      "sha256": "a3c3ee84ff4b17159e3d3b89c02f96d0287b6bd78e193eb614445f43ab76d5b9"
     }
   },
-  "capturePath": "docs/qa/hero/egl-2142.jpg",
-  "gallerySourcePath": "docs/qa/hero/egl-1710.jpg",
+  "capturePath": "docs/v3-qa/hero/egl-0735.jpg",
+  "gallerySourcePath": "docs/v3-qa/hero/egl-1710.jpg",
   "captureNativeSize": [
     1920,
     1080
@@ -58,13 +58,13 @@
   "coverImageLicense": "CC-BY-SA-4.0",
   "loading": {
     "path": "dist/assets/loading.webp",
-    "source": "docs/qa/hero/egl-1585.jpg",
-    "description": "Native live V2 bicycle view on the residential stair street, resized without overlay.",
+    "source": "docs/v3-qa/hero/egl-1585.jpg",
+    "description": "V3 1,585 m residential street, resized directly from final native rider frame.",
     "size": [
       1280,
       720
     ],
-    "sha256": "bdef2abbbedfc4fe056fdc0f28af09ad63e12c4fb7f919b41d1918d89c9d7eb8",
-    "sourceSha256": "f5a702c43df56dc92745aeb8da89953c360b5f22bb33390e95f089e9e106dc78"
+    "sha256": "675cb4ba17f1ba5241e25b088b1f263abefb17e5fd091e8c26f1ba42586871da",
+    "sourceSha256": "8ae888569c37625382db6612cd39721e24972c822787fef2f8a8809dff51e30f"
   }
 }

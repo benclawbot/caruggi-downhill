@@ -20,7 +20,7 @@ def svgData(): # node is also the project's runtime for tests
  js="""import{sampleCourse,zones,length as L}from './dist/course.mjs';console.log(JSON.stringify({profile:Array.from({length:161},(_,i)=>sampleCourse(L*i/160).y),zones:zones.map(z=>[z.from,z.to,z.name]),length:L}))"""
  return json.loads(subprocess.check_output(['node','--input-type=module','-e',js],cwd=ROOT,text=True))
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def paint(frame,gallery,station):
+def paint(frame,gallery,station,loading=None):
  OUT.mkdir(parents=True,exist_ok=True);W,H=1920,640;src=Image.open(frame).convert('RGB');gs=Image.open(gallery).convert('RGB')
  gw,gh=gs.size
  # Preserve full native height and sizing rather than enlarging inspection captures.
@@ -90,7 +90,10 @@ def paint(frame,gallery,station):
  digest['coverImageLicense']='CC-BY-SA-4.0'
  for s in ['caruggi-downhill-hero.jpg','caruggi-downhill-hero.webp','caruggi-downhill-gallery.webp','caruggi-downhill-gallery.jpg']:
   p=OUT/s;digest['outputs'][s]={'size':list(Image.open(p).size),'bytes':p.stat().st_size,'sha256':sha(p)}
+ if loading:
+  load=Image.open(loading).convert('RGB');load.thumbnail((1280,720),Image.Resampling.LANCZOS);dst=ROOT/'dist/assets/loading.webp';load.save(dst,'WEBP',quality=83,method=5)
+  digest['loading']={'path':sourcepath(dst),'source':sourcepath(loading),'description':'V3 1,585 m residential street, resized directly from final native rider frame.','size':list(load.size),'sha256':sha(dst),'sourceSha256':sha(loading)}
  (OUT/'artwork.json').write_text(json.dumps(digest,indent=2)+'\n')
  print(json.dumps(digest,indent=2))
 if __name__=='__main__':
- ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('frame',type=Path);ap.add_argument('--gallery-frame',type=Path);ap.add_argument('--station',type=int,required=True);a=ap.parse_args();paint(a.frame,a.gallery_frame or a.frame,a.station)
+ ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('frame',type=Path);ap.add_argument('--gallery-frame',type=Path);ap.add_argument('--station',type=int,required=True);ap.add_argument('--loading-frame',type=Path);a=ap.parse_args();paint(a.frame,a.gallery_frame or a.frame,a.station,a.loading_frame)

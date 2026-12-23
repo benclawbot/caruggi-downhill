@@ -1,0 +1,21 @@
+{
+  "approach": "CIE L*a*b* D65 chroma of each parcel vertex tint multiplied in linear RGB by the same measured mean unlit plaster color; this is not a screenshot grade/perceptual study.",
+  "matchedParcels": 245,
+  "v2": {
+    "medianDiffuseChromaLab": 22.25,
+    "meanDiffuseChromaLab": 21.18,
+    "quantiles10_90": [
+      9.84,
+      29.01
+    ]
+  },
+  "v3": {
+    "medianDiffuseChromaLab": 33.97,
+    "meanDiffuseChromaLab": 33.1,
+    "quantiles10_90": [
+      8.78,
+      49.65
+    ]
+  },
+  "medianIncreasePercent": 52.7
+}

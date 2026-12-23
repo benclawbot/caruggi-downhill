@@ -41,8 +41,13 @@ void main(){
   float a=nearOcclusion(uv0,d,P0,n,o*vec2(.92,.24))+nearOcclusion(uv0,d,P0,n,o*vec2(-.67,.62))+nearOcclusion(uv0,d,P0,n,o*vec2(-.45,-.91))+nearOcclusion(uv0,d,P0,n,o*vec2(.35,-.43));
   base*=1.-contact*.148*clamp(a,0.,2.55)*(1.-smoothstep(10.,20.,-p.z));
  }
- // Neutral camera response, no colour cast or overlaid high-frequency grain.
- base=mix(vec3(dot(base,vec3(.2126,.7152,.0722))),base,.955);
+ // Camera response: a modest chroma lift for medium pigments, without colouring
+ // neutral mortar or clipping already-rich signal reds and vegetation. Illumination
+ // and exposure do most of the work; this is not a global saturation filter.
+ float yy=dot(base,vec3(.2126,.7152,.0722)),mx=max(max(base.r,base.g),base.b),mn=min(min(base.r,base.g),base.b);
+ float chroma=(mx-mn)/max(.039,mx);
+ float vibrance=.12*smoothstep(.025,.19,chroma)*(1.-smoothstep(.37,.83,chroma))*(1.-smoothstep(.87,2.3,yy));
+ base=max(vec3(0.),mix(vec3(yy),base,1.+vibrance));
  gl_FragColor=vec4(max(base,vec3(0.)),1.);
  #include <tonemapping_fragment>
  #include <colorspace_fragment>

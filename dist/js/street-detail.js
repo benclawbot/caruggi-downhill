@@ -1,3 +1,4 @@
+import {facadeFinish,rossoWall} from './facade-palette.js';
 // Caruggi V2: four reference-led architectural sets, in world metres. The
 // course sampler and real level heights, not the perspective image, place them.
 import {sampleCourse} from '../course.mjs';
@@ -65,13 +66,7 @@ function bankSet(b,a,z){
   const spacing=landing?.265:.245;
   for(let j=0;aa+j*spacing<zz;j++){
    const s=aa+j*spacing,e=Math.min(zz,s+spacing-.019);if(!own(s,a,z))continue;
-   const ws=q(s).width*.5,we=q(e).width*.5,h=.016+.004*Math.sin(j*1.78),col=landing?([0x929088,0xa19b8d,0x918d82,0x9c9585][j%4]):([0x665f56,0x726b62,0x655f59,0x807970,0x726b63][j%5]);
-   for(let i=0;i<2;i++){const l0=i===0?-1:-.16,l1=i===0?-.16:1;
-    const v=[G(s,ws*l0,h),G(s,ws*l1,h+.003*Math.sin(j)),G(e,we*l1,h),G(e,we*l0,h)];
-    b.quad('wood',...v,col,[l0*ws*.78,1.8*j,j%5+l1*ws*.78,1.8*j,j%5+l1*we*.78,1.8*j+(e-s)*.42,l0*we*.78,1.8*j+(e-s)*.42]);
-   }
-   // Nails in paired rows along dark right margin. Slightly staggered.
-   if(j%2===1){for(const k of [-1,1]){let l=k*(ws-.15),y=G(s+.05,l,h+.004);b.cyl('metal',y,add(y,[0,.006,0]),.012,.013,0x807a6e,5)}}
+   // Detailed top planks and fixings now share the same route-wide V3 deck care; keep the distinctive old bank bracing here.
    if(j%9===1||Math.abs(zz-e)<spacing){for(let k of [-1,1]){const l0=E(s,k,.09),l1=E(e,k,.09),y=rd(s)-.06;span(b,'wood',P(s,l0,y),G(s,l0,-.12),.095,0x8b7963,8);span(b,'metal',P(s,l0,y+.16),G(Math.min(s+1.4,zz),l1,-.09),.031,0x776d59,6)}}
   }
  }
@@ -105,7 +100,7 @@ function terraceSet(b,from,to,block){
  let t=a,ii=0;while(t<z-.2){
   const spanLen=(hill?7.1:8.45)+Rand()*(hill?3.8:5.3),end=Math.min(t+spanLen,z),len=end-t;
   const start=t; t=end;const i=ii++; if(end<from-1||start>to+1||len<.26)continue;
-  const ms=(start+end)*.5,base=q(ms).y,rawTop=base+ht(ms),col=hill?([0xb3afa3,0x9da09a,0xbbb9a7,0xb0a599][i%4]):rose?([0xd8ada2,0xdcb5a9,0xcd9c91,0xd3aa9b][i%4]):([0xd4c3a2,0xc8ae94,0xd3b099,0xc7bca8][i%4]);
+  const ms=(start+end)*.5,base=q(ms).y,rawTop=base+ht(ms),col=hill?([0xb3afa3,0x9da09a,0xbbb9a7,0xb0a599][i%4]):rose?rossoWall[i%4]:facadeFinish(q(ms).zone,Math.abs(Math.sin(seed*.37+(i+1)*3.74)*278.33)%1,.675,.364).wall;
   const gate=(hill?i%3===1:i%3!==0)&&len>4.65,center=start+len*(.44+.08*Math.sin(i*4.2)),cw=hill?.61:.69,breaks=gate?[start,center-cw,center+cw,end]:[start,end],top=gate?Math.max(rawTop,q(center).y+(hill?2.42:2.92)):rawTop;
   for(let m=1;m<breaks.length;m++){if(gate&&m===2)continue;let first=breaks[m-1],last=breaks[m],step=1.38,count=Math.ceil((last-first)/step);
    for(let j=0;j<count;j++){let t0=first+(last-first)*j/count,t1=first+(last-first)*(j+1)/count;if(!own(t0,from,to))continue;

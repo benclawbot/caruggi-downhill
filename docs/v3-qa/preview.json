@@ -1,0 +1,102 @@
+{
+  "samples": [
+    {
+      "name": "Residential street",
+      "frames": 72,
+      "seconds": 3.0,
+      "firstStation": 774.0918864794592,
+      "lastStation": 816.5955411832102,
+      "minKmh": 41.6,
+      "maxKmh": 57.0,
+      "airborneFrames": 0,
+      "nativeDrawCalls": 22196,
+      "nonzeroShutter": 72,
+      "audioPeak": 0.5367,
+      "audioRMS": 0.1193
+    },
+    {
+      "name": "Fast brick descent",
+      "frames": 88,
+      "seconds": 3.6666666666666665,
+      "firstStation": 1057.0556545278519,
+      "lastStation": 1133.6157302713536,
+      "minKmh": 71.9,
+      "maxKmh": 79.0,
+      "airborneFrames": 0,
+      "nativeDrawCalls": 24188,
+      "nonzeroShutter": 88,
+      "audioPeak": 0.8916,
+      "audioRMS": 0.1882
+    },
+    {
+      "name": "Pratone timber bank",
+      "frames": 112,
+      "seconds": 4.666666666666667,
+      "firstStation": 416.00488093965646,
+      "lastStation": 466.0493782817013,
+      "minKmh": 34.9,
+      "maxKmh": 46.9,
+      "airborneFrames": 24,
+      "nativeDrawCalls": 31859,
+      "nonzeroShutter": 112,
+      "audioPeak": 0.5787,
+      "audioRMS": 0.0906
+    },
+    {
+      "name": "The pink arch and drain",
+      "frames": 88,
+      "seconds": 3.6666666666666665,
+      "firstStation": 1185.0143513072799,
+      "lastStation": 1225.7601747363908,
+      "minKmh": 34.4,
+      "maxKmh": 49.7,
+      "airborneFrames": 2,
+      "nativeDrawCalls": 26140,
+      "nonzeroShutter": 88,
+      "audioPeak": 0.5135,
+      "audioRMS": 0.097
+    }
+  ],
+  "sourceHashes": {
+    "vendor/three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
+    "js/building-kit.js": "2af9a254119ff2ff21c527c5ecf36b87c03959b82d7165929e231a2e108be88d",
+    "js/cockpit.js": "cc5ac2a451f6b8366bda10ebf16c1e9ee90d65b5704caf58f03ee5f8b6c05103",
+    "js/daylight.js": "39703155b31f2e98e4500c9b301d2b8c1114c20c5480fe9cbb2c8b2fff81838e",
+    "js/facade-palette.js": "1a74b1c9d9cc724e48f57bba53b2e38e8ce7dd9ddaf8a54796c65cc54b2ce5d8",
+    "js/helmet.js": "6413194c4b830255c772fe506937154bd3fefdfe369fabb8159f7f61a449e94e",
+    "js/hillside.js": "483240a48a93d28ac3a98b1f480446362ff1bc57a7c7ba39b569d960a742546c",
+    "js/landmarks.js": "0f7a854b00acd9094aaa005267a81a242979320bc84fea3bdc6de3ab48b60bfd",
+    "js/materials.js": "674a2cbacdc9f94670e211e4c93f7f21f98b977856ade21264d698dcd9615684",
+    "js/mesh.js": "16caf3bf433a20f9bbcc136d372f51efdb93aec33ee9c283826d492398347a43",
+    "js/optics.js": "f74a5df0d9d2bf8a36434e85a661b2f79d5c04bb78f148655b94b8ce85b34f0b",
+    "js/raster.js": "f2efc648183f6db3070c0407a364498e1567ffa7a70002cec1144c9e30f330c7",
+    "js/render.js": "a48c9b8c9a92436e9276574642d62ae54cba7b724cf69b68eca61e7084a343a9",
+    "js/street-detail.js": "d82ecf0c98c4302d838c91c332b4727ebb6f712608e337badd22b9d6d78ded60",
+    "js/sunbake.js": "1978528a1627c23f9d4f02146bc3277bfa0b00ce577fec9ef46b440a7bd907fa",
+    "js/surface-detail.js": "f136c09ceae05f250f351da78eabf7305ae4d877ce1010938ef8b3d7e8a6ebf5",
+    "js/tilt-input.js": "2111dc0a66d131bafc08f38f39a402a9474814a3260dca79dbfb7af089a28652",
+    "js/world.js": "b69e234deb6c6c0984900184dfc76b5bc984878b00ba8e3a1bbefa22959c0b13",
+    "audio.js": "fbabee6ecdbad872ee9a595d4b1d22304cd4bf04a4b1914b093655fda2d181d2",
+    "course.mjs": "df763b3ca54afeb8471626302d18cae1e83fd610ce3e4f6b838819202abcd446",
+    "main.js": "cb0b27f93cb0c2f129d30c99e8d47384e6c6c67cec6946c9bb3a0c286b18cacc",
+    "physics.js": "70a2a594100cd59e298da51a2195ba7738a0143d0ba6b5c7a6b507e05f8cfe3f",
+    "assets/materials/manifest.json": "0772af028927fbb78e9291dfd76559ea319d816d4d94b1568ce15ad90629c017"
+  },
+  "previewFile": "Caruggi-Downhill-V3-preview.mp4",
+  "sha256": "10330dce8b5023aaa6d379aa110c58913bd7f75f66db406c5a128ee5f9d2b773",
+  "bytes": 10602185,
+  "frames": 360,
+  "fps": "24/1",
+  "duration": 15.0,
+  "video": [
+    960,
+    540,
+    "h264"
+  ],
+  "audio": [
+    "aac",
+    "48000",
+    2
+  ],
+  "notes": "Real fixed-step game and original RideAudio graph. Four short excerpts with cuts, no reference-video frames/audio or speed ramp. Speed labels sampled from actual simulation, not game HUD. Offline native EGL render is not phone performance."
+}

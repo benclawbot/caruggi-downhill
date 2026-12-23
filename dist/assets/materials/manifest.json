@@ -376,7 +376,7 @@
       "normalStrength": 0.72
     },
     "painted_shutter": {
-      "albedo": "v2-painted_shutter.jpg",
+      "albedo": "v3-shutter-substrate.jpg",
       "normal": "v2-painted_shutter-n.jpg",
       "roughness": "v2-painted_shutter-r.jpg",
       "repeatMeters": [
@@ -390,7 +390,7 @@
       ],
       "albedoColorSpace": "sRGB",
       "normalConvention": "OpenGL +Y",
-      "source": "Original game-authored weathered green enamel and ten timber louvers per 0.59m",
+      "source": "Original game-authored neutral worn louvre relief; applied neighborhood-specific enamel is per facade",
       "normalStrength": 0.79
     }
   },

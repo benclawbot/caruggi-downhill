@@ -46,7 +46,7 @@ const prop=(k)=>{if(k==='canvas')return glcanvas;if(k==='drawingBufferWidth')ret
  if(typeof k!=='string'||k===k.toUpperCase())return undefined;return (...a)=>call(k,a)};
 const gl=new Proxy({},{get(t,k){if(k in t)return t[k];return prop(k)}});
 process.chdir(path.join(root,'dist'));globalThis.fetch=async(url)=>{try{let b=await fs.promises.readFile(String(url));return{ok:true,json:async()=>JSON.parse(b)}}catch{return{ok:false}}};
-const sourceHashes=()=>Object.fromEntries(['vendor/three.module.min.js',...fs.readdirSync('js').filter(f=>f.endsWith('.js')).sort().map(f=>'js/'+f),'main.js','course.mjs','physics.js','audio.js','assets/materials/manifest.json'].map(p=>[p,createHash('sha256').update(fs.readFileSync(p)).digest('hex')]));
+const sourceHashes=()=>Object.fromEntries(['vendor/three.module.min.js',...fs.readdirSync('js').filter(f=>f.endsWith('.js')).sort().map(f=>'js/'+f),...fs.readdirSync('.').filter(f=>/\.m?js$/.test(f)).sort(),'assets/materials/manifest.json'].map(p=>[p,createHash('sha256').update(fs.readFileSync(p)).digest('hex')]));
 const sourceAtStart=sourceHashes();
 const presets=JSON.parse(fs.readFileSync(path.join(here,'stations.json'),'utf8')), args=process.argv.slice(2);
 const targets=args.length?args.flatMap(x=>x.startsWith('@')?(presets[x.slice(1)]||[]):[Number(x)]):presets.proof;

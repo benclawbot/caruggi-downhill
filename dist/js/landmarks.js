@@ -275,14 +275,14 @@ function entrance(b,from,to){
  for(let i=0;i<sections.length-1;i++){
   const a=sections[i],e=sections[i+1];if(!owned(a,from,to)||i===4)continue;
   const y0=q(a).y-.20,y1=q(e).y-.20,top=ht+(i>5?.10:0);
-  b.quad('plaster_spalled',W(a,y0),W(e,y1),W(e,top),W(a,top),0xdba79e,uv(e-a,top-(y0+y1)/2,a*.33,0),[.76,.72,.98,1]);
+  b.quad('plaster_spalled',W(a,y0),W(e,y1),W(e,top),W(a,top),0xdc897d,uv(e-a,top-(y0+y1)/2,a*.33,0),[.76,.72,.98,1]);
   b.quad('plaster',W(a,y0,-.015),W(e,y1,-.015),W(e,y1+.75,-.015),W(a,y0+.75,-.015),0xa19b91,uv(e-a,.75,a*.35,0));
   b.quad('stair',W(a,top),W(e,top),W(e,top+.10,-.06),W(a,top+.10,-.06),0xe1c3b0,uv(e-a,.11));
  }
  if(owned(S,from,to)){
   const n=18,T=(s,h,depth)=>W(s,h,depth);for(let i=0;i<n;i++){
    const a=i*PI/n,c=(i+1)*PI/n,A=pos(a),C=pos(c),Au=W(S+rad*Math.cos(a),ht),Cu=W(S+rad*Math.cos(c),ht);
-   b.quad('plaster_spalled',A,C,Cu,Au,0xdbada1,uv(Math.abs(rad*(Math.cos(a)-Math.cos(c))),ht-g-spring,a,0));
+   b.quad('plaster_spalled',A,C,Cu,Au,0xdb8b7d,uv(Math.abs(rad*(Math.cos(a)-Math.cos(c))),ht-g-spring,a,0));
    b.quad('stair',pos(a+.006,-.046),pos(c-.006,-.046),pos(c-.006,-.046,.128),pos(a+.006,-.046,.128),i%3?0xd7b1a4:0xcfa69a,uv(rad*PI/n,.128));
    b.quad('plaster',pos(a,-.042),pos(c,-.042),pos(c,.205),pos(a,.205),0xa28b7b,uv(rad*.18,.25));
    // The previous centre-first degenerate quad duplicated A as D, producing

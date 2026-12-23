@@ -1,0 +1,2589 @@
+{
+  "basis": "Measured production vertex colors, before texture multiplication, exposure and lighting. Intersections by exact course parcel endpoints and side.",
+  "total": 245,
+  "matched": 245,
+  "beforeUniqueWalls": 9,
+  "afterUniqueWalls": 27,
+  "beforeUniqueLeaves": 5,
+  "afterUniqueLeaves": 8,
+  "families": {
+    "sage": 25,
+    "terracotta": 24,
+    "rose": 27,
+    "honey": 28,
+    "sand": 38,
+    "ochre": 27,
+    "apricot": 27,
+    "blue": 26,
+    "coral": 23
+  },
+  "leaves": {
+    "dove": 27,
+    "sage": 29,
+    "juniper": 31,
+    "marine": 49,
+    "bottle": 52,
+    "olive": 30,
+    "walnut": 11,
+    "oxblood": 16
+  },
+  "perZone": {
+    "lanterna": {
+      "sage": 2,
+      "terracotta": 1
+    },
+    "simone": {
+      "rose": 3,
+      "honey": 3,
+      "sage": 2,
+      "sand": 6,
+      "terracotta": 3,
+      "ochre": 2,
+      "apricot": 1
+    },
+    "chiodo": {
+      "sage": 8,
+      "apricot": 3,
+      "honey": 5,
+      "rose": 3,
+      "blue": 6,
+      "coral": 6,
+      "sand": 7,
+      "terracotta": 4,
+      "ochre": 4
+    },
+    "cavallo": {
+      "ochre": 6,
+      "sand": 2,
+      "coral": 3,
+      "sage": 4,
+      "rose": 2,
+      "honey": 1
+    },
+    "gerolamo": {
+      "sand": 3,
+      "terracotta": 2,
+      "coral": 3,
+      "rose": 2
+    },
+    "costa": {
+      "ochre": 3,
+      "blue": 6,
+      "apricot": 7,
+      "rose": 4,
+      "honey": 5,
+      "sand": 2,
+      "terracotta": 4,
+      "sage": 3
+    },
+    "castelletto": {
+      "coral": 4,
+      "ochre": 4,
+      "sage": 3,
+      "rose": 3,
+      "honey": 6,
+      "sand": 1,
+      "apricot": 3,
+      "blue": 3
+    },
+    "villa": {
+      "rose": 2,
+      "ochre": 2,
+      "blue": 6,
+      "sand": 9,
+      "honey": 3,
+      "apricot": 1
+    },
+    "carbonara": {
+      "coral": 2,
+      "honey": 5,
+      "apricot": 4,
+      "terracotta": 4,
+      "rose": 1,
+      "sage": 1
+    },
+    "incarnazione": {
+      "ochre": 1,
+      "sand": 3,
+      "terracotta": 2,
+      "apricot": 1,
+      "rose": 1
+    },
+    "turchine": {
+      "coral": 3,
+      "rose": 3,
+      "blue": 3,
+      "apricot": 1,
+      "sand": 1
+    },
+    "nicolosio": {
+      "ochre": 4,
+      "apricot": 3,
+      "sand": 3,
+      "rose": 3,
+      "terracotta": 3,
+      "blue": 2,
+      "coral": 1,
+      "sage": 2
+    },
+    "zecca": {
+      "sand": 1,
+      "terracotta": 1,
+      "ochre": 1,
+      "apricot": 3,
+      "coral": 1
+    }
+  },
+  "parcels": [
+    {
+      "id": "60.025/69.940/-1",
+      "zone": "lanterna",
+      "wall": "#abbf9c",
+      "leaf": "#beb9a6",
+      "family": "sage",
+      "joinery": "dove",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "70.025/79.940/-1",
+      "zone": "lanterna",
+      "wall": "#bc684c",
+      "leaf": "#9eae8f",
+      "family": "terracotta",
+      "joinery": "sage",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "80.025/95.940/-1",
+      "zone": "lanterna",
+      "wall": "#abbf9c",
+      "leaf": "#647c6d",
+      "family": "sage",
+      "joinery": "juniper",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "96.025/107.940/1",
+      "zone": "simone",
+      "wall": "#d69391",
+      "leaf": "#9eae8f",
+      "family": "rose",
+      "joinery": "sage",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "108.025/119.940/1",
+      "zone": "simone",
+      "wall": "#edc783",
+      "leaf": "#6d8396",
+      "family": "honey",
+      "joinery": "marine",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "120.025/129.940/1",
+      "zone": "simone",
+      "wall": "#9bb18d",
+      "leaf": "#647c6d",
+      "family": "sage",
+      "joinery": "juniper",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "130.025/139.940/1",
+      "zone": "simone",
+      "wall": "#d4bc92",
+      "leaf": "#6d8396",
+      "family": "sand",
+      "joinery": "marine",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "140.025/149.940/1",
+      "zone": "simone",
+      "wall": "#dfc49c",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "150.025/159.940/1",
+      "zone": "simone",
+      "wall": "#d4bc92",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "160.025/169.940/1",
+      "zone": "simone",
+      "wall": "#bc684c",
+      "leaf": "#647c6d",
+      "family": "terracotta",
+      "joinery": "juniper",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "170.025/179.940/1",
+      "zone": "simone",
+      "wall": "#eaad4f",
+      "leaf": "#647c6d",
+      "family": "ochre",
+      "joinery": "juniper",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "180.025/189.940/1",
+      "zone": "simone",
+      "wall": "#e0a06e",
+      "leaf": "#9eae8f",
+      "family": "apricot",
+      "joinery": "sage",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "220.025/229.940/-1",
+      "zone": "simone",
+      "wall": "#dfc49c",
+      "leaf": "#929263",
+      "family": "sand",
+      "joinery": "olive",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "266.692/279.940/1",
+      "zone": "simone",
+      "wall": "#bc684c",
+      "leaf": "#647c6d",
+      "family": "terracotta",
+      "joinery": "juniper",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "280.025/289.940/1",
+      "zone": "simone",
+      "wall": "#edc783",
+      "leaf": "#729582",
+      "family": "honey",
+      "joinery": "bottle",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "290.025/299.940/1",
+      "zone": "simone",
+      "wall": "#cd777d",
+      "leaf": "#729582",
+      "family": "rose",
+      "joinery": "bottle",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "300.025/309.940/1",
+      "zone": "simone",
+      "wall": "#abbf9c",
+      "leaf": "#beb9a6",
+      "family": "sage",
+      "joinery": "dove",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "310.025/319.940/1",
+      "zone": "simone",
+      "wall": "#bc684c",
+      "leaf": "#9eae8f",
+      "family": "terracotta",
+      "joinery": "sage",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "320.025/329.940/1",
+      "zone": "simone",
+      "wall": "#d69391",
+      "leaf": "#929263",
+      "family": "rose",
+      "joinery": "olive",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "330.025/339.940/1",
+      "zone": "simone",
+      "wall": "#e2a252",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "340.025/349.940/1",
+      "zone": "simone",
+      "wall": "#eab254",
+      "leaf": "#9eae8f",
+      "family": "honey",
+      "joinery": "sage",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "350.025/359.940/1",
+      "zone": "simone",
+      "wall": "#e6ceac",
+      "leaf": "#929263",
+      "family": "sand",
+      "joinery": "olive",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "360.025/364.940/1",
+      "zone": "simone",
+      "wall": "#dfc49c",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "520.025/529.940/-1",
+      "zone": "chiodo",
+      "wall": "#abbf9c",
+      "leaf": "#beb9a6",
+      "family": "sage",
+      "joinery": "dove",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "530.025/539.940/-1",
+      "zone": "chiodo",
+      "wall": "#e9a77c",
+      "leaf": "#729582",
+      "family": "apricot",
+      "joinery": "bottle",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "540.025/549.940/-1",
+      "zone": "chiodo",
+      "wall": "#f1c36b",
+      "leaf": "#6d8396",
+      "family": "honey",
+      "joinery": "marine",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "550.025/559.940/-1",
+      "zone": "chiodo",
+      "wall": "#e9a77c",
+      "leaf": "#729582",
+      "family": "apricot",
+      "joinery": "bottle",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "520.025/529.940/1",
+      "zone": "chiodo",
+      "wall": "#d69391",
+      "leaf": "#729582",
+      "family": "rose",
+      "joinery": "bottle",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "530.025/539.940/1",
+      "zone": "chiodo",
+      "wall": "#87a8ba",
+      "leaf": "#968069",
+      "family": "blue",
+      "joinery": "walnut",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "540.025/549.940/1",
+      "zone": "chiodo",
+      "wall": "#e69278",
+      "leaf": "#647c6d",
+      "family": "coral",
+      "joinery": "juniper",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "550.025/559.940/1",
+      "zone": "chiodo",
+      "wall": "#92aec0",
+      "leaf": "#6d8396",
+      "family": "blue",
+      "joinery": "marine",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "560.025/569.940/-1",
+      "zone": "chiodo",
+      "wall": "#da7665",
+      "leaf": "#647c6d",
+      "family": "coral",
+      "joinery": "juniper",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "560.025/569.940/1",
+      "zone": "chiodo",
+      "wall": "#d4bc92",
+      "leaf": "#6d8396",
+      "family": "sand",
+      "joinery": "marine",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "570.025/579.940/1",
+      "zone": "chiodo",
+      "wall": "#eab254",
+      "leaf": "#9eae8f",
+      "family": "honey",
+      "joinery": "sage",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "580.025/589.940/1",
+      "zone": "chiodo",
+      "wall": "#bc684c",
+      "leaf": "#beb9a6",
+      "family": "terracotta",
+      "joinery": "dove",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "590.025/599.940/1",
+      "zone": "chiodo",
+      "wall": "#d9825d",
+      "leaf": "#9eae8f",
+      "family": "terracotta",
+      "joinery": "sage",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "626.692/639.940/-1",
+      "zone": "chiodo",
+      "wall": "#9bb18d",
+      "leaf": "#6d8396",
+      "family": "sage",
+      "joinery": "marine",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "600.025/613.273/1",
+      "zone": "chiodo",
+      "wall": "#edc783",
+      "leaf": "#729582",
+      "family": "honey",
+      "joinery": "bottle",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "613.358/626.607/1",
+      "zone": "chiodo",
+      "wall": "#eaad4f",
+      "leaf": "#929263",
+      "family": "ochre",
+      "joinery": "olive",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "626.692/639.940/1",
+      "zone": "chiodo",
+      "wall": "#d59843",
+      "leaf": "#929263",
+      "family": "ochre",
+      "joinery": "olive",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "640.025/649.940/-1",
+      "zone": "chiodo",
+      "wall": "#e6ceac",
+      "leaf": "#956b5c",
+      "family": "sand",
+      "joinery": "oxblood",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "650.025/659.940/-1",
+      "zone": "chiodo",
+      "wall": "#d4bc92",
+      "leaf": "#929263",
+      "family": "sand",
+      "joinery": "olive",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "660.025/669.940/-1",
+      "zone": "chiodo",
+      "wall": "#dfc49c",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "670.025/679.940/-1",
+      "zone": "chiodo",
+      "wall": "#9bb18d",
+      "leaf": "#929263",
+      "family": "sage",
+      "joinery": "olive",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "640.025/649.940/1",
+      "zone": "chiodo",
+      "wall": "#d9825d",
+      "leaf": "#647c6d",
+      "family": "terracotta",
+      "joinery": "juniper",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "650.025/659.940/1",
+      "zone": "chiodo",
+      "wall": "#87a8ba",
+      "leaf": "#beb9a6",
+      "family": "blue",
+      "joinery": "dove",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "660.025/669.940/1",
+      "zone": "chiodo",
+      "wall": "#e2a252",
+      "leaf": "#929263",
+      "family": "ochre",
+      "joinery": "olive",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "670.025/679.940/1",
+      "zone": "chiodo",
+      "wall": "#a2b598",
+      "leaf": "#beb9a6",
+      "family": "sage",
+      "joinery": "dove",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "680.025/689.940/-1",
+      "zone": "chiodo",
+      "wall": "#a2b598",
+      "leaf": "#929263",
+      "family": "sage",
+      "joinery": "olive",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "690.025/699.940/-1",
+      "zone": "chiodo",
+      "wall": "#e6ceac",
+      "leaf": "#647c6d",
+      "family": "sand",
+      "joinery": "juniper",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "700.025/709.940/-1",
+      "zone": "chiodo",
+      "wall": "#bc684c",
+      "leaf": "#647c6d",
+      "family": "terracotta",
+      "joinery": "juniper",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "710.025/719.940/-1",
+      "zone": "chiodo",
+      "wall": "#e69278",
+      "leaf": "#6d8396",
+      "family": "coral",
+      "joinery": "marine",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "680.025/689.940/1",
+      "zone": "chiodo",
+      "wall": "#cd777d",
+      "leaf": "#729582",
+      "family": "rose",
+      "joinery": "bottle",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "690.025/699.940/1",
+      "zone": "chiodo",
+      "wall": "#92aec0",
+      "leaf": "#968069",
+      "family": "blue",
+      "joinery": "walnut",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "700.025/709.940/1",
+      "zone": "chiodo",
+      "wall": "#e7aa86",
+      "leaf": "#9eae8f",
+      "family": "apricot",
+      "joinery": "sage",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "710.025/719.940/1",
+      "zone": "chiodo",
+      "wall": "#abbf9c",
+      "leaf": "#beb9a6",
+      "family": "sage",
+      "joinery": "dove",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "720.025/729.940/-1",
+      "zone": "chiodo",
+      "wall": "#e69278",
+      "leaf": "#9eae8f",
+      "family": "coral",
+      "joinery": "sage",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "730.025/739.940/-1",
+      "zone": "chiodo",
+      "wall": "#e38b6e",
+      "leaf": "#6d8396",
+      "family": "coral",
+      "joinery": "marine",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "740.025/749.940/-1",
+      "zone": "chiodo",
+      "wall": "#f1c36b",
+      "leaf": "#9eae8f",
+      "family": "honey",
+      "joinery": "sage",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "750.025/759.940/-1",
+      "zone": "chiodo",
+      "wall": "#e2a252",
+      "leaf": "#6d8396",
+      "family": "ochre",
+      "joinery": "marine",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "720.025/729.940/1",
+      "zone": "chiodo",
+      "wall": "#92aec0",
+      "leaf": "#956b5c",
+      "family": "blue",
+      "joinery": "oxblood",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "730.025/739.940/1",
+      "zone": "chiodo",
+      "wall": "#cd777d",
+      "leaf": "#9eae8f",
+      "family": "rose",
+      "joinery": "sage",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "740.025/749.940/1",
+      "zone": "chiodo",
+      "wall": "#9bb18d",
+      "leaf": "#beb9a6",
+      "family": "sage",
+      "joinery": "dove",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "750.025/759.940/1",
+      "zone": "chiodo",
+      "wall": "#f1c36b",
+      "leaf": "#9eae8f",
+      "family": "honey",
+      "joinery": "sage",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "760.025/769.440/-1",
+      "zone": "chiodo",
+      "wall": "#e6ceac",
+      "leaf": "#647c6d",
+      "family": "sand",
+      "joinery": "juniper",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "769.525/778.940/-1",
+      "zone": "chiodo",
+      "wall": "#dfc49c",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "779.025/788.440/-1",
+      "zone": "chiodo",
+      "wall": "#92aec0",
+      "leaf": "#6d8396",
+      "family": "blue",
+      "joinery": "marine",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "788.525/797.940/-1",
+      "zone": "chiodo",
+      "wall": "#abbf9c",
+      "leaf": "#929263",
+      "family": "sage",
+      "joinery": "olive",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "760.025/772.607/1",
+      "zone": "chiodo",
+      "wall": "#da7665",
+      "leaf": "#647c6d",
+      "family": "coral",
+      "joinery": "juniper",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "800.025/809.940/-1",
+      "zone": "cavallo",
+      "wall": "#d59843",
+      "leaf": "#647c6d",
+      "family": "ochre",
+      "joinery": "juniper",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "800.025/809.940/1",
+      "zone": "cavallo",
+      "wall": "#e6ceac",
+      "leaf": "#929263",
+      "family": "sand",
+      "joinery": "olive",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "810.025/819.940/1",
+      "zone": "cavallo",
+      "wall": "#e69278",
+      "leaf": "#647c6d",
+      "family": "coral",
+      "joinery": "juniper",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "820.025/829.940/1",
+      "zone": "cavallo",
+      "wall": "#9bb18d",
+      "leaf": "#6d8396",
+      "family": "sage",
+      "joinery": "marine",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "830.025/839.940/1",
+      "zone": "cavallo",
+      "wall": "#cd777d",
+      "leaf": "#929263",
+      "family": "rose",
+      "joinery": "olive",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "840.025/849.940/-1",
+      "zone": "cavallo",
+      "wall": "#9bb18d",
+      "leaf": "#968069",
+      "family": "sage",
+      "joinery": "walnut",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "840.025/853.273/1",
+      "zone": "cavallo",
+      "wall": "#eaad4f",
+      "leaf": "#6d8396",
+      "family": "ochre",
+      "joinery": "marine",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "853.358/866.607/1",
+      "zone": "cavallo",
+      "wall": "#d59843",
+      "leaf": "#647c6d",
+      "family": "ochre",
+      "joinery": "juniper",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "866.692/879.940/1",
+      "zone": "cavallo",
+      "wall": "#e69278",
+      "leaf": "#beb9a6",
+      "family": "coral",
+      "joinery": "dove",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "880.025/889.940/1",
+      "zone": "cavallo",
+      "wall": "#e2a252",
+      "leaf": "#929263",
+      "family": "ochre",
+      "joinery": "olive",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "890.025/899.940/1",
+      "zone": "cavallo",
+      "wall": "#cf8385",
+      "leaf": "#9eae8f",
+      "family": "rose",
+      "joinery": "sage",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "900.025/909.940/1",
+      "zone": "cavallo",
+      "wall": "#e2a252",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "910.025/919.940/1",
+      "zone": "cavallo",
+      "wall": "#e38b6e",
+      "leaf": "#9eae8f",
+      "family": "coral",
+      "joinery": "sage",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "920.025/930.940/-1",
+      "zone": "cavallo",
+      "wall": "#edc783",
+      "leaf": "#6d8396",
+      "family": "honey",
+      "joinery": "marine",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "920.025/928.190/1",
+      "zone": "cavallo",
+      "wall": "#a2b598",
+      "leaf": "#929263",
+      "family": "sage",
+      "joinery": "olive",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "928.275/936.440/1",
+      "zone": "cavallo",
+      "wall": "#abbf9c",
+      "leaf": "#6d8396",
+      "family": "sage",
+      "joinery": "marine",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "936.525/944.690/1",
+      "zone": "cavallo",
+      "wall": "#e6ceac",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "944.775/952.940/1",
+      "zone": "cavallo",
+      "wall": "#e2a252",
+      "leaf": "#6d8396",
+      "family": "ochre",
+      "joinery": "marine",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1080.025/1089.940/-1",
+      "zone": "gerolamo",
+      "wall": "#d4bc92",
+      "leaf": "#929263",
+      "family": "sand",
+      "joinery": "olive",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1133.358/1146.607/1",
+      "zone": "gerolamo",
+      "wall": "#e6ceac",
+      "leaf": "#956b5c",
+      "family": "sand",
+      "joinery": "oxblood",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1146.692/1159.940/1",
+      "zone": "gerolamo",
+      "wall": "#d4bc92",
+      "leaf": "#647c6d",
+      "family": "sand",
+      "joinery": "juniper",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1160.025/1169.940/1",
+      "zone": "gerolamo",
+      "wall": "#d9825d",
+      "leaf": "#9eae8f",
+      "family": "terracotta",
+      "joinery": "sage",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1170.025/1179.940/1",
+      "zone": "gerolamo",
+      "wall": "#e38b6e",
+      "leaf": "#9eae8f",
+      "family": "coral",
+      "joinery": "sage",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1180.025/1189.940/1",
+      "zone": "gerolamo",
+      "wall": "#cf8385",
+      "leaf": "#929263",
+      "family": "rose",
+      "joinery": "olive",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1190.025/1199.940/1",
+      "zone": "gerolamo",
+      "wall": "#e38b6e",
+      "leaf": "#729582",
+      "family": "coral",
+      "joinery": "bottle",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1200.025/1209.940/1",
+      "zone": "gerolamo",
+      "wall": "#da7665",
+      "leaf": "#729582",
+      "family": "coral",
+      "joinery": "bottle",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1210.025/1219.940/1",
+      "zone": "gerolamo",
+      "wall": "#c96d4e",
+      "leaf": "#beb9a6",
+      "family": "terracotta",
+      "joinery": "dove",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1240.025/1250.940/-1",
+      "zone": "gerolamo",
+      "wall": "#cd777d",
+      "leaf": "#6d8396",
+      "family": "rose",
+      "joinery": "marine",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1262.025/1270.940/-1",
+      "zone": "costa",
+      "wall": "#e2a252",
+      "leaf": "#6d8396",
+      "family": "ochre",
+      "joinery": "marine",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1271.025/1279.940/-1",
+      "zone": "costa",
+      "wall": "#87a8ba",
+      "leaf": "#956b5c",
+      "family": "blue",
+      "joinery": "oxblood",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1262.025/1270.940/1",
+      "zone": "costa",
+      "wall": "#e9a77c",
+      "leaf": "#729582",
+      "family": "apricot",
+      "joinery": "bottle",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1271.025/1279.940/1",
+      "zone": "costa",
+      "wall": "#839eae",
+      "leaf": "#956b5c",
+      "family": "blue",
+      "joinery": "oxblood",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1280.025/1289.940/-1",
+      "zone": "costa",
+      "wall": "#cf8385",
+      "leaf": "#6d8396",
+      "family": "rose",
+      "joinery": "marine",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1290.025/1299.940/-1",
+      "zone": "costa",
+      "wall": "#d69391",
+      "leaf": "#729582",
+      "family": "rose",
+      "joinery": "bottle",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1300.025/1309.940/-1",
+      "zone": "costa",
+      "wall": "#87a8ba",
+      "leaf": "#beb9a6",
+      "family": "blue",
+      "joinery": "dove",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1310.025/1319.940/-1",
+      "zone": "costa",
+      "wall": "#e7aa86",
+      "leaf": "#968069",
+      "family": "apricot",
+      "joinery": "walnut",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1280.025/1289.940/1",
+      "zone": "costa",
+      "wall": "#eab254",
+      "leaf": "#6d8396",
+      "family": "honey",
+      "joinery": "marine",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1290.025/1299.940/1",
+      "zone": "costa",
+      "wall": "#d69391",
+      "leaf": "#729582",
+      "family": "rose",
+      "joinery": "bottle",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1300.025/1309.940/1",
+      "zone": "costa",
+      "wall": "#cd777d",
+      "leaf": "#beb9a6",
+      "family": "rose",
+      "joinery": "dove",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1310.025/1319.940/1",
+      "zone": "costa",
+      "wall": "#dfc49c",
+      "leaf": "#929263",
+      "family": "sand",
+      "joinery": "olive",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1320.025/1329.940/-1",
+      "zone": "costa",
+      "wall": "#c96d4e",
+      "leaf": "#729582",
+      "family": "terracotta",
+      "joinery": "bottle",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1330.025/1339.940/-1",
+      "zone": "costa",
+      "wall": "#abbf9c",
+      "leaf": "#647c6d",
+      "family": "sage",
+      "joinery": "juniper",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1340.025/1349.940/-1",
+      "zone": "costa",
+      "wall": "#d9825d",
+      "leaf": "#729582",
+      "family": "terracotta",
+      "joinery": "bottle",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1320.025/1329.940/1",
+      "zone": "costa",
+      "wall": "#eaad4f",
+      "leaf": "#6d8396",
+      "family": "ochre",
+      "joinery": "marine",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1330.025/1339.940/1",
+      "zone": "costa",
+      "wall": "#e7aa86",
+      "leaf": "#6d8396",
+      "family": "apricot",
+      "joinery": "marine",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1340.025/1349.940/1",
+      "zone": "costa",
+      "wall": "#9bb18d",
+      "leaf": "#968069",
+      "family": "sage",
+      "joinery": "walnut",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1380.025/1389.940/-1",
+      "zone": "costa",
+      "wall": "#bc684c",
+      "leaf": "#beb9a6",
+      "family": "terracotta",
+      "joinery": "dove",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1390.025/1399.940/-1",
+      "zone": "costa",
+      "wall": "#dfc49c",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1380.025/1389.940/1",
+      "zone": "costa",
+      "wall": "#839eae",
+      "leaf": "#6d8396",
+      "family": "blue",
+      "joinery": "marine",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1390.025/1399.940/1",
+      "zone": "costa",
+      "wall": "#839eae",
+      "leaf": "#beb9a6",
+      "family": "blue",
+      "joinery": "dove",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1400.025/1409.940/-1",
+      "zone": "costa",
+      "wall": "#f1c36b",
+      "leaf": "#6d8396",
+      "family": "honey",
+      "joinery": "marine",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1410.025/1419.940/-1",
+      "zone": "costa",
+      "wall": "#f1c36b",
+      "leaf": "#9eae8f",
+      "family": "honey",
+      "joinery": "sage",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1420.025/1429.940/-1",
+      "zone": "costa",
+      "wall": "#9bb18d",
+      "leaf": "#6d8396",
+      "family": "sage",
+      "joinery": "marine",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1430.025/1439.940/-1",
+      "zone": "costa",
+      "wall": "#eaad4f",
+      "leaf": "#6d8396",
+      "family": "ochre",
+      "joinery": "marine",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1400.025/1409.940/1",
+      "zone": "costa",
+      "wall": "#839eae",
+      "leaf": "#968069",
+      "family": "blue",
+      "joinery": "walnut",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1410.025/1419.940/1",
+      "zone": "costa",
+      "wall": "#eab254",
+      "leaf": "#9eae8f",
+      "family": "honey",
+      "joinery": "sage",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1420.025/1429.940/1",
+      "zone": "costa",
+      "wall": "#e9a77c",
+      "leaf": "#9eae8f",
+      "family": "apricot",
+      "joinery": "sage",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1430.025/1439.940/1",
+      "zone": "costa",
+      "wall": "#eab254",
+      "leaf": "#6d8396",
+      "family": "honey",
+      "joinery": "marine",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1440.025/1451.440/-1",
+      "zone": "costa",
+      "wall": "#d9825d",
+      "leaf": "#beb9a6",
+      "family": "terracotta",
+      "joinery": "dove",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1451.525/1462.940/-1",
+      "zone": "costa",
+      "wall": "#e9a77c",
+      "leaf": "#9eae8f",
+      "family": "apricot",
+      "joinery": "sage",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1440.025/1451.440/1",
+      "zone": "costa",
+      "wall": "#e7aa86",
+      "leaf": "#929263",
+      "family": "apricot",
+      "joinery": "olive",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1451.525/1462.940/1",
+      "zone": "costa",
+      "wall": "#e9a77c",
+      "leaf": "#9eae8f",
+      "family": "apricot",
+      "joinery": "sage",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1463.025/1471.440/1",
+      "zone": "castelletto",
+      "wall": "#da7665",
+      "leaf": "#9eae8f",
+      "family": "coral",
+      "joinery": "sage",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1471.525/1479.940/1",
+      "zone": "castelletto",
+      "wall": "#eaad4f",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1480.025/1493.273/1",
+      "zone": "castelletto",
+      "wall": "#a2b598",
+      "leaf": "#beb9a6",
+      "family": "sage",
+      "joinery": "dove",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1493.358/1506.607/1",
+      "zone": "castelletto",
+      "wall": "#d59843",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1506.692/1519.940/1",
+      "zone": "castelletto",
+      "wall": "#cf8385",
+      "leaf": "#beb9a6",
+      "family": "rose",
+      "joinery": "dove",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1520.025/1529.940/-1",
+      "zone": "castelletto",
+      "wall": "#f1c36b",
+      "leaf": "#647c6d",
+      "family": "honey",
+      "joinery": "juniper",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1530.025/1539.940/-1",
+      "zone": "castelletto",
+      "wall": "#edc783",
+      "leaf": "#729582",
+      "family": "honey",
+      "joinery": "bottle",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1540.025/1549.940/-1",
+      "zone": "castelletto",
+      "wall": "#edc783",
+      "leaf": "#956b5c",
+      "family": "honey",
+      "joinery": "oxblood",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1550.025/1559.940/-1",
+      "zone": "castelletto",
+      "wall": "#d4bc92",
+      "leaf": "#929263",
+      "family": "sand",
+      "joinery": "olive",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1560.025/1569.940/-1",
+      "zone": "castelletto",
+      "wall": "#cf8385",
+      "leaf": "#729582",
+      "family": "rose",
+      "joinery": "bottle",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1570.025/1579.940/-1",
+      "zone": "castelletto",
+      "wall": "#e0a06e",
+      "leaf": "#968069",
+      "family": "apricot",
+      "joinery": "walnut",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1580.025/1589.940/-1",
+      "zone": "castelletto",
+      "wall": "#f1c36b",
+      "leaf": "#729582",
+      "family": "honey",
+      "joinery": "bottle",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1590.025/1599.940/-1",
+      "zone": "castelletto",
+      "wall": "#e0a06e",
+      "leaf": "#729582",
+      "family": "apricot",
+      "joinery": "bottle",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1580.025/1589.940/1",
+      "zone": "castelletto",
+      "wall": "#d69391",
+      "leaf": "#6d8396",
+      "family": "rose",
+      "joinery": "marine",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1590.025/1599.940/1",
+      "zone": "castelletto",
+      "wall": "#abbf9c",
+      "leaf": "#647c6d",
+      "family": "sage",
+      "joinery": "juniper",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1600.025/1609.940/-1",
+      "zone": "castelletto",
+      "wall": "#87a8ba",
+      "leaf": "#956b5c",
+      "family": "blue",
+      "joinery": "oxblood",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1610.025/1619.940/-1",
+      "zone": "castelletto",
+      "wall": "#e2a252",
+      "leaf": "#6d8396",
+      "family": "ochre",
+      "joinery": "marine",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1620.025/1629.940/-1",
+      "zone": "castelletto",
+      "wall": "#eab254",
+      "leaf": "#6d8396",
+      "family": "honey",
+      "joinery": "marine",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1630.025/1639.940/-1",
+      "zone": "castelletto",
+      "wall": "#e0a06e",
+      "leaf": "#6d8396",
+      "family": "apricot",
+      "joinery": "marine",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1600.025/1609.940/1",
+      "zone": "castelletto",
+      "wall": "#e38b6e",
+      "leaf": "#647c6d",
+      "family": "coral",
+      "joinery": "juniper",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1610.025/1619.940/1",
+      "zone": "castelletto",
+      "wall": "#839eae",
+      "leaf": "#6d8396",
+      "family": "blue",
+      "joinery": "marine",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1620.025/1629.940/1",
+      "zone": "castelletto",
+      "wall": "#edc783",
+      "leaf": "#647c6d",
+      "family": "honey",
+      "joinery": "juniper",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1630.025/1639.940/1",
+      "zone": "castelletto",
+      "wall": "#e69278",
+      "leaf": "#6d8396",
+      "family": "coral",
+      "joinery": "marine",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1640.025/1648.940/-1",
+      "zone": "castelletto",
+      "wall": "#e38b6e",
+      "leaf": "#647c6d",
+      "family": "coral",
+      "joinery": "juniper",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1649.025/1657.940/-1",
+      "zone": "castelletto",
+      "wall": "#87a8ba",
+      "leaf": "#6d8396",
+      "family": "blue",
+      "joinery": "marine",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1640.025/1648.940/1",
+      "zone": "castelletto",
+      "wall": "#e2a252",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1649.025/1657.940/1",
+      "zone": "castelletto",
+      "wall": "#a2b598",
+      "leaf": "#beb9a6",
+      "family": "sage",
+      "joinery": "dove",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1658.025/1668.940/-1",
+      "zone": "villa",
+      "wall": "#cf8385",
+      "leaf": "#729582",
+      "family": "rose",
+      "joinery": "bottle",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1669.025/1679.940/-1",
+      "zone": "villa",
+      "wall": "#eaad4f",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1658.025/1668.940/1",
+      "zone": "villa",
+      "wall": "#87a8ba",
+      "leaf": "#6d8396",
+      "family": "blue",
+      "joinery": "marine",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1669.025/1679.940/1",
+      "zone": "villa",
+      "wall": "#839eae",
+      "leaf": "#647c6d",
+      "family": "blue",
+      "joinery": "juniper",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1680.025/1689.940/-1",
+      "zone": "villa",
+      "wall": "#e6ceac",
+      "leaf": "#647c6d",
+      "family": "sand",
+      "joinery": "juniper",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1690.025/1699.940/-1",
+      "zone": "villa",
+      "wall": "#d59843",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1700.025/1709.940/-1",
+      "zone": "villa",
+      "wall": "#e6ceac",
+      "leaf": "#929263",
+      "family": "sand",
+      "joinery": "olive",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1710.025/1719.940/-1",
+      "zone": "villa",
+      "wall": "#eab254",
+      "leaf": "#729582",
+      "family": "honey",
+      "joinery": "bottle",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1680.025/1689.940/1",
+      "zone": "villa",
+      "wall": "#eab254",
+      "leaf": "#729582",
+      "family": "honey",
+      "joinery": "bottle",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1690.025/1699.940/1",
+      "zone": "villa",
+      "wall": "#dfc49c",
+      "leaf": "#956b5c",
+      "family": "sand",
+      "joinery": "oxblood",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1700.025/1709.940/1",
+      "zone": "villa",
+      "wall": "#e0a06e",
+      "leaf": "#9eae8f",
+      "family": "apricot",
+      "joinery": "sage",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1710.025/1719.940/1",
+      "zone": "villa",
+      "wall": "#92aec0",
+      "leaf": "#beb9a6",
+      "family": "blue",
+      "joinery": "dove",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1720.025/1729.940/-1",
+      "zone": "villa",
+      "wall": "#92aec0",
+      "leaf": "#968069",
+      "family": "blue",
+      "joinery": "walnut",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1730.025/1739.940/-1",
+      "zone": "villa",
+      "wall": "#87a8ba",
+      "leaf": "#beb9a6",
+      "family": "blue",
+      "joinery": "dove",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1740.025/1749.940/-1",
+      "zone": "villa",
+      "wall": "#dfc49c",
+      "leaf": "#6d8396",
+      "family": "sand",
+      "joinery": "marine",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1750.025/1759.940/-1",
+      "zone": "villa",
+      "wall": "#e6ceac",
+      "leaf": "#956b5c",
+      "family": "sand",
+      "joinery": "oxblood",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1720.025/1729.940/1",
+      "zone": "villa",
+      "wall": "#e6ceac",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1730.025/1739.940/1",
+      "zone": "villa",
+      "wall": "#cf8385",
+      "leaf": "#6d8396",
+      "family": "rose",
+      "joinery": "marine",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1740.025/1749.940/1",
+      "zone": "villa",
+      "wall": "#87a8ba",
+      "leaf": "#968069",
+      "family": "blue",
+      "joinery": "walnut",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1750.025/1759.940/1",
+      "zone": "villa",
+      "wall": "#d4bc92",
+      "leaf": "#929263",
+      "family": "sand",
+      "joinery": "olive",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1760.025/1772.273/1",
+      "zone": "villa",
+      "wall": "#e6ceac",
+      "leaf": "#929263",
+      "family": "sand",
+      "joinery": "olive",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1772.358/1784.607/1",
+      "zone": "villa",
+      "wall": "#e6ceac",
+      "leaf": "#956b5c",
+      "family": "sand",
+      "joinery": "oxblood",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1784.692/1796.940/1",
+      "zone": "villa",
+      "wall": "#f1c36b",
+      "leaf": "#647c6d",
+      "family": "honey",
+      "joinery": "juniper",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1800.025/1809.940/-1",
+      "zone": "carbonara",
+      "wall": "#e38b6e",
+      "leaf": "#647c6d",
+      "family": "coral",
+      "joinery": "juniper",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1810.025/1819.940/-1",
+      "zone": "carbonara",
+      "wall": "#f1c36b",
+      "leaf": "#729582",
+      "family": "honey",
+      "joinery": "bottle",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1820.025/1829.940/-1",
+      "zone": "carbonara",
+      "wall": "#e9a77c",
+      "leaf": "#729582",
+      "family": "apricot",
+      "joinery": "bottle",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1830.025/1839.940/-1",
+      "zone": "carbonara",
+      "wall": "#d9825d",
+      "leaf": "#647c6d",
+      "family": "terracotta",
+      "joinery": "juniper",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1800.025/1809.940/1",
+      "zone": "carbonara",
+      "wall": "#e9a77c",
+      "leaf": "#9eae8f",
+      "family": "apricot",
+      "joinery": "sage",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1810.025/1819.940/1",
+      "zone": "carbonara",
+      "wall": "#eab254",
+      "leaf": "#6d8396",
+      "family": "honey",
+      "joinery": "marine",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1820.025/1829.940/1",
+      "zone": "carbonara",
+      "wall": "#d69391",
+      "leaf": "#9eae8f",
+      "family": "rose",
+      "joinery": "sage",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1830.025/1839.940/1",
+      "zone": "carbonara",
+      "wall": "#e38b6e",
+      "leaf": "#9eae8f",
+      "family": "coral",
+      "joinery": "sage",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1840.025/1853.273/-1",
+      "zone": "carbonara",
+      "wall": "#eab254",
+      "leaf": "#956b5c",
+      "family": "honey",
+      "joinery": "oxblood",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1853.358/1866.607/-1",
+      "zone": "carbonara",
+      "wall": "#e9a77c",
+      "leaf": "#929263",
+      "family": "apricot",
+      "joinery": "olive",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1866.692/1879.940/-1",
+      "zone": "carbonara",
+      "wall": "#edc783",
+      "leaf": "#9eae8f",
+      "family": "honey",
+      "joinery": "sage",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1840.025/1849.940/1",
+      "zone": "carbonara",
+      "wall": "#e7aa86",
+      "leaf": "#6d8396",
+      "family": "apricot",
+      "joinery": "marine",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1850.025/1859.940/1",
+      "zone": "carbonara",
+      "wall": "#f1c36b",
+      "leaf": "#956b5c",
+      "family": "honey",
+      "joinery": "oxblood",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1860.025/1869.940/1",
+      "zone": "carbonara",
+      "wall": "#9bb18d",
+      "leaf": "#beb9a6",
+      "family": "sage",
+      "joinery": "dove",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1870.025/1879.940/1",
+      "zone": "carbonara",
+      "wall": "#bc684c",
+      "leaf": "#647c6d",
+      "family": "terracotta",
+      "joinery": "juniper",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1880.025/1887.940/-1",
+      "zone": "carbonara",
+      "wall": "#bc684c",
+      "leaf": "#729582",
+      "family": "terracotta",
+      "joinery": "bottle",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1880.025/1887.940/1",
+      "zone": "carbonara",
+      "wall": "#d9825d",
+      "leaf": "#729582",
+      "family": "terracotta",
+      "joinery": "bottle",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1888.025/1898.607/-1",
+      "zone": "incarnazione",
+      "wall": "#e2a252",
+      "leaf": "#6d8396",
+      "family": "ochre",
+      "joinery": "marine",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1898.692/1909.273/-1",
+      "zone": "incarnazione",
+      "wall": "#e6ceac",
+      "leaf": "#6d8396",
+      "family": "sand",
+      "joinery": "marine",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1909.358/1919.940/-1",
+      "zone": "incarnazione",
+      "wall": "#bc684c",
+      "leaf": "#9eae8f",
+      "family": "terracotta",
+      "joinery": "sage",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1888.025/1898.607/1",
+      "zone": "incarnazione",
+      "wall": "#d9825d",
+      "leaf": "#beb9a6",
+      "family": "terracotta",
+      "joinery": "dove",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1898.692/1909.273/1",
+      "zone": "incarnazione",
+      "wall": "#d4bc92",
+      "leaf": "#956b5c",
+      "family": "sand",
+      "joinery": "oxblood",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1909.358/1919.940/1",
+      "zone": "incarnazione",
+      "wall": "#e7aa86",
+      "leaf": "#6d8396",
+      "family": "apricot",
+      "joinery": "marine",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "1920.025/1932.940/-1",
+      "zone": "incarnazione",
+      "wall": "#dfc49c",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1920.025/1932.940/1",
+      "zone": "incarnazione",
+      "wall": "#cf8385",
+      "leaf": "#6d8396",
+      "family": "rose",
+      "joinery": "marine",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1933.025/1941.940/1",
+      "zone": "turchine",
+      "wall": "#e38b6e",
+      "leaf": "#6d8396",
+      "family": "coral",
+      "joinery": "marine",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1942.025/1950.940/1",
+      "zone": "turchine",
+      "wall": "#d69391",
+      "leaf": "#6d8396",
+      "family": "rose",
+      "joinery": "marine",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1951.025/1959.940/1",
+      "zone": "turchine",
+      "wall": "#92aec0",
+      "leaf": "#968069",
+      "family": "blue",
+      "joinery": "walnut",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1960.025/1969.190/-1",
+      "zone": "turchine",
+      "wall": "#e7aa86",
+      "leaf": "#968069",
+      "family": "apricot",
+      "joinery": "walnut",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1969.275/1978.440/-1",
+      "zone": "turchine",
+      "wall": "#cf8385",
+      "leaf": "#929263",
+      "family": "rose",
+      "joinery": "olive",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1978.525/1987.690/-1",
+      "zone": "turchine",
+      "wall": "#dfc49c",
+      "leaf": "#956b5c",
+      "family": "sand",
+      "joinery": "oxblood",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1987.775/1996.940/-1",
+      "zone": "turchine",
+      "wall": "#839eae",
+      "leaf": "#647c6d",
+      "family": "blue",
+      "joinery": "juniper",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "1960.025/1969.190/1",
+      "zone": "turchine",
+      "wall": "#e69278",
+      "leaf": "#6d8396",
+      "family": "coral",
+      "joinery": "marine",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "1969.275/1978.440/1",
+      "zone": "turchine",
+      "wall": "#cd777d",
+      "leaf": "#beb9a6",
+      "family": "rose",
+      "joinery": "dove",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "1978.525/1987.690/1",
+      "zone": "turchine",
+      "wall": "#92aec0",
+      "leaf": "#956b5c",
+      "family": "blue",
+      "joinery": "oxblood",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "1987.775/1996.940/1",
+      "zone": "turchine",
+      "wall": "#e38b6e",
+      "leaf": "#beb9a6",
+      "family": "coral",
+      "joinery": "dove",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "2000.025/2009.940/-1",
+      "zone": "nicolosio",
+      "wall": "#d59843",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "2010.025/2019.940/-1",
+      "zone": "nicolosio",
+      "wall": "#e9a77c",
+      "leaf": "#6d8396",
+      "family": "apricot",
+      "joinery": "marine",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "2020.025/2029.940/-1",
+      "zone": "nicolosio",
+      "wall": "#e6ceac",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "2030.025/2039.940/-1",
+      "zone": "nicolosio",
+      "wall": "#eaad4f",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "2000.025/2009.940/1",
+      "zone": "nicolosio",
+      "wall": "#cd777d",
+      "leaf": "#929263",
+      "family": "rose",
+      "joinery": "olive",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "2010.025/2019.940/1",
+      "zone": "nicolosio",
+      "wall": "#bc684c",
+      "leaf": "#9eae8f",
+      "family": "terracotta",
+      "joinery": "sage",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "2040.025/2053.273/-1",
+      "zone": "nicolosio",
+      "wall": "#dfc49c",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#c6b99e",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "2053.358/2066.607/-1",
+      "zone": "nicolosio",
+      "wall": "#d9825d",
+      "leaf": "#beb9a6",
+      "family": "terracotta",
+      "joinery": "dove",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "2066.692/2079.940/-1",
+      "zone": "nicolosio",
+      "wall": "#d4bc92",
+      "leaf": "#729582",
+      "family": "sand",
+      "joinery": "bottle",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "2053.358/2066.607/1",
+      "zone": "nicolosio",
+      "wall": "#87a8ba",
+      "leaf": "#6d8396",
+      "family": "blue",
+      "joinery": "marine",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "2066.692/2079.940/1",
+      "zone": "nicolosio",
+      "wall": "#92aec0",
+      "leaf": "#956b5c",
+      "family": "blue",
+      "joinery": "oxblood",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e2eddf"
+    },
+    {
+      "id": "2080.025/2089.940/1",
+      "zone": "nicolosio",
+      "wall": "#d59843",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "2090.025/2099.940/1",
+      "zone": "nicolosio",
+      "wall": "#e38b6e",
+      "leaf": "#647c6d",
+      "family": "coral",
+      "joinery": "juniper",
+      "v2Wall": "#c3acc0",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "2100.025/2109.940/1",
+      "zone": "nicolosio",
+      "wall": "#cf8385",
+      "leaf": "#beb9a6",
+      "family": "rose",
+      "joinery": "dove",
+      "v2Wall": "#d9c3a5",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "2110.025/2119.940/1",
+      "zone": "nicolosio",
+      "wall": "#e7aa86",
+      "leaf": "#729582",
+      "family": "apricot",
+      "joinery": "bottle",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "2120.025/2129.607/-1",
+      "zone": "nicolosio",
+      "wall": "#a2b598",
+      "leaf": "#929263",
+      "family": "sage",
+      "joinery": "olive",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "2129.692/2139.273/-1",
+      "zone": "nicolosio",
+      "wall": "#cd777d",
+      "leaf": "#729582",
+      "family": "rose",
+      "joinery": "bottle",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "2139.358/2148.940/-1",
+      "zone": "nicolosio",
+      "wall": "#abbf9c",
+      "leaf": "#929263",
+      "family": "sage",
+      "joinery": "olive",
+      "v2Wall": "#c6b6a1",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "2120.025/2129.607/1",
+      "zone": "nicolosio",
+      "wall": "#eaad4f",
+      "leaf": "#6d8396",
+      "family": "ochre",
+      "joinery": "marine",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "2129.692/2139.273/1",
+      "zone": "nicolosio",
+      "wall": "#e0a06e",
+      "leaf": "#729582",
+      "family": "apricot",
+      "joinery": "bottle",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#f1f1dd"
+    },
+    {
+      "id": "2139.358/2148.940/1",
+      "zone": "nicolosio",
+      "wall": "#c96d4e",
+      "leaf": "#beb9a6",
+      "family": "terracotta",
+      "joinery": "dove",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "2149.025/2159.940/-1",
+      "zone": "zecca",
+      "wall": "#e6ceac",
+      "leaf": "#647c6d",
+      "family": "sand",
+      "joinery": "juniper",
+      "v2Wall": "#d4a691",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "2149.025/2159.940/1",
+      "zone": "zecca",
+      "wall": "#bc684c",
+      "leaf": "#729582",
+      "family": "terracotta",
+      "joinery": "bottle",
+      "v2Wall": "#d8bc96",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "2160.025/2169.940/-1",
+      "zone": "zecca",
+      "wall": "#eaad4f",
+      "leaf": "#729582",
+      "family": "ochre",
+      "joinery": "bottle",
+      "v2Wall": "#d4ad93",
+      "v2Leaf": "#f2eee4"
+    },
+    {
+      "id": "2170.025/2179.940/-1",
+      "zone": "zecca",
+      "wall": "#e7aa86",
+      "leaf": "#929263",
+      "family": "apricot",
+      "joinery": "olive",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "2190.025/2199.940/-1",
+      "zone": "zecca",
+      "wall": "#e9a77c",
+      "leaf": "#929263",
+      "family": "apricot",
+      "joinery": "olive",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e4ebdf"
+    },
+    {
+      "id": "2180.025/2189.940/1",
+      "zone": "zecca",
+      "wall": "#da7665",
+      "leaf": "#6d8396",
+      "family": "coral",
+      "joinery": "marine",
+      "v2Wall": "#c5ab8d",
+      "v2Leaf": "#f0e9cf"
+    },
+    {
+      "id": "2190.025/2199.940/1",
+      "zone": "zecca",
+      "wall": "#e0a06e",
+      "leaf": "#929263",
+      "family": "apricot",
+      "joinery": "olive",
+      "v2Wall": "#d2ad83",
+      "v2Leaf": "#e4ebdf"
+    }
+  ]
+}

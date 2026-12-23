@@ -47,6 +47,8 @@ diff=[float(np.abs(a-b).mean()) for k,a in enumerate(cells) for b in cells[k+1:]
 assert min(diff)>10 and all(float(c.std((0,1)).mean())>7 for c in cells),(diff,[c.std() for c in cells])
 out['atlases']['windowInsetAtlas']={'pixels':[1024,1024],'distinctCells':len(cells),'minimumPairDifference8bit':round(min(diff),2)}
 v2=json.loads((root/'docs/art/v2/materials.json').read_text())
+v3=root/'docs/art/v3/surface-overrides.json'
+if v3.exists():v2.update(json.loads(v3.read_text()))
 assert all(m['materials'][k]==rec for k,rec in v2.items())
 assert all(k in v2 for k in ('plaster','plaster_spalled','rubble_wall','creuza','creuza_lane','stair','stair_nose','painted_shutter'))
 sources=json.loads((root/'docs/art/v2/source-lock.json').read_text());used={n for r in v2.values() if not r['source'].startswith('Original') for n in r['source'].split('+')}
@@ -69,7 +71,7 @@ far=json.loads((p/'city-front-varied.json').read_text());f=np.asarray(Image.open
 assert f.shape==(1024,1024,3) and far['columns']*far['floors']==30
 diff=[round(float(np.mean(abs(f[:,0]-f[:,-1]))),3),round(float(np.mean(abs(f[0]-f[-1]))),3)];assert max(diff)<3
 out['farFacade']={'pixels':[1024,1024],'storeys':5,'windowPlacements':30,'edgeColorErrorXY8bit':diff}
-budget=json.loads((root/'docs/art/v2/texture-budget.json').read_text());compact=m['compactTextures']['files'];dims=budget['sourcesAndCompactPixels']
+budget=json.loads((root/('docs/art/v3/texture-budget.json' if v3.exists() else 'docs/art/v2/texture-budget.json')).read_text());compact=m['compactTextures']['files'];dims=budget['sourcesAndCompactPixels']
 assert set(compact)=={n for n,v in dims.items() if v['fullPixels']!=v['compactPixels']}
 totals={k:0 for k in ('assetBytes','gpuRGBA8MippedBytes','baseRGBA8Bytes')}
 for n,rec in dims.items():

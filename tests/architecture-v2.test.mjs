@@ -42,8 +42,8 @@ test('all near-field landmark additions respect a handlebar envelope except func
 
 
 test('current end-to-end facade QA covers all sectors, the deliberately open gardens and the narrowest shuttered alley',()=>{
- const r=JSON.parse(readFileSync(new URL('../docs/v2-qa/architecture-audit.json',import.meta.url)));
- for(const [name,expected] of Object.entries(r.fingerprint))assert.equal(createHash('sha256').update(readFileSync(new URL('../dist/'+name,import.meta.url))).digest('hex'),expected,'geometry changed; rerun node tools/audit_course_buildings.mjs docs/v2-qa/architecture-audit.json');
+ const r=JSON.parse(readFileSync(new URL('../docs/v3-qa/architecture-audit.json',import.meta.url)));
+ for(const [name,expected] of Object.entries(r.fingerprint))assert.equal(createHash('sha256').update(readFileSync(new URL('../dist/'+name,import.meta.url))).digest('hex'),expected,'geometry changed; rerun node tools/audit_course_buildings.mjs docs/v3-qa/architecture-audit.json');
  assert.equal(r.perSector.length,14);assert.equal(r.perSector.filter(s=>s.buildings===0).map(s=>s.id).join(','),'pratone');
  assert(r.totals.buildings>=230&&r.totals.openings>=2000&&r.totals.shutters>=4000&&r.totals.tiltedPanels>=200&&r.totals.balconies>=190);
  assert(r.qualifiedSections>=30000);for(const s of r.perSector.filter(s=>s.buildings))assert.ok(s.minFacadeMargin.metres>.32, s.id+': '+s.minFacadeMargin.metres);

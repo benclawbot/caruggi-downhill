@@ -1,0 +1,17 @@
+# V3 — tilt riding and visual detail
+
+## Mobile input
+- The browser requests device orientation from an actual user gesture where the permission API exists ([standard](https://www.w3.org/TR/orientation-event/)). No motion data leaves the device. Relative gravity projection uses the natural device-frame beta/gamma rotation and compensates for the viewport orientation angle; calibrated in a comfortable neutral position during starting/resuming countdowns. A dead zone and filter suppress small jitters. Sensor permissions/unavailability are surfaced; there are no on-screen steering arrows or separate brake controls.
+- Hold any part of the ride surface except the Jump button to brake; pointers are tracked separately, so a second finger can jump while the first keeps braking. Releasing, cancellation, focus loss and pausing clear held contacts. The only active on-screen mobile gameplay button is Jump (tap to jump; hold for 1.3 seconds to pause). Desktop keyboard/gamepad controls are retained.
+- V2 physics and personal best records remain intact: tests drive this same simulation through synthetic portrait/landscape sensor inputs. A 30 Hz synthetic tilt + held digital brake pilot completed the actual 2,200 m in 166.78 s, 79.36 km/h peak, all 11 landings and no wall contacts. This is not a physical handset test.
+- Optional Tilt sensitivity (Standard / Sensitive / Relaxed) is available from Ride settings before the ride, not as a driving button.
+
+## Visual pass
+The palette is a reference-inspired Mediterranean limewash, not a documented survey. At the same 245 street parcels V3 has 27 distinct wall colors (V2 had 9) and 8 shutter finishes (V2 had 5). Near pigment chroma is 52.7% higher at the median of the same parcel measurements; stone and road retain restrained tones. [Paired palette swatches](art/v3/same-parcel-material-swatches.jpg) and [matched game cameras](v3-qa/side-by-side.jpg) show this at the same locations. The mobile texture budget is unchanged.
+
+Road and ramp detail uses actual geometry: 1,145 boards across 286 m and 18 deck runs, staggered joins, fastener heads, wear, cross-bearer ends, embedded road chips, drains/grates and patch repairs. The largest decorated 40 m chunk has 17,072 triangles versus 15,872 in V2, staying within the tested graphics profile. Hardware is no more than 10.9 mm above the same nominal banked ride surface in the vertex check; no new boards bridge jump gaps. Path and physics files are byte-identical to V2. [Surface audit](v3-qa/surface-audit.json) · [Actual surface crops](v3-qa/surface-crops.jpg).
+
+Native full/compact shader checks and 15-second actual riding evidence are in [V3 visual QA](v3-qa/README.md). These are real rendered game frames, not a photoreal city survey or physical Android benchmark.
+
+### Browser interaction QA
+A managed Chrome browser ran the actual game in a test-only iframe with synthetic coarse pointer, sensor readings and permission responses: all 11 checks passed, including denied permission before starting, granted permission and calibration, only Jump visible, brake anywhere, simultaneous jump/brake, cancellation, tap release, long-press pause, recalibrating resume and back to menu. To reproduce, copy `tests/mobile-tilt-browser.html` to a temporary copy of `dist/`, serve that copy and visit the harness. Do not publish the harness as part of the runtime. These checks validate game event logic, not the orientation sensor or physical screen on a particular mobile phone.
