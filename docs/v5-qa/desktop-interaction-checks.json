@@ -1,0 +1,34 @@
+{
+  "test": "Managed desktop Chrome, final World Tour scene",
+  "result": "passed",
+  "cssViewport": [
+    1363,
+    936
+  ],
+  "renderer": "production software-3d; no driver acceleration or physical controller implied",
+  "sourceFilesSHA256": {
+    "dist/index.html": "5c276c463e4bcaca5995967933e05b56273c3f71eefdc6dedab8302f98cf7059",
+    "dist/main.js": "9e1b81ff7a515e6f188dbc19d68b7248269f97d3f883888fb0c02aacc3aed920",
+    "dist/style.css": "1da053b9b3e9fcab01e137aba15e8a3d8eb75831988031716ee257e159af6f76",
+    "dist/js/render.js": "f393feec9137c931e99f6078b3ab288472206dd973c8bf91dccac26e00007124",
+    "dist/js/raster.js": "aa8a221834840e8d499d37875ef3ac8e42aaa8d9954e90b0ae6bf7c0bf46847d",
+    "dist/js/world.js": "ac5412491c7fc2c9fe0a3f5524449ec5d577769ea9d5d53b5731c3f9b0406950",
+    "dist/js/tour-world.js": "9968ba1edade55b7baa8c0456bf08c7361376431cc8e6a0a740fb3f8ae1214d5",
+    "dist/js/tour-art.js": "2298679ef7be345398caee8068250ed1d6ab4653527abde1d24776f8b404236f",
+    "dist/js/living-city.js": "85fb33ffb4186cf98c5779be544388bd44dad2404aad36561d100adf93f7102d",
+    "dist/js/ghost-replay.js": "717344164462b7ff1e8b70ae1e9f9360060f1e6069556f1062a2ed54e0d687c6",
+    "dist/js/race-history.js": "ec52da3450362b16b374e46333b160e4712b9106428dc860215731385a74a8d8",
+    "dist/tour-routes.mjs": "95f46806928a515c3fd966276d5d86bceeaa31bd33b7cbe41d7bb15cd69b6ead",
+    "dist/tour.mjs": "edd9ec16eb9bf7e85a85b023a7ae1b4f626f7eed57c9729dc32d40c639a04df3"
+  },
+  "fixture": "Private test copy of frozen dist. HTML alone added isolated preferences and a standard Gamepad data source controlled by keys. The in-game UI, world loading, controller polling, physics, fullscreen and renderer were unmodified. No fixture in production.",
+  "verified": [
+    "Fresh home menu loaded, with Genoa selected. Four course choices, badges and real elevation profiles were visible.",
+    "Standard D-pad Down focused Valparaíso and A selected it. A second switch to Taxco updated city, distance, ascent/descent, and nine-sector guide.",
+    "Settings cycled Adaptive → High → Light. The renderer identified itself as Software fallback.",
+    "Entered Taxco practice at 70 m (Callejón del Platero). Actual game fullscreen was active. HUD showed PRACTICE 02/9, speed 9 km/h and station 71/1280 at 0:00.57.",
+    "Gamepad Start opened pause. D-pad Down moved from Continue riding to Back to checkpoint. Main menu restored Taxco in fullscreen with graphics Light.",
+    "Without restarting the browser, switched to Genoa, set graphics back to Adaptive and started a full ranked ride at the original failure location. Remained in actual fullscreen, advanced to 23 m and 34 km/h in 4.69 s, and gamepad Start paused successfully."
+  ],
+  "interpretation": "The earlier remote renderer loss was not reproduced in this final-source desktop smoke on either Light or Adaptive in real fullscreen. This is a short regression, not a long-run memory, frame-rate or physical-hardware guarantee."
+}

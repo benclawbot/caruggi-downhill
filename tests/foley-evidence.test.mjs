@@ -1,7 +1,7 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';
 const root=new URL('../',import.meta.url),hash=p=>createHash('sha256').update(fs.readFileSync(new URL(p,root))).digest('hex'),dir='docs/v4-qa/audio/';
-const report=JSON.parse(fs.readFileSync(new URL(dir+'physics-foley-results.json',root)));
-test('V4 sound evidence matches actual physics and audio code; real stereo braking, loaded/airborne wheels and scaled touchdown passed all three rates',()=>{
+const report=JSON.parse(fs.readFileSync(new URL('docs/v5-qa/audio/physics-foley-results.json',root)));
+test('V5 sound evidence matches actual physics and audio code; real stereo braking, loaded/airborne wheels and scaled touchdown passed all three rates',()=>{
  for(const [file,h] of Object.entries(report.sourceSha256))assert.equal(hash(file),h,'Audio/physics source changed: rerun tests/ride-foley.mjs');
  assert.equal(Object.keys(report.sourceSha256).length,6);assert(report.highSpeedTrace.kmh>75);assert(report.hardLanding.airtime>1);assert(report.hardLanding.verticalSpeed>report.softLanding.verticalSpeed*3);
  assert.deepEqual(report.sampleRates.map(r=>r.sampleRate),[44100,48000,96000]);

@@ -1,12 +1,31 @@
 ![Caruggi Downhill — Genova urban MTB time trial](docs/cover/caruggi-downhill-hero.jpg)
 
-# Caruggi Downhill — V4
+# Caruggi Downhill — V5 World Tour
 
 **[Play in your browser](https://caruggi-downhill.benclawbot.chatgpt.site/)** · [Course map & references](docs/course-reference.md) · [Real engine captures](docs/qa/README.md) · [POV comparison: matched and missing](docs/reference-comparison.md)
 
-A first-person, single-player mountain-bike time trial from the Righi funicular terrace through the stepped streets of Genoa to Largo della Zecca. You steer the bike, scrub speed, choose a line and carry momentum off drops. It isn’t a video with a steering overlay.
+A first-person, single-player mountain-bike time trial across four original urban courses inspired by Genoa, Valparaíso, Taxco and Lisbon. You steer the bike, scrub speed, choose a line and carry momentum off drops. It isn’t a video with a steering overlay.
 
-The course is **2,200 metres long** with **279 metres of descent**, 14 sectors, two banked sharkfins, a scaffold drop, a vaulted passage, ten intermediate timing checkpoints and a sprint into Zecca. The guide lets you practise from any sector. Only a full ride from the start can set the personal best stored in your browser.
+The original Genoa course is **2,200 metres long** with **279 metres of descent**, 14 sectors, two banked sharkfins, a scaffold drop, a vaulted passage, ten intermediate timing checkpoints and a sprint into Zecca. Choose a city and ride the full route or practise an individual sector. Personal bests and ghost traces are saved locally per course.
+
+## World Tour
+
+| City | In-game distance | Vertical descent | Riding character | Map |
+|---|---:|---:|---|---|
+| Genoa, Italy | 2.20 km | 279 m | Narrow Ligurian alleys, steep stairs, scaffold drops | [Map + profile](docs/v5-qa/maps/genova-righi-zecca.svg) |
+| Valparaíso, Chile | 1.52 km | 216 m | Colorful hillside lanes, long staircases, rooftops and port views | [Map + profile](docs/v5-qa/maps/valparaiso.svg) |
+| Taxco, Mexico | 1.28 km | 181 m | White stucco, red-tile roofs, tight stone switchbacks | [Map + profile](docs/v5-qa/maps/taxco.svg) |
+| Lisbon, Portugal | 1.40 km | 122 m | Azulejo façades, patterned pavement, tram plaza and river slopes | [Map + profile](docs/v5-qa/maps/lisbon.svg) |
+
+The maps show the actual authored game coordinates, checkpoint sequence and elevation, not public-road navigation or surveyed race data. See [course sources and technical verification](docs/v5-qa/courses.md).
+
+![Four course gameplay screenshots](docs/v5-qa/native/world-tour.jpg)
+
+## Ghost racing and replay
+
+Complete a valid run to save a course-specific personal-best trace. Subsequent runs show a non-colliding ghost and signed overall/sector differences. From pause, finish or Replay room, view the recorded ride from multiple external cameras or watch your best jumps at 35% speed. Earlier best times remain preserved; an older time without a trace does not generate a fictional opponent.
+
+![Recorded ghost and cinematic replay](docs/v5-qa/native/ghost-replay.jpg)
 
 ## Ride
 
@@ -22,7 +41,7 @@ On a phone, tilt is the sole steering input. The **Steering sensitivity** slider
 
 ## How close to the real ride?
 
-V4 retains the V3 reference-led course, riding physics and mobile controls while repairing building envelopes, adding realistic braking hand movement and recorded bicycle sound, and expanding steering settings. The setting and landmark sequence follow the 2024 Genoa event and the [specific rider POV](https://youtu.be/iWWUSiERE2I). The starting terrace, red-brick *creuze* with stone nosings, garden bank, Cavallo hairpin, Costa road gap, Castelletto drop, Carbonara bank and final city sectors are identifiable. The geometry is authored for riding with touch, a keyboard or a pad. It is **not a surveyed reproduction, an official event product, or a frame-for-frame match**. The linked reference comparison distinguishes direct visual evidence from reconstruction. No reference-video pictures, logos, audio or footage ship in the game.
+V5 retains the established Genoa course, riding physics, closed building envelopes, brake hand movement, recorded bicycle sound, and mobile steering settings. The three new courses are original city-inspired interpretations, not official event tracks. The setting and landmark sequence follow the 2024 Genoa event and the [specific rider POV](https://youtu.be/iWWUSiERE2I). The starting terrace, red-brick *creuze* with stone nosings, garden bank, Cavallo hairpin, Costa road gap, Castelletto drop, Carbonara bank and final city sectors are identifiable. The geometry is authored for riding with touch, a keyboard or a pad. It is **not a surveyed reproduction, an official event product, or a frame-for-frame match**. The linked reference comparison distinguishes direct visual evidence from reconstruction. No reference-video pictures, logos, audio or footage ship in the game.
 
 ![San Simone from the actual 3D renderer](docs/qa/egl-0122.jpg)
 
@@ -42,10 +61,11 @@ The start script uses Python 3's standard static-file server. A static host can 
 - Fixed-step rider/bike dynamics: gravity, real aerodynamic drag, cadence-limited pedal torque, brake load transfer, independent front/rear suspension, lean, and stair-edge impacts. Three deterministic full-course runs (manual, assisted, and mobile-style input) all cleared 11 landings and 10 checkpoints with zero wall contacts. The assisted benchmark reached 79.4 km/h in 2:42.84. Details and event-speed caveats: [riding model](docs/ride-dynamics.md).
 - Streamed 40 m chunks with reference-led authored elevations, tight hillside passages and asymmetric street buildings. 245 street parcels contain physical window recesses, individual angled shutters, brick and plaster relief, projecting cornices, balconies and drainpipes. The geometry is not cadastral or photogrammetric.
 - Three.js WebGL 2: locally bundled color, normal and roughness maps, contact shading, directional shadows, filmic tone mapping, independent stabilized helmet camera and depth-aware speed motion cues. The lower-detail software fallback shares the same geometry and rider simulation.
-- Web Audio wind, tyre, road, drivetrain, freehub, brake, crowd and impact layers, with a local CC0 field-recorded bike sound bank and procedural fallback. Brake levers and index fingers move with actual pressure. All 1,439 audited building envelopes and 108 retaining walls are closed. Speed-dependent helmet pressure and air turbulence communicate acceleration without fake engine sounds. The app never opens a microphone.
+- Web Audio wind, tyre, road, drivetrain, freehub, brake, crowd and impact layers, with a local CC0 field-recorded bike sound bank and procedural fallback. Brake levers and index fingers move with actual pressure. All 1,439 audited building envelopes and 108 retaining walls are closed. Speed-dependent helmet pressure and air turbulence communicate acceleration without fake engine sounds. The app never opens a microphone. V5 adds bounded stair/landing camera feedback and speed-dependent wind with reduced-motion support.
+- Streaming animated street crews, flags, marshals and real street details along the four routes; [provenance and tests](docs/v5-qa/city/README.md).
 - [Visual verification](docs/qa/README.md), [artwork provenance](docs/cover/README.md) and [course geometry](dist/course.mjs).
 
-[V4 improvements](docs/v4-change-notes.md) · [V3 controls and visual upgrades](docs/v3-change-notes.md) · [V2 speed benchmarks](docs/v2-change-notes.md)
+[V5 World Tour](docs/v5-change-notes.md) · [V4 improvements](docs/v4-change-notes.md) · [V3 controls and visual upgrades](docs/v3-change-notes.md) · [V2 speed benchmarks](docs/v2-change-notes.md)
 
 ## Verify
 

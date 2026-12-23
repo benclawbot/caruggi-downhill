@@ -202,11 +202,13 @@ export class Cockpit{
   // rendered in relative coordinates rather than rolling an entire screen.
   const relRoll=clamp(bike-roll,-.72,.72),bikePitch=st.bikePitch??st.pitch??0,grade=head?.grade??bikePitch;
   const headTurn=head?Math.atan2(Math.sin(head.yaw-head.bikeYaw),Math.cos(head.yaw-head.bikeYaw)):0;
-  this.body.rotation.set(clamp((bikePitch-grade)*.73+valAccel(st.longAccel)*.0028,-.22,.19)*bodyReact,clamp(headTurn,-.28,.28)*.82*bodyReact,-relRoll*(head?.80:.44)*bodyReact,'YXZ');
-  this.body.position.set(clamp(relRoll*.105,-.070,.070)*bodyReact,-.055-eyeAbove+(heave*.21-fork*.19-rear*.28)*bodyReact,clamp(-(st.brake||0)*.023+(st.tuck||0)*.024,-.03,.032)*bodyReact);
+  const feel=head?.feel;
+  this.body.rotation.set(clamp((bikePitch-grade)*.73+valAccel(st.longAccel)*.0028,-.22,.19)*bodyReact+(feel?.barPitch||0),clamp(headTurn,-.28,.28)*.82*bodyReact,-relRoll*(head?.80:.44)*bodyReact,'YXZ');
+  this.body.position.set(clamp(relRoll*.105,-.070,.070)*bodyReact,-.055-eyeAbove+(heave*.21-fork*.19-rear*.28)*bodyReact+(feel?.barY||0),clamp(-(st.brake||0)*.023+(st.tuck||0)*.024,-.03,.032)*bodyReact);
   // Separate the front unsprung mass from the bar. Positive travel means the
   // axle moves upward and rearward along the stanchions, never detaches.
-  this.forks.position.set(0,fork*.871,fork*.466);
+  const forkVisual=clamp(fork+(feel?.fork||0),-.033,.155);
+  this.forks.position.set(0,forkVisual*.871,forkVisual*.466);
   if(Number.isFinite(this.prevStation)&&Math.abs(st.s-this.prevStation)<12&&!head?.reset){this.spin-=(st.s-this.prevStation)/.379;}
   else this.spin=-(st.s||0)/.379;this.prevStation=st.s;this.wheel.rotation.x=this.spin;
   const exposed=head?.light??(st.feature?.type==='tunnel'?.18:1);

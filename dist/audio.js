@@ -8,6 +8,25 @@ export const FIELD_BANK_URL=new URL('./assets/audio/mtb-field-bank.wav?v='+FIELD
 const fieldGroups={front:['front0','front1','front2','front3'],rear:['rear0','rear1','rear2','rear3'],land:['land0','land1'],chain:['rattle0','rattle1']};
 const cap=(x,a,b)=>Math.max(a,Math.min(b,x));
 const nz=(x,f=0)=>Number.isFinite(x)?x:f;
+// Smooth, spatial pressure bands (building-size and kerb-size gusts). Revisiting a
+// station gives the same shelter, with no obvious short gain loop running at rest.
+function windField(s,cell,salt){
+ const u=s/cell,i=Math.floor(u),r=u-i,a=r*r*(3-2*r);
+ const h=k=>{let v=Math.imul(k^salt,0x45d9f3b);v=Math.imul(v^(v>>>16),0x45d9f3b);return ((v^(v>>>16))>>>0)/4294967295-.5};
+ const b=h(i);return b+(h(i+1)-b)*a;
+}
+function airAt(st,v){
+ const n=cap(v/22.22,0,1.35),station=nz(st.s),tunnel=st.feature?.type==='tunnel',
+  // Narrow streets shelter the low, exposed-helmet buffet. A tunnel never mutes
+  // apparent wind from the bike's own movement, even in still atmospheric air.
+  openness=tunnel?.14:cap((nz(st.width,4)-1.25)/4.3,.24,1),
+  exposure=.77+.23*openness,lo=windField(station,19.7,2293),hi=windField(station,4.9,3311),
+  gust=.96+exposure*(.17*lo+.077*hi),off=cap(nz(st.headingError),-.4,.4);
+ return {bed:cap(n**1.38*1.04,0,1.17)*gust*exposure,
+  bass:n**1.58*(.22+.21*openness)*(.91+.25*lo),rush:n**1.95*(.255+.15*openness+.11*Math.abs(off))*(.94+.18*hi),
+  mainHz:500+Math.min(1.27,n)*(2370+570*openness),rushHz:1920+n*(2400+670*openness),
+  buffHz:80+41*Math.min(1.25,n)+lo*18,side:.18*off+.08*openness*lo+.038*hi};
+}
 function rng(seed){let x=seed|0;return()=>{x^=x<<13;x^=x>>>17;x^=x<<5;return (x>>>0)/2147483648-1;};}
 function noiseLoop(ctx) {
   const n=Math.round(ctx.sampleRate*4.2),fade=Math.round(ctx.sampleRate*.075),buf=ctx.createBuffer(2,n,ctx.sampleRate);
@@ -124,13 +143,14 @@ export class RideAudio {
       o.frequency.value=f;let p=o;for(const node of fs){p.connect(node);p=node;}
       const a=g();p.connect(a).connect(destination);o.start(c.currentTime);this._sources.push(o);return {f:o.frequency,a:a.gain};
     };
-    this.windLP=filter('lowpass',1000,.72);this.wind=noise(0,.92,[filter('highpass',105),this.windLP],this.bus);
-    // The speed cue is actual broadband air pressure, not an engine-like tone.
-    // Separate slow helmet buffeting and high-frequency turbulence preserve
-    // the rise in intensity well above 60 km/h without abrupt source restarts.
-    this.windPressure=noise(.41,.58,[filter('bandpass',112,.58)],this.bus);
-    this.windRushLP=filter('lowpass',3600,.66);
-    this.windRush=noise(2.37,1.37,[filter('highpass',1220,.68),this.windRushLP],this.bus);
+    // Independent air bus, apart from the tyres and CC0 impact beds. The sum, direction
+    // and spectral tilt vary continuously: no new source/loop on speed changes or takeoff.
+    this.air=g(1);this.airSide=c.createStereoPanner?c.createStereoPanner():null;
+    if(this.airSide)this.air.connect(this.airSide).connect(this.bus);else this.air.connect(this.bus);
+    this.windLP=filter('lowpass',850,.70);this.wind=noise(0,.92,[filter('highpass',105),this.windLP],this.air);
+    this.baffle=filter('bandpass',102,.56);this.windPressure=noise(.41,.58,[this.baffle],this.air);
+    this.windRushLP=filter('lowpass',3200,.66);
+    this.windRush=noise(2.37,1.37,[filter('highpass',1220,.68),this.windRushLP],this.air);
     this.tyreLP=filter('lowpass',1850,.64);this.tyre=noise(1.27,1.18,[filter('highpass',170),this.tyreLP]);
     this.scrub=noise(2.8,.8,[filter('bandpass',1450,.73)]);
     this.crowd=noise(.72,.54,[filter('bandpass',575,.74),filter('lowpass',1200)]);
@@ -294,14 +314,14 @@ export class RideAudio {
       br=cap(nz(state.brake,nz(input.brake)),0,1),slip=cap(nz(state.slip),0,1);
     const surface=state.surface||'stone',rough={asphalt:.28,stone:.50,cobble:.82,stairs:1.06,wood:.51,brick:.65,gravel:.94}[surface]??.55;
     const m=state.crashed||state.finished?0:1,recorded=!!this._field;
-    const speedRatio=cap(v/22.22,0,1.35); // 80 km/h reference scale, not a speed clamp.
-    const gust=.91+.065*Math.sin(clock*1.17)+.034*Math.sin(clock*2.71+.7)+.022*Math.sin(clock*5.83+nz(state.s)*.05);
-    this._p(this.wind,m*(recorded?.87:1)*cap(speedRatio**1.32*1.03,0,1.15)*gust,t,.09);
-    this._p(this.windLP.frequency,560+Math.min(1.25,speedRatio)*2800,t,.105);
-    const headAngle=cap(Math.abs(nz(state.headYaw,nz(state.steer)))*.75,0,.45);
-    this._p(this.windPressure,m*(speedRatio**1.72)*(.36+.09*Math.sin(clock*7.1))*gust,t,.08);
-    this._p(this.windRush,m*(speedRatio**2.05)*(.31+headAngle*.12),t,.075);
-    this._p(this.windRushLP.frequency,2200+speedRatio*2750,t,.11);
+    const air=airAt(state,v);
+    this._p(this.wind,m*(recorded?.87:1)*air.bed,t,.082);
+    this._p(this.windLP.frequency,air.mainHz,t,.105);
+    this._p(this.windPressure,m*air.bass,t,.074);
+    this._p(this.baffle.frequency,air.buffHz,t,.13);
+    this._p(this.windRush,m*air.rush,t,.078);
+    this._p(this.windRushLP.frequency,air.rushHz,t,.11);
+    if(this.airSide)this._p(this.airSide.pan,air.side,t,.17);
     this._p(this.tyre,(recorded?.19:1)*m*ground*lo*(.12+.39*vm)*rough,t,ground?.039:.014);
     this._p(this.tyreLP.frequency,820+rough*1100+Math.min(1.2,vm)*940,t,.09);
     this._p(this.scrub,(recorded?.25:1)*m*ground*lo*(.030+.21*slip)*Math.min(1,vm+.16),t,ground?.046:.016);

@@ -3,7 +3,7 @@
 import fs from 'node:fs';import {createHash} from 'node:crypto';import path from 'node:path';import {pathToFileURL,fileURLToPath} from 'node:url';import assert from 'node:assert/strict';
 import {RideAudio} from '../dist/audio.js';import {BikePhysics,FIXED_STEP as H} from '../dist/physics.js';import {course} from '../dist/course.mjs';import {testRider} from './ride-pilot.mjs';
 const {OfflineAudioContext}=await import(process.env.AUDIO_QA_MODULE||'node-web-audio-api');
-const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),out=process.env.AUDIO_PROOF_OUTPUT||path.join(root,'docs/v4-qa/audio');
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),out=process.env.AUDIO_PROOF_OUTPUT||path.join(root,'docs/v5-qa/audio');
 const fieldBytes=fs.readFileSync(path.join(root,'dist/assets/audio/mtb-field-bank.wav'));
 const names=['front','rear','chain','disc','skid','gravel','jump','land','lever','shock'];
 const timeline=[],events=[];let max={speed:0};let phys=new BikePhysics(course);

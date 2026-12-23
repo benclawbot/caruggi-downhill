@@ -1,11 +1,11 @@
 {
   "title": "Caruggi Downhill",
-  "stationMetres": 735,
-  "sector": "Via Domenico Chiodo",
-  "capture": "egl-0735.jpg",
-  "captureSha256": "2b1139d40d9588f73ab367249b3d901238bb5c7d0527bc0270de23a5b4bd7454",
-  "gallerySource": "egl-1710.jpg",
-  "gallerySourceSha256": "46cd45988f11ce1fdaea5338a2bf5d3076017da994327c43b7181119dfdff563",
+  "stationMetres": 2172,
+  "sector": "Largo della Zecca",
+  "capture": "egl-2172.jpg",
+  "captureSha256": "a86810a9cf3e4320a2eadbd8a0ddf6c765cb6ecbe59b2d63a6b695f741560f83",
+  "gallerySource": "egl-2172.jpg",
+  "gallerySourceSha256": "a86810a9cf3e4320a2eadbd8a0ddf6c765cb6ecbe59b2d63a6b695f741560f83",
   "galleryStyle": "unlettered native game frame, 16:9",
   "heroStyle": "repository cover: original editorial typography and elevation line beside native gameplay frame, 3:1",
   "outputs": {
@@ -14,36 +14,36 @@
         1920,
         640
       ],
-      "bytes": 337328,
-      "sha256": "118eceac2e16d0580ec547b59841a64e1c26def7dfa1d39469b1a7062fbb755a"
+      "bytes": 368256,
+      "sha256": "742def45dad3dc8aeb4a8deefc750939a9bc338813051b31bd8514aba68e3477"
     },
     "caruggi-downhill-hero.webp": {
       "size": [
         1920,
         640
       ],
-      "bytes": 153958,
-      "sha256": "805e2a6ff281b66478db2c53d4a31b226199a1fe83ca6ffca5fc5944fc9213e7"
+      "bytes": 192204,
+      "sha256": "2606ad9545937e507d3df5846878c707b0a66acbd6434db89bce6986b41decce"
     },
     "caruggi-downhill-gallery.webp": {
       "size": [
         1920,
         1080
       ],
-      "bytes": 335412,
-      "sha256": "980d088774f6285cbdca3afa016c9abc6804453b3be06311cbe1c369df266ede"
+      "bytes": 294498,
+      "sha256": "9734d037da3e7cdeb52e2021bc8f65f5e21969b19f2fde83052e049359e67511"
     },
     "caruggi-downhill-gallery.jpg": {
       "size": [
         1920,
         1080
       ],
-      "bytes": 708537,
-      "sha256": "46cd45988f11ce1fdaea5338a2bf5d3076017da994327c43b7181119dfdff563"
+      "bytes": 656531,
+      "sha256": "a86810a9cf3e4320a2eadbd8a0ddf6c765cb6ecbe59b2d63a6b695f741560f83"
     }
   },
-  "capturePath": "docs/v4-qa/hero/egl-0735.jpg",
-  "gallerySourcePath": "docs/v4-qa/hero/egl-1710.jpg",
+  "capturePath": "docs/v5-qa/native/hero/egl-2172.jpg",
+  "gallerySourcePath": "docs/v5-qa/native/hero/egl-2172.jpg",
   "captureNativeSize": [
     1920,
     1080
@@ -52,19 +52,8 @@
     1920,
     1080
   ],
-  "galleryStationMetres": 1710,
-  "gallerySector": "Piazza Goffredo Villa",
+  "galleryStationMetres": 2172,
+  "gallerySector": "Largo della Zecca",
   "galleryJpegIsExactCapture": true,
-  "coverImageLicense": "CC-BY-SA-4.0",
-  "loading": {
-    "path": "dist/assets/loading.webp",
-    "source": "docs/v4-qa/hero/egl-1585.jpg",
-    "description": "Residential street, resized directly from native rider frame.",
-    "size": [
-      1280,
-      720
-    ],
-    "sha256": "31859fec0b2c6e49d34c7dbdba2cfdbc1a2673e2727081ea51b858e695253d01",
-    "sourceSha256": "70d09d85a49831fb46bebe0628c99eb0ddfe69dd6a5f6d6df3903264c69c92b2"
-  }
+  "coverImageLicense": "CC-BY-SA-4.0"
 }

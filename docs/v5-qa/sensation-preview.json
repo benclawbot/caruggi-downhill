@@ -1,0 +1,55 @@
+{
+  "snapshot": "V4 published Genoa environment plus the final V5 sensation/real-audio modules; not a preview of V5 tour, crowds or UI.",
+  "method": "Actual fixed-step ride through San Nicolosio, drawn with the production Three.js helmet/cockpit in native surfaceless EGL. The offline native audio calculation verifies every frame station, brake and speed against the ride and loads the game CC0 bank. No original race footage, staged camera or effects added in editing.",
+  "frames": 145,
+  "fps": 24,
+  "viewport": [
+    768,
+    432
+  ],
+  "startStation": 2043.0237974863314,
+  "endStation": 2110.0763254675717,
+  "unmatchedFrames": 0,
+  "driver": {
+    "driver": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+    "msaa": 0,
+    "extensions": [
+      "EXT_color_buffer_float",
+      "EXT_color_buffer_half_float",
+      "EXT_texture_filter_anisotropic",
+      "OES_texture_float_linear"
+    ]
+  },
+  "glErrors": 0,
+  "shaderIssues": 0,
+  "firstClock": 150.25000000002768,
+  "lastClock": 156.25000000002223,
+  "audio": {
+    "duration": 6.041666666666667,
+    "peak": 0.6337012648582458,
+    "rms": 0.09255701472433363,
+    "sr": 48000,
+    "channels": 2,
+    "matchedFrames": 145,
+    "course": "genova-righi-zecca",
+    "fieldBank": {
+      "sha256": "6c6f6e83be3e2ff8847e6501ef3bf3976d1e2983230c368d9e252424f49c7268",
+      "bytes": 591260,
+      "status": "ready"
+    },
+    "realGameAudio": true,
+    "firstSpeedKmh": 41.996093648263475,
+    "lastSpeedKmh": 38.46493856468569
+  },
+  "contentBytes": 3688771,
+  "sha256": "3526906991f766f31400855c74d4cdb86df2c9b9c48814a11cdff237e2b9471b",
+  "visualProduction": {
+    "physics.js": "70a2a594100cd59e298da51a2195ba7738a0143d0ba6b5c7a6b507e05f8cfe3f",
+    "course.mjs": "df763b3ca54afeb8471626302d18cae1e83fd610ce3e4f6b838819202abcd446",
+    "js/cockpit.js": "9504c86bcf06abfd68993f4b1b5afdb60761076d6a99dbfe2187aba2dc9ea839",
+    "js/ride-feel.js": "c19e09f8865dc2a11332a67ef1dde815d81c16cd9c4eaea02f52fd5c0f52e93e",
+    "js/helmet.js": "5954980ed7f17b0561f522b221e2ce0ca95df5445d0799c821a9d1d01ee7610f",
+    "js/render.js": "aabcd71c74c86765d9b23a7a8370b2d66537a923ed54bd1b30a9dedd9c3d2f58"
+  }
+}

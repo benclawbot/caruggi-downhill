@@ -1,0 +1,240 @@
+{
+  "method": "Actual production builders for opaque cores; triangle coordinates rounded to GPU float32 before edge welding at 10 micrometres. Each solid must be one connected oriented component with two opposite uses per edge, positive signed volume, Euler characteristic 2, and six independent odd-hit rays from an interior point. Glazing/door first-hit tests cast from the outside into the actual recess. Intentional bike tunnel requires unobstructed rider-height paths. Runtime buffers receive a second all-triangle area and normal scan. Trim, foliage, cables, ground surfaces and signs are not claimed to be closed solids.",
+  "fingerprint": {
+    "js/closed-buildings.js": "d6feae540159dd3f84f98e929be1ced9486c1ab1136603e3ca47aa1ec533acc4",
+    "js/building-kit.js": "4dd9e8f21c3b831aa133769f8c56815f4433512314495cd9d90546d81a167999",
+    "js/street-detail.js": "7f83339c0f3c76db478ab5d40c7fb9184ef40b226493d6b266064215d0fc3353",
+    "js/landmarks.js": "927dbce0293e76bb27cac24dec95c78dae4091f8dc634f0a26cf2e2a354c2b1e",
+    "js/world.js": "ac5412491c7fc2c9fe0a3f5524449ec5d577769ea9d5d53b5731c3f9b0406950",
+    "js/mesh.js": "f14255be0046c9f9adb6867e6726e523f31d049f4c1fe7f6a91dcc90f9802e41",
+    "js/render.js": "f393feec9137c931e99f6078b3ab288472206dd973c8bf91dccac26e00007124",
+    "course.mjs": "df763b3ca54afeb8471626302d18cae1e83fd610ce3e4f6b838819202abcd446",
+    "physics.js": "70a2a594100cd59e298da51a2195ba7738a0143d0ba6b5c7a6b507e05f8cfe3f"
+  },
+  "constructionSolids": 1547,
+  "structuralTriangles": 104910,
+  "objectTypes": {
+    "street townhouse": {
+      "objects": 245,
+      "triangles": 63404
+    },
+    "garden wall": {
+      "objects": 32,
+      "triangles": 1912
+    },
+    "runout townhouse": {
+      "objects": 6,
+      "triangles": 1836
+    },
+    "uplift station": {
+      "objects": 1,
+      "triangles": 12
+    },
+    "authored retaining lot": {
+      "objects": 76,
+      "triangles": 9888
+    },
+    "authored townhouse": {
+      "objects": 34,
+      "triangles": 7168
+    },
+    "salmon entrance": {
+      "objects": 1,
+      "triangles": 430
+    },
+    "vaulted bridge": {
+      "objects": 1,
+      "triangles": 1844
+    },
+    "finish house": {
+      "objects": 5,
+      "triangles": 80
+    },
+    "skyline house": {
+      "objects": 1146,
+      "triangles": 18336
+    }
+  },
+  "perSector": [
+    {
+      "sector": "lanterna",
+      "station": [
+        0,
+        96
+      ],
+      "street": 3,
+      "authored": 0,
+      "retaining": 2,
+      "landmark": 1
+    },
+    {
+      "sector": "simone",
+      "station": [
+        96,
+        365
+      ],
+      "street": 20,
+      "authored": 7,
+      "retaining": 29,
+      "landmark": 0
+    },
+    {
+      "sector": "pratone",
+      "station": [
+        365,
+        517
+      ],
+      "street": 0,
+      "authored": 0,
+      "retaining": 6,
+      "landmark": 0
+    },
+    {
+      "sector": "chiodo",
+      "station": [
+        517,
+        798
+      ],
+      "street": 46,
+      "authored": 0,
+      "retaining": 11,
+      "landmark": 0
+    },
+    {
+      "sector": "cavallo",
+      "station": [
+        798,
+        953
+      ],
+      "street": 18,
+      "authored": 0,
+      "retaining": 13,
+      "landmark": 0
+    },
+    {
+      "sector": "gerolamo",
+      "station": [
+        953,
+        1262
+      ],
+      "street": 10,
+      "authored": 17,
+      "retaining": 29,
+      "landmark": 1
+    },
+    {
+      "sector": "costa",
+      "station": [
+        1262,
+        1463
+      ],
+      "street": 34,
+      "authored": 0,
+      "retaining": 0,
+      "landmark": 0
+    },
+    {
+      "sector": "castelletto",
+      "station": [
+        1463,
+        1658
+      ],
+      "street": 27,
+      "authored": 5,
+      "retaining": 8,
+      "landmark": 0
+    },
+    {
+      "sector": "villa",
+      "station": [
+        1658,
+        1797
+      ],
+      "street": 23,
+      "authored": 0,
+      "retaining": 4,
+      "landmark": 0
+    },
+    {
+      "sector": "carbonara",
+      "station": [
+        1797,
+        1888
+      ],
+      "street": 17,
+      "authored": 0,
+      "retaining": 1,
+      "landmark": 0
+    },
+    {
+      "sector": "incarnazione",
+      "station": [
+        1888,
+        1933
+      ],
+      "street": 8,
+      "authored": 0,
+      "retaining": 0,
+      "landmark": 1
+    },
+    {
+      "sector": "turchine",
+      "station": [
+        1933,
+        1997
+      ],
+      "street": 11,
+      "authored": 2,
+      "retaining": 0,
+      "landmark": 0
+    },
+    {
+      "sector": "nicolosio",
+      "station": [
+        1997,
+        2149
+      ],
+      "street": 21,
+      "authored": 3,
+      "retaining": 5,
+      "landmark": 0
+    },
+    {
+      "sector": "zecca",
+      "station": [
+        2149,
+        2200
+      ],
+      "street": 7,
+      "authored": 0,
+      "retaining": 0,
+      "landmark": 0
+    }
+  ],
+  "closedShellFailures": {
+    "boundaries": 0,
+    "nonmanifold": 0,
+    "misoriented": 0,
+    "degenerate": 0,
+    "disconnected": 0,
+    "invalidEuler": 0,
+    "nonpositiveVolume": 0,
+    "parity": 0,
+    "aperture": 0,
+    "transit": 0
+  },
+  "interiorRayTests": 9282,
+  "apertureFirstHitTests": 2975,
+  "maxApertureHitErrorMetres": 0.0000567,
+  "tunnelPassageTests": 384,
+  "minimumVolumeM3": 0.7289,
+  "runtime": {
+    "routeChunkTriangles": 470737,
+    "skylineAndHillsideTriangles": 56906,
+    "largestStreamedChunkTriangles": 17302,
+    "collapsedOrNonfinite": 0,
+    "nonunitReferencedNormals": 0,
+    "unusedVerticesFromSingleTriangleQuads": 401
+  },
+  "examples": []
+}

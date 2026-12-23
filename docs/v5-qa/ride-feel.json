@@ -1,0 +1,272 @@
+{
+  "course": "genova-righi-zecca",
+  "method": "Live production 120Hz BikePhysics, test rider, production HelmetRig at three paint rates. Millimetres/euler degrees are V5 secondary offsets above V4. Metrics exclude stationary, airborne and the landing impulse from stair averages; first 0.2s after contact used for landing dip. Not human comfort testing.",
+  "sources": {
+    "dist/js/ride-feel.js": "c19e09f8865dc2a11332a67ef1dde815d81c16cd9c4eaea02f52fd5c0f52e93e",
+    "dist/js/helmet.js": "5954980ed7f17b0561f522b221e2ce0ca95df5445d0799c821a9d1d01ee7610f",
+    "dist/js/cockpit.js": "9504c86bcf06abfd68993f4b1b5afdb60761076d6a99dbfe2187aba2dc9ea839",
+    "dist/physics.js": "70a2a594100cd59e298da51a2195ba7738a0143d0ba6b5c7a6b507e05f8cfe3f",
+    "dist/course.mjs": "df763b3ca54afeb8471626302d18cae1e83fd610ce3e4f6b838819202abcd446",
+    "tests/ride-pilot.mjs": "4fa90289fb99d6825449fee9b0c53478af5c10e6b7dc0a4b95bb8eb9c670b3db"
+  },
+  "renderRates": [
+    {
+      "fps": 30,
+      "stairFrames": 792,
+      "stairBarRmsMm": 21.04,
+      "stairHeadRmsMm": 5.59,
+      "stairNodRmsDegrees": 0.176,
+      "landings": [
+        {
+          "stationM": 16.2,
+          "verticalMps": 1.68,
+          "hangSeconds": 0.33,
+          "peakAdditionalDipMm": 4.69,
+          "peakAdditionalNodDegrees": 0.157
+        },
+        {
+          "stationM": 68,
+          "verticalMps": 3.02,
+          "hangSeconds": 0.47,
+          "peakAdditionalDipMm": 10.74,
+          "peakAdditionalNodDegrees": 0.355
+        },
+        {
+          "stationM": 246.7,
+          "verticalMps": 4.99,
+          "hangSeconds": 0.88,
+          "peakAdditionalDipMm": 17.07,
+          "peakAdditionalNodDegrees": 0.571
+        },
+        {
+          "stationM": 448.3,
+          "verticalMps": 6.57,
+          "hangSeconds": 0.97,
+          "peakAdditionalDipMm": 23.53,
+          "peakAdditionalNodDegrees": 0.786
+        },
+        {
+          "stationM": 756.7,
+          "verticalMps": 8.01,
+          "hangSeconds": 1.27,
+          "peakAdditionalDipMm": 28.45,
+          "peakAdditionalNodDegrees": 0.951
+        },
+        {
+          "stationM": 935,
+          "verticalMps": 3.88,
+          "hangSeconds": 0.61,
+          "peakAdditionalDipMm": 16.92,
+          "peakAdditionalNodDegrees": 0.557
+        },
+        {
+          "stationM": 1377.4,
+          "verticalMps": 7.45,
+          "hangSeconds": 1.21,
+          "peakAdditionalDipMm": 26.92,
+          "peakAdditionalNodDegrees": 0.9
+        },
+        {
+          "stationM": 1725.1,
+          "verticalMps": 6.2,
+          "hangSeconds": 0.97,
+          "peakAdditionalDipMm": 21.64,
+          "peakAdditionalNodDegrees": 0.723
+        },
+        {
+          "stationM": 1851,
+          "verticalMps": 6.38,
+          "hangSeconds": 0.98,
+          "peakAdditionalDipMm": 22.31,
+          "peakAdditionalNodDegrees": 0.746
+        },
+        {
+          "stationM": 2072.7,
+          "verticalMps": 4.88,
+          "hangSeconds": 0.78,
+          "peakAdditionalDipMm": 22.09,
+          "peakAdditionalNodDegrees": 0.728
+        },
+        {
+          "stationM": 2149.9,
+          "verticalMps": 6.19,
+          "hangSeconds": 0.92,
+          "peakAdditionalDipMm": 21.6,
+          "peakAdditionalNodDegrees": 0.722
+        }
+      ]
+    },
+    {
+      "fps": 60,
+      "stairFrames": 1581,
+      "stairBarRmsMm": 21.06,
+      "stairHeadRmsMm": 5.59,
+      "stairNodRmsDegrees": 0.176,
+      "landings": [
+        {
+          "stationM": 16.2,
+          "verticalMps": 1.68,
+          "hangSeconds": 0.33,
+          "peakAdditionalDipMm": 4.69,
+          "peakAdditionalNodDegrees": 0.157
+        },
+        {
+          "stationM": 68,
+          "verticalMps": 3.02,
+          "hangSeconds": 0.47,
+          "peakAdditionalDipMm": 10.89,
+          "peakAdditionalNodDegrees": 0.362
+        },
+        {
+          "stationM": 246.7,
+          "verticalMps": 4.99,
+          "hangSeconds": 0.88,
+          "peakAdditionalDipMm": 17.43,
+          "peakAdditionalNodDegrees": 0.583
+        },
+        {
+          "stationM": 448.3,
+          "verticalMps": 6.57,
+          "hangSeconds": 0.97,
+          "peakAdditionalDipMm": 23.53,
+          "peakAdditionalNodDegrees": 0.786
+        },
+        {
+          "stationM": 756.7,
+          "verticalMps": 8.01,
+          "hangSeconds": 1.27,
+          "peakAdditionalDipMm": 29.04,
+          "peakAdditionalNodDegrees": 0.971
+        },
+        {
+          "stationM": 935,
+          "verticalMps": 3.88,
+          "hangSeconds": 0.61,
+          "peakAdditionalDipMm": 16.94,
+          "peakAdditionalNodDegrees": 0.559
+        },
+        {
+          "stationM": 1377.4,
+          "verticalMps": 7.45,
+          "hangSeconds": 1.21,
+          "peakAdditionalDipMm": 26.92,
+          "peakAdditionalNodDegrees": 0.9
+        },
+        {
+          "stationM": 1725.1,
+          "verticalMps": 6.2,
+          "hangSeconds": 0.97,
+          "peakAdditionalDipMm": 22.1,
+          "peakAdditionalNodDegrees": 0.739
+        },
+        {
+          "stationM": 1851,
+          "verticalMps": 6.38,
+          "hangSeconds": 0.98,
+          "peakAdditionalDipMm": 22.79,
+          "peakAdditionalNodDegrees": 0.762
+        },
+        {
+          "stationM": 2072.7,
+          "verticalMps": 4.88,
+          "hangSeconds": 0.78,
+          "peakAdditionalDipMm": 22.33,
+          "peakAdditionalNodDegrees": 0.736
+        },
+        {
+          "stationM": 2149.9,
+          "verticalMps": 6.19,
+          "hangSeconds": 0.92,
+          "peakAdditionalDipMm": 22.06,
+          "peakAdditionalNodDegrees": 0.737
+        }
+      ]
+    },
+    {
+      "fps": 120,
+      "stairFrames": 3161,
+      "stairBarRmsMm": 21.06,
+      "stairHeadRmsMm": 5.59,
+      "stairNodRmsDegrees": 0.176,
+      "landings": [
+        {
+          "stationM": 16.2,
+          "verticalMps": 1.68,
+          "hangSeconds": 0.33,
+          "peakAdditionalDipMm": 4.69,
+          "peakAdditionalNodDegrees": 0.157
+        },
+        {
+          "stationM": 68,
+          "verticalMps": 3.02,
+          "hangSeconds": 0.47,
+          "peakAdditionalDipMm": 11.06,
+          "peakAdditionalNodDegrees": 0.366
+        },
+        {
+          "stationM": 246.7,
+          "verticalMps": 4.99,
+          "hangSeconds": 0.88,
+          "peakAdditionalDipMm": 17.44,
+          "peakAdditionalNodDegrees": 0.583
+        },
+        {
+          "stationM": 448.3,
+          "verticalMps": 6.57,
+          "hangSeconds": 0.97,
+          "peakAdditionalDipMm": 23.55,
+          "peakAdditionalNodDegrees": 0.787
+        },
+        {
+          "stationM": 756.7,
+          "verticalMps": 8.01,
+          "hangSeconds": 1.27,
+          "peakAdditionalDipMm": 29.07,
+          "peakAdditionalNodDegrees": 0.972
+        },
+        {
+          "stationM": 935,
+          "verticalMps": 3.88,
+          "hangSeconds": 0.61,
+          "peakAdditionalDipMm": 16.97,
+          "peakAdditionalNodDegrees": 0.56
+        },
+        {
+          "stationM": 1377.4,
+          "verticalMps": 7.45,
+          "hangSeconds": 1.21,
+          "peakAdditionalDipMm": 26.92,
+          "peakAdditionalNodDegrees": 0.9
+        },
+        {
+          "stationM": 1725.1,
+          "verticalMps": 6.2,
+          "hangSeconds": 0.97,
+          "peakAdditionalDipMm": 22.12,
+          "peakAdditionalNodDegrees": 0.739
+        },
+        {
+          "stationM": 1851,
+          "verticalMps": 6.38,
+          "hangSeconds": 0.98,
+          "peakAdditionalDipMm": 22.79,
+          "peakAdditionalNodDegrees": 0.762
+        },
+        {
+          "stationM": 2072.7,
+          "verticalMps": 4.88,
+          "hangSeconds": 0.78,
+          "peakAdditionalDipMm": 22.36,
+          "peakAdditionalNodDegrees": 0.737
+        },
+        {
+          "stationM": 2149.9,
+          "verticalMps": 6.19,
+          "hangSeconds": 0.92,
+          "peakAdditionalDipMm": 22.07,
+          "peakAdditionalNodDegrees": 0.738
+        }
+      ]
+    }
+  ]
+}

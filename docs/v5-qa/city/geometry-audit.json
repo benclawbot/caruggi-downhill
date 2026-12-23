@@ -1,0 +1,93 @@
+{
+  "version": 5,
+  "method": "Occupied road cross-sections at 0.25 m along each authored bay; all static and posed vertices at four animation phases in compact and full tiers. Independent 1 m station scan for drawn resource maxima; not a phone frame-rate benchmark.",
+  "source": {
+    "js/living-city.js": "85fb33ffb4186cf98c5779be544388bd44dad2404aad36561d100adf93f7102d",
+    "js/city-sites.js": "28f614fe7d9df5ed2d027edff0cdc915fa5634db151e295b1c6bacb65ffe2d32",
+    "js/city-head.js": "d5a0569c69f7ee79c40e8c9b7bca44fca8880c91eb3e6b96f6083eda996cb6a8"
+  },
+  "stages": [
+    {
+      "id": "genova-righi-zecca",
+      "bays": 10,
+      "marshals": 10,
+      "spectators": 36,
+      "minRoadEdgeClearanceMetres": 0.357,
+      "tiers": {
+        "compact": {
+          "people": 8,
+          "triangles": 13364,
+          "drawCalls": 4
+        },
+        "full": {
+          "people": 12,
+          "triangles": 25348,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "id": "valparaiso",
+      "bays": 8,
+      "marshals": 8,
+      "spectators": 32,
+      "minRoadEdgeClearanceMetres": 0.3586,
+      "tiers": {
+        "compact": {
+          "people": 8,
+          "triangles": 13540,
+          "drawCalls": 4
+        },
+        "full": {
+          "people": 11,
+          "triangles": 23779,
+          "drawCalls": 4
+        }
+      }
+    },
+    {
+      "id": "taxco",
+      "bays": 8,
+      "marshals": 8,
+      "spectators": 32,
+      "minRoadEdgeClearanceMetres": 0.359,
+      "tiers": {
+        "compact": {
+          "people": 8,
+          "triangles": 14460,
+          "drawCalls": 4
+        },
+        "full": {
+          "people": 14,
+          "triangles": 32094,
+          "drawCalls": 6
+        }
+      }
+    },
+    {
+      "id": "lisbon",
+      "bays": 8,
+      "marshals": 8,
+      "spectators": 33,
+      "minRoadEdgeClearanceMetres": 0.3572,
+      "tiers": {
+        "compact": {
+          "people": 8,
+          "triangles": 14060,
+          "drawCalls": 4
+        },
+        "full": {
+          "people": 11,
+          "triangles": 24263,
+          "drawCalls": 4
+        }
+      }
+    }
+  ],
+  "totals": {
+    "bays": 34,
+    "marshals": 34,
+    "spectators": 133,
+    "minRoadEdgeClearanceMetres": 0.357
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "scope": "Rendered riding-camera frames from a real fixed-step run on each stage. The contact sheet is resized; no compositing or paint over any frame. Do not interpret render cost as measured phone performance.",
+  "frames": [
+    {
+      "course": "genova-righi-zecca",
+      "stationMetres": 1676,
+      "riderStationMetres": 1676.054,
+      "speedMps": 16.315,
+      "frame": "egl-1676.jpg",
+      "nativeJpegSha256": "74ede7dd00326db1069c4223d719ddec5fd972e33497b412049b00070d773e3b",
+      "fullVisualSourceSetSha256": "cf3170a3bd875160484080722cd02379daece72ac5d8cdf952d8680b297e20c5",
+      "viewport": [
+        1280,
+        720
+      ],
+      "driver": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+      "shaders": 36,
+      "programs": 18,
+      "shaderErrors": [],
+      "glErrors": []
+    },
+    {
+      "course": "valparaiso",
+      "stationMetres": 316,
+      "riderStationMetres": 316.051,
+      "speedMps": 14.297,
+      "frame": "egl-0316.jpg",
+      "nativeJpegSha256": "8330d92a7cc9e543d4c9e501d20b47a53284dfabe09690bdbb25d8f451649ac7",
+      "fullVisualSourceSetSha256": "cf3170a3bd875160484080722cd02379daece72ac5d8cdf952d8680b297e20c5",
+      "viewport": [
+        1280,
+        720
+      ],
+      "driver": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+      "shaders": 34,
+      "programs": 17,
+      "shaderErrors": [],
+      "glErrors": []
+    },
+    {
+      "course": "taxco",
+      "stationMetres": 497,
+      "riderStationMetres": 497.076,
+      "speedMps": 13.268,
+      "frame": "egl-0497.jpg",
+      "nativeJpegSha256": "c74184031bd530512ecd74d55248b93254627bb71298b4610d39a04b6c54a9f4",
+      "fullVisualSourceSetSha256": "cf3170a3bd875160484080722cd02379daece72ac5d8cdf952d8680b297e20c5",
+      "viewport": [
+        1280,
+        720
+      ],
+      "driver": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+      "shaders": 32,
+      "programs": 16,
+      "shaderErrors": [],
+      "glErrors": []
+    },
+    {
+      "course": "lisbon",
+      "stationMetres": 388,
+      "riderStationMetres": 388.025,
+      "speedMps": 14.248,
+      "frame": "egl-0388.jpg",
+      "nativeJpegSha256": "56f3ba86765c1b157bfba13ebfddd6a2218a2a3e494fc1ab2fa93a2564dfcee9",
+      "fullVisualSourceSetSha256": "cf3170a3bd875160484080722cd02379daece72ac5d8cdf952d8680b297e20c5",
+      "viewport": [
+        1280,
+        720
+      ],
+      "driver": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+      "shaders": 30,
+      "programs": 15,
+      "shaderErrors": [],
+      "glErrors": []
+    }
+  ],
+  "citySourceSha256": {
+    "js/city-head.js": "d5a0569c69f7ee79c40e8c9b7bca44fca8880c91eb3e6b96f6083eda996cb6a8",
+    "js/city-sites.js": "28f614fe7d9df5ed2d027edff0cdc915fa5634db151e295b1c6bacb65ffe2d32",
+    "js/living-city.js": "85fb33ffb4186cf98c5779be544388bd44dad2404aad36561d100adf93f7102d"
+  },
+  "contactSheetSha256": "fa6f6bdd5cadfc842c2431320198e7db652d5a2eb5572ff72c654129ac95c23e"
+}

@@ -1,10 +1,11 @@
 import {SURFACES} from '../dist/physics.js';
-import {course} from '../dist/course.mjs';
+import {course as defaultCourse} from '../dist/course.mjs';
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 // Test-only rider: look ahead to pick a safe corner speed, follow the centreline
 // through the SAME steer/brake/pedal inputs available to a human. No teleport,
 // collision bypass, position mutation or assistance flag is used here.
 export function testRider(b,options={}){
+ const course=options.course??b.course??defaultCourse;
  const st=b.state,s=st.s,v=st.speed,q=course.sample(s),mu=(SURFACES[q.surface]?.grip??.8)*9.81;
  let safe=Infinity;
  for(let off=0;off<=70;off+=2){const a=course.sample(s+off);const u=(SURFACES[a.surface]?.grip??.8)*9.81;

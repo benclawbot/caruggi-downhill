@@ -1,9 +1,9 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';
 import {Batch} from '../dist/js/mesh.js';import {buildChunk} from '../dist/js/world.js';import {addStreetBuilding} from '../dist/js/building-kit.js';import {addLandmarks} from '../dist/js/landmarks.js';import {gatedWall,bridgeShell} from '../dist/js/closed-buildings.js';import {inspect} from '../tools/audit_solid_meshes.mjs';import {MeshBasicMaterial} from '../dist/vendor/three.module.min.js';
-const report=JSON.parse(fs.readFileSync(new URL('../docs/v4-qa/closed-buildings.json',import.meta.url)));
+const report=JSON.parse(fs.readFileSync(new URL('../docs/v5-qa/genova-closed-buildings.json',import.meta.url)));
 function closed(m){assert.equal(m.open,0);assert.equal(m.nonmanifold,0);assert.equal(m.winding,0);assert.equal(m.zero,0);assert.equal(m.components,1);assert.equal(m.euler,2);assert.ok(m.volume>0);}
 test('actual float32 mesh and visibility results cover fourteen sectors and all eligible constructions, including the runout and skyline',()=>{
- for(const[f,expected]of Object.entries(report.fingerprint))assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../dist/'+f,import.meta.url))).digest('hex'),expected,'rebuild V4 closed-buildings audit after changing '+f);
+ for(const[f,expected]of Object.entries(report.fingerprint))assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../dist/'+f,import.meta.url))).digest('hex'),expected,'rebuild the active Genoa closed-buildings audit after changing '+f);
  assert.equal(report.perSector.length,14);for(const v of report.perSector)assert(v.street+v.authored+v.landmark+v.retaining>0);
  assert.equal(report.objectTypes['street townhouse'].objects,245);assert.equal(report.objectTypes['runout townhouse'].objects,6);assert.equal(report.objectTypes['skyline house'].objects,1146);assert(report.constructionSolids>=1500&&report.objectTypes['finish house'].objects===5);
  assert(Object.values(report.closedShellFailures).every(n=>n===0));assert(report.interiorRayTests===report.constructionSolids*6&&report.apertureFirstHitTests>2900&&report.tunnelPassageTests>300);

@@ -3,3 +3,12 @@ Anatomical face base: MakeHuman Community, CC0 1.0.
 https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj
 https://static.makehumancommunity.org/about/license.html
 https://creativecommons.org/publicdomain/zero/1.0/
+
+V5 moving spectators and marshals: only the head and neck in js/city-head.js derive
+from MakeHuman Community's CC0 1.0 base.obj (same source and license above).
+Exact source file SHA-256: 8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c
+Modifications: extracted head and neck only, rescaled, triangulated, decimated to
+185 vertices / 349 triangles and quantized to 0.1 mm. Rebuild recipe:
+tools/build-city-head.py (Blender 4.3.2). Source and evidence: docs/v5-qa/city/README.md.
+The moving bodies, garments, hair, accessories, gestures, race equipment, flags
+and street furnishings were modeled for this game, not taken from photographs.

@@ -57,8 +57,8 @@ def paint(frame,gallery,station,loading=None):
  paper=(244,235,212);orange=(246,126,73);wash=(178,191,175);mono='dm-mono.ttf';display='barlow-condensed-bold.ttf'
  # Small unbranded marshal / course tape mark and local locator.
  dr.polygon([(60,61),(77,61),(66,81),(49,81)],fill=orange);dr.polygon([(82,61),(92,61),(81,81),(71,81)],fill=orange)
- tracking(dr,'GENOVA   /   ITALIA',(110,63),font(mono,21),paper,2.4)
- tracking(dr,'URBAN MTB',(58,133),font(mono,18),orange,3.9)
+ tracking(dr,'WORLD TOUR   /   V5',(110,63),font(mono,21),paper,2.4)
+ tracking(dr,'URBAN MTB  ·  FOUR CITIES',(58,133),font(mono,18),orange,3.9)
  # Tightly tracked giant masthead in the same condensed face as the game UI.
  titlefont=font(display,149)
  place(dr,'CARUGGI',(54,166),titlefont,paper);place(dr,'DOWNHILL',(52,291),titlefont,paper)
@@ -68,9 +68,9 @@ def paint(frame,gallery,station,loading=None):
  pt=[(px+j/(len(profile)-1)*pw,py-(v-mn)/(mx-mn)*ph) for j,v in enumerate(profile)]
  dr.line([(px,py+2),(px+pw,py+2)],fill=(84,94,83),width=1);dr.line(pt,fill=wash,width=2)
  for xx,yy in (pt[0],pt[-1]):dr.ellipse((xx-3,yy-3,xx+3,yy+3),fill=orange)
- tracking(dr,'ROUTE PROFILE',(60,550),small,wash,1.2)
- place(dr,f"{data['length']/1000:.2f} KM",(348,478),speedfont,paper);tracking(dr,'COURSE',(350,550),small,wash,1.6)
- place(dr,f'{abs(profile[0]-profile[-1]):.0f} M',(531,478),speedfont,paper);tracking(dr,'DESCENT',(533,550),small,wash,1.6)
+ tracking(dr,'GENOA PROFILE',(60,550),small,wash,1.2)
+ place(dr,"6.40 KM",(348,478),speedfont,paper);tracking(dr,'COMBINED',(350,550),small,wash,1.6)
+ place(dr,'04',(531,478),speedfont,paper);tracking(dr,'CITIES',(533,550),small,wash,1.6)
  # Caption reads as cover typography, not fake in-game UI. Compact minimum title safe area.
  cap='IN-GAME VIEW   /   '+z[2].upper()
  fn=font(mono,15);w=fn.getlength(cap)+34;left=W-44-w;dr.rounded_rectangle([left,35,W-44,67],radius=4,fill=(31,37,34));place(dr,cap,(left+17,44),fn,paper)

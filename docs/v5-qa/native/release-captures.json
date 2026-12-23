@@ -1,0 +1,273 @@
+{
+  "scope": "Native production 3D renderer, sampled deterministic full rides and real recorded ghost/replay fixtures. Not physical-phone output or performance benchmark.",
+  "captureCount": 19,
+  "captures": [
+    {
+      "folder": "genova",
+      "courseId": "genova-righi-zecca",
+      "station": 1676,
+      "tag": "egl-1676",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "genova",
+      "courseId": "genova-righi-zecca",
+      "station": 1710,
+      "tag": "egl-1710",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "genova",
+      "courseId": "genova-righi-zecca",
+      "station": 2172,
+      "tag": "egl-2172",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "ghost",
+      "courseId": "genova-righi-zecca",
+      "station": 770,
+      "tag": "ghost-770",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": {
+        "playerClock": 58.36877669902913,
+        "ghostStation": 781.5282656663725,
+        "eligible": true
+      }
+    },
+    {
+      "folder": "hero",
+      "courseId": "genova-righi-zecca",
+      "station": 2172,
+      "tag": "egl-2172",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "lisbon",
+      "courseId": "lisbon",
+      "station": 394,
+      "tag": "egl-0394",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "lisbon",
+      "courseId": "lisbon",
+      "station": 772,
+      "tag": "egl-0772",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "lisbon",
+      "courseId": "lisbon",
+      "station": 840,
+      "tag": "egl-0840",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "lisbon",
+      "courseId": "lisbon",
+      "station": 1338,
+      "tag": "egl-1338",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "replay",
+      "courseId": "genova-righi-zecca",
+      "station": 748.2603030302655,
+      "tag": "replay-chase",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": {
+        "playbackTime": 56.17183333333075,
+        "angle": "chase",
+        "rate": 0.35,
+        "eligible": true
+      }
+    },
+    {
+      "folder": "replay",
+      "courseId": "genova-righi-zecca",
+      "station": 748.2603030302655,
+      "tag": "replay-trackside",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": {
+        "playbackTime": 56.17183333333075,
+        "angle": "trackside",
+        "rate": 0.35,
+        "eligible": true
+      }
+    },
+    {
+      "folder": "replay",
+      "courseId": "genova-righi-zecca",
+      "station": 748.2603030302655,
+      "tag": "replay-front",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": {
+        "playbackTime": 56.17183333333075,
+        "angle": "front",
+        "rate": 0.35,
+        "eligible": true
+      }
+    },
+    {
+      "folder": "taxco",
+      "courseId": "taxco",
+      "station": 491,
+      "tag": "egl-0491",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "taxco",
+      "courseId": "taxco",
+      "station": 1050,
+      "tag": "egl-1050",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "taxco",
+      "courseId": "taxco",
+      "station": 1224,
+      "tag": "egl-1224",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "valparaiso",
+      "courseId": "valparaiso",
+      "station": 316,
+      "tag": "egl-0316",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "valparaiso",
+      "courseId": "valparaiso",
+      "station": 449,
+      "tag": "egl-0449",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "valparaiso",
+      "courseId": "valparaiso",
+      "station": 870,
+      "tag": "egl-0870",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    },
+    {
+      "folder": "valparaiso",
+      "courseId": "valparaiso",
+      "station": 1420,
+      "tag": "egl-1420",
+      "pixels": [
+        1280,
+        720
+      ],
+      "driverErrors": [],
+      "shaderIssues": [],
+      "raceProof": null
+    }
+  ],
+  "allSourceHashesMatch": true
+}

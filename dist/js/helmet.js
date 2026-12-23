@@ -1,14 +1,16 @@
 // Helmet is attached to the simulated rider, not to the handlebar. Distances are metres, angles radians.
 // No clock-driven shake or FOV loop: parked input is stationary, even when the app is left open.
+import {RideFeelRig} from './ride-feel.js';
 const PI=Math.PI, clamp=(x,a,b)=>Math.min(b,Math.max(a,x)), val=(x,f=0)=>Number.isFinite(x)?x:f;
 const soft=(a,b,v)=>{let t=clamp((v-a)/(b-a),0,1);return t*t*(3-2*t)};
 const angle=(a,b)=>Math.atan2(Math.sin(b-a),Math.cos(b-a));
 const exp=(hz,t)=>1-Math.exp(-hz*t);
 export class HelmetRig{
- constructor(){this.reset()}
- reset(){this.pose=null;this.lastS=null}
+ constructor(){this.response=new RideFeelRig();this.reset()}
+ reset(){this.pose=null;this.lastS=null;this.response.reset()}
  step(st,dt,mode,motion,aspect,qAt,point){
   const s=st.s,q=qAt(s),h=clamp(val(dt,1/60),.001,.12),speed=val(st.flowSpeed,st.speed||0),riding=mode!=='menu',Fx=riding?clamp(val(motion,1),0,1):0;
+  const feel=this.response.step(st,mode,Fx,qAt);
   const moving=soft(1,16,speed),lat=st.lateral||0,pos=point(s,lat,0),heading=q.heading+val(st.headingError),sr=Math.sin(heading),cs=Math.cos(heading);
   const bRoll=val(st.bikeRoll,st.lean||0),bodyRoll=val(st.bodyRoll,bRoll*.68),hRoll=val(st.headRoll,bRoll*.22);
   // At speed the rider looks into the opening beyond the next turn. A small
@@ -48,7 +50,10 @@ export class HelmetRig{
   else{p.x=x;p.z=z;p.y+= (eyeY-p.y)*exp(st.grounded===false?34:26,h);
    p.yaw+=angle(p.yaw,yaw)*exp(12.5,h);p.pitch+=(pitch-p.pitch)*exp(9.1,h);
    p.roll+=(roll-p.roll)*exp(8.6,h);p.fov+=(fov-p.fov)*exp(3.3,h);}
-  p.technical=technical;p.bikeRoll=bRoll;p.headRoll=-p.roll;p.bodyRoll=bodyRoll;p.bikeYaw=heading;p.grade=groundGrade;
+  // Add fast sub-frame rises after the horizon stabilizer: you feel the fork without
+  // a delayed, repeated horizon bounce. Base Y/pitch remain unmodified next iteration.
+  const view=this.view??(this.view={});Object.assign(view,p);view.y+=feel.headY;view.pitch+=feel.nod;view.feel=feel;
+  p=view;p.technical=technical;p.bikeRoll=bRoll;p.headRoll=-p.roll;p.bodyRoll=bodyRoll;p.bikeYaw=heading;p.grade=groundGrade;
   p.bikePitch=travelY;p.speed=speed;p.surface=q.surface;p.width=q.width;p.reset=reset;
   // Just the slowly varying stage grade and scanline-independent viewmodel
   // terms. Wheel spin/fork reaction are handled separately from an actual axle.

@@ -1,0 +1,122 @@
+{
+  "genova-righi-zecca": {
+    "first": {
+      "time": 163.25833333334919,
+      "s": 2200,
+      "crashes": 0,
+      "landings": 11
+    },
+    "second": {
+      "time": 164.00000000001518,
+      "s": 2200,
+      "crashes": 0,
+      "landings": 11
+    },
+    "pbSavedInMemory": true,
+    "slowerRejected": true,
+    "frames": 2455,
+    "jsonBytes": 124187,
+    "checkpointSplits": 10,
+    "best": {
+      "start": 55.483333333330755,
+      "end": 56.758333333330754,
+      "s": 756.6705800506509,
+      "airtime": 1.274999999999998,
+      "height": 2.795995377550554,
+      "impact": 8.013687240269684
+    },
+    "ghostLeadMeters": 5.245769944341305,
+    "gapSeconds": 0.7423877551020439,
+    "replaySpeed": 0.35
+  },
+  "valparaiso": {
+    "first": {
+      "time": 105.85833333336365,
+      "s": 1520,
+      "crashes": 0,
+      "landings": 5
+    },
+    "second": {
+      "time": 106.6000000000309,
+      "s": 1520,
+      "crashes": 0,
+      "landings": 5
+    },
+    "pbSavedInMemory": true,
+    "slowerRejected": true,
+    "frames": 1591,
+    "jsonBytes": 79249,
+    "checkpointSplits": 8,
+    "best": {
+      "start": 63.47499999999754,
+      "end": 64.67499999999754,
+      "s": 892.3418529637515,
+      "airtime": 1.1999999999999982,
+      "height": 2.3787608085398375,
+      "impact": 7.321521745171589
+    },
+    "ghostLeadMeters": 13.068389830508522,
+    "gapSeconds": 0.7415169491525404,
+    "replaySpeed": 0.35
+  },
+  "taxco": {
+    "first": {
+      "time": 100.41666666669265,
+      "s": 1280,
+      "crashes": 0,
+      "landings": 4
+    },
+    "second": {
+      "time": 101.1583333333599,
+      "s": 1280,
+      "crashes": 0,
+      "landings": 4
+    },
+    "pbSavedInMemory": true,
+    "slowerRejected": true,
+    "frames": 1509,
+    "jsonBytes": 75726,
+    "checkpointSplits": 8,
+    "best": {
+      "start": 82.34166666667896,
+      "end": 83.21666666667896,
+      "s": 1057.3051844191666,
+      "airtime": 0.8749999999999993,
+      "height": 1.3570266272142923,
+      "impact": 5.69501246639628
+    },
+    "ghostLeadMeters": 10.139010989010899,
+    "gapSeconds": 0.7415494505494564,
+    "replaySpeed": 0.35
+  },
+  "lisbon": {
+    "first": {
+      "time": 99.61666666669201,
+      "s": 1400,
+      "crashes": 0,
+      "landings": 4
+    },
+    "second": {
+      "time": 100.35833333335927,
+      "s": 1400,
+      "crashes": 0,
+      "landings": 4
+    },
+    "pbSavedInMemory": true,
+    "slowerRejected": true,
+    "frames": 1498,
+    "jsonBytes": 72245,
+    "checkpointSplits": 9,
+    "best": {
+      "start": 57.93333333333063,
+      "end": 58.974999999997294,
+      "s": 811.0132542258625,
+      "airtime": 1.0416666666666654,
+      "height": 1.8080213137690748,
+      "impact": 6.337408222635254
+    },
+    "ghostLeadMeters": 12.068333333333271,
+    "gapSeconds": 0.7417777777777843,
+    "replaySpeed": 0.35
+  }
+}
