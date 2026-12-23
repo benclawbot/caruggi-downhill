@@ -1,0 +1,10 @@
+{
+  "CC0_head": {
+    "source": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj",
+    "assetLicense": "https://static.makehumancommunity.org/about/license.html",
+    "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c"
+  },
+  "original": [
+    "clothed body, full limbs, shoes, sewing, eyes, hairstyle geometry, hats, phones, eyewear, poses and camera/render setup"
+  ]
+}

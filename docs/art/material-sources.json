@@ -1,0 +1,215 @@
+{
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "sources": {
+    "asphalt_04": {
+      "name": "Asphalt 04",
+      "author": "Jenelle van Heerden, Sergej Majboroda",
+      "page": "https://polyhaven.com/a/asphalt_04",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_04/asphalt_04_diff_1k.jpg",
+          "md5": "729a3299145b25982a48f2f9e05e7f21"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_04/asphalt_04_nor_gl_1k.jpg",
+          "md5": "a139f278feb78b7ac3136adbe8fe1b43"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_04/asphalt_04_rough_1k.jpg",
+          "md5": "a5db0aefcaf7fb3c96b275dba63f0f4e"
+        }
+      }
+    },
+    "clay_roof_tiles": {
+      "name": "Clay Roof Tiles",
+      "author": "Amal Kumar",
+      "page": "https://polyhaven.com/a/clay_roof_tiles",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles/clay_roof_tiles_diff_1k.jpg",
+          "md5": "d862ac9932b09b0918b5971ddb77099c"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles/clay_roof_tiles_nor_gl_1k.jpg",
+          "md5": "d861a708c94c824befc8aac668052776"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles/clay_roof_tiles_rough_1k.jpg",
+          "md5": "a5881067d2ba78e439f4782b1f6045bd"
+        }
+      }
+    },
+    "cobblestone_pavement": {
+      "name": "Cobblestone Pavement",
+      "author": "Charlotte Baglioni",
+      "page": "https://polyhaven.com/a/cobblestone_pavement",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_diff_1k.jpg",
+          "md5": "a1b10c497b682a04084316527efb497d"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_nor_gl_1k.jpg",
+          "md5": "fdf410896de8bcf6a78cc968fa361a2d"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_pavement/cobblestone_pavement_rough_1k.jpg",
+          "md5": "af95a84e9c0047fd630bcaf6d5ebd331"
+        }
+      }
+    },
+    "dirt_floor": {
+      "name": "Dirt Floor",
+      "author": "eye-candy.xyz",
+      "page": "https://polyhaven.com/a/dirt_floor",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirt_floor/dirt_floor_diff_1k.jpg",
+          "md5": "8cc8bfdfb74fd7761c6d518d13dc4e45"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirt_floor/dirt_floor_nor_gl_1k.jpg",
+          "md5": "c0af23552b3c47498bec6ee9ff9fe194"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirt_floor/dirt_floor_rough_1k.jpg",
+          "md5": "b227b1c9150be1e4303d6a45f757a990"
+        }
+      }
+    },
+    "granite_tile_04": {
+      "name": "Granite Tile 04",
+      "author": "Amal Kumar",
+      "page": "https://polyhaven.com/a/granite_tile_04",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_04/granite_tile_04_diff_1k.jpg",
+          "md5": "595d91a7ea4a3c4f9ba63186b070a2a4"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_04/granite_tile_04_nor_gl_1k.jpg",
+          "md5": "93cbb06b6a7a9fad7771589964b3c282"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_04/granite_tile_04_rough_1k.jpg",
+          "md5": "fab7e07c5bff35aa99c2b7d203a8dd6f"
+        }
+      }
+    },
+    "monastery_stone_floor": {
+      "name": "Monastery Stone Floor",
+      "author": "Amal Kumar",
+      "page": "https://polyhaven.com/a/monastery_stone_floor",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/monastery_stone_floor/monastery_stone_floor_diff_1k.jpg",
+          "md5": "8e748f767d8e478438ef748833365754"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/monastery_stone_floor/monastery_stone_floor_nor_gl_1k.jpg",
+          "md5": "257ccdbbe1c2a23f74cece55b81861ac"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/monastery_stone_floor/monastery_stone_floor_rough_1k.jpg",
+          "md5": "ea3793f350c70ebd6216ae5b4565d4eb"
+        }
+      }
+    },
+    "old_stone_wall": {
+      "name": "Old Stone Wall",
+      "author": "Charlotte Baglioni",
+      "page": "https://polyhaven.com/a/old_stone_wall",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_stone_wall/old_stone_wall_diff_1k.jpg",
+          "md5": "6cc7415f446cd7a04d86461ddbac0a28"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_stone_wall/old_stone_wall_nor_gl_1k.jpg",
+          "md5": "e4f02b4c5956e69719d2dafa002085e5"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_stone_wall/old_stone_wall_rough_1k.jpg",
+          "md5": "f707aa4f2052cd6e8523937f85700d88"
+        }
+      }
+    },
+    "plaster_stone_wall_01": {
+      "name": "Plaster Stone Wall 01",
+      "author": "Charlotte Baglioni",
+      "page": "https://polyhaven.com/a/plaster_stone_wall_01",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_stone_wall_01/plaster_stone_wall_01_diff_1k.jpg",
+          "md5": "f6c78f3defc91e4f7f5000eece52d10d"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_stone_wall_01/plaster_stone_wall_01_nor_gl_1k.jpg",
+          "md5": "2febf6edd6514c9e988a72fba27b8ace"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_stone_wall_01/plaster_stone_wall_01_rough_1k.jpg",
+          "md5": "e03997b92fd3636af617b7fcced41533"
+        }
+      }
+    },
+    "plastered_wall_02": {
+      "name": "Plastered Wall 02",
+      "author": "Charlotte Baglioni",
+      "page": "https://polyhaven.com/a/plastered_wall_02",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_02/plastered_wall_02_diff_1k.jpg",
+          "md5": "3ca0d02e87ad5c6eb21efa4b05b7748e"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_02/plastered_wall_02_nor_gl_1k.jpg",
+          "md5": "5419137dd937f95a849b884258fb8bb5"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_02/plastered_wall_02_rough_1k.jpg",
+          "md5": "2d4a4a40491eb5a115c086bb65aba32c"
+        }
+      }
+    },
+    "red_brick": {
+      "name": "Red Brick",
+      "author": "Rob Tuytel",
+      "page": "https://polyhaven.com/a/red_brick",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_diff_1k.jpg",
+          "md5": "269e69449755abd1ede473e634b670e7"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_nor_gl_1k.jpg",
+          "md5": "3a49f27fb909b2db794f60bf1ce6659f"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_rough_1k.jpg",
+          "md5": "7ffbf7a7d2e0cff0a9c5f8848f9fada2"
+        }
+      }
+    },
+    "wood_planks": {
+      "name": "Wood Planks",
+      "author": "Amal Kumar",
+      "page": "https://polyhaven.com/a/wood_planks",
+      "files": {
+        "albedo": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_diff_1k.jpg",
+          "md5": "922505c35c2d0dc6a44da7ac77757134"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_nor_gl_1k.jpg",
+          "md5": "98d2313130880f8ed7b87e843f6ba149"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_rough_1k.jpg",
+          "md5": "69c9313315808cc9d858a648c2335fec"
+        }
+      }
+    }
+  }
+}

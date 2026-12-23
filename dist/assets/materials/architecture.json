@@ -1,0 +1,117 @@
+{
+  "facadeAtlas": {
+    "albedo": "windows.webp",
+    "rows": 2,
+    "columns": 2,
+    "resolution": [
+      1024,
+      1024
+    ],
+    "cells": 4,
+    "alphaMode": "mask",
+    "uv": "top row first, 2px inset; flip V for GL",
+    "source": "original procedural architecture, CC0 timber/plaster grain",
+    "tileBoundsPx": [
+      [
+        24,
+        17,
+        489,
+        490
+      ],
+      [
+        24,
+        17,
+        489,
+        490
+      ],
+      [
+        83,
+        17,
+        480,
+        490
+      ],
+      [
+        24,
+        17,
+        489,
+        490
+      ]
+    ]
+  },
+  "panorama": {
+    "path": "harbor.jpg",
+    "originalSize": [
+      4096,
+      1834
+    ],
+    "pixelSize": [
+      2048,
+      777
+    ],
+    "projection": "south-facing rectilinear crop, not a seamless 360 panorama",
+    "wrapS": "clamp",
+    "horizonFromTop": 0.505,
+    "sourceRecord": "HARBOR-LICENSE.txt",
+    "title": "Porto di Genova dal Righi",
+    "author": "Al*from*Lig",
+    "source": "https://commons.wikimedia.org/wiki/File:Porto_di_Genova_dal_Righi.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Porto_di_Genova_dal_Righi.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Cropped and downscaled; minor atmospheric colour matching. No endorsement implied."
+  },
+  "wearAtlas": {
+    "albedo": "wear.webp",
+    "columns": 4,
+    "rows": 1,
+    "pixelSize": [
+      1024,
+      256
+    ],
+    "cells": [
+      "spalled-plaster-brick",
+      "drip-stain",
+      "efflorescence",
+      "tyre-scuff"
+    ],
+    "source": "original masks; CC0 plaster/brick grains"
+  },
+  "crowdAtlas": {
+    "albedo": "spectators.webp",
+    "rows": 2,
+    "columns": 4,
+    "pixelSize": [
+      1024,
+      512
+    ],
+    "alphaMode": "mask",
+    "source": "Original clothes, poses, bodies, accessories, shading and lighting; MakeHuman CC0 head topology",
+    "sourceRecord": "SPECTATORS-CREDITS.txt",
+    "cells": [
+      "Double cheer",
+      "Phone filming",
+      "Arms folded",
+      "Clapping",
+      "Jacket and cap",
+      "Pointing uphill",
+      "Phone at chest",
+      "One hand high"
+    ]
+  },
+  "doorAtlas": {
+    "albedo": "doors.webp",
+    "columns": 2,
+    "rows": 2,
+    "pixelSize": [
+      1024,
+      1024
+    ],
+    "source": "Original carved and metal entrance designs with derived CC0 timber and limewash grain",
+    "cells": [
+      "walnut double door",
+      "green painted paneled door",
+      "zinc shop shutter",
+      "glazed iron entrance"
+    ]
+  }
+}

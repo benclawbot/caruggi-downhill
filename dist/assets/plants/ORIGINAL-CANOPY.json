@@ -1,0 +1,53 @@
+{
+  "author": "Original procedural art made for Caruggi Downhill",
+  "sourceImages": [],
+  "process": "Seeded three-dimensional woody topology and leaf geometry; independent analytical daylight and canopy occlusion, alpha raster render. No provider preview, photo, or footage is used.",
+  "license": "CC0-1.0",
+  "columns": 2,
+  "rows": 2,
+  "cellOrder": [
+    "wayside broadleaf",
+    "maritime pine",
+    "terrace broadleaf",
+    "Mediterranean scrub"
+  ],
+  "details": [
+    {
+      "seed": 12911,
+      "leavesOrNeedleSprays": 80911,
+      "woodySegments": 5126,
+      "pixelExtent": [
+        505,
+        458
+      ]
+    },
+    {
+      "seed": 74418,
+      "leavesOrNeedleSprays": 125945,
+      "woodySegments": 7990,
+      "pixelExtent": [
+        505,
+        494
+      ]
+    },
+    {
+      "seed": 90419,
+      "leavesOrNeedleSprays": 85713,
+      "woodySegments": 5470,
+      "pixelExtent": [
+        505,
+        441
+      ]
+    },
+    {
+      "seed": 60073,
+      "leavesOrNeedleSprays": 62063,
+      "woodySegments": 3956,
+      "pixelExtent": [
+        505,
+        327
+      ]
+    }
+  ],
+  "sha256": "056f81a5a8d8f44a34aa690cc6a0a50acb6f1d8ff818725d03a97a91e10b8454"
+}

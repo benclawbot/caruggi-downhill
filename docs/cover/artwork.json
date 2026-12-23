@@ -1,0 +1,59 @@
+{
+  "title": "Caruggi Downhill",
+  "stationMetres": 122,
+  "sector": "Salita Superiore San Simone",
+  "capture": "egl-0122.jpg",
+  "captureSha256": "75454c950c059a76de75df1dbe1d8e30bb7e88d03ec569b2f1b03d9db89e43e2",
+  "gallerySource": "egl-1710.jpg",
+  "gallerySourceSha256": "3db1f54042cd952b561057efc808a81ee45dc5e9e0d611864e4c14fd5c2187d5",
+  "galleryStyle": "unlettered native game frame, 16:9",
+  "heroStyle": "repository cover: original editorial typography and elevation line beside native gameplay frame, 3:1",
+  "outputs": {
+    "caruggi-downhill-hero.jpg": {
+      "size": [
+        1920,
+        640
+      ],
+      "bytes": 399880,
+      "sha256": "08b825bca9b3b638060d137a19fa6d62bf36e42a259003a86fb7de5fd31ab67f"
+    },
+    "caruggi-downhill-hero.webp": {
+      "size": [
+        1920,
+        640
+      ],
+      "bytes": 227700,
+      "sha256": "2fac41ea24fcaaa320ef498e775fcb8ada614ac19a50d90b2e4871d307d943fc"
+    },
+    "caruggi-downhill-gallery.webp": {
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 476194,
+      "sha256": "e55232a39409bfd516009e3f58b47a967dc138152aedf58dc1967b056ca87b4d"
+    },
+    "caruggi-downhill-gallery.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 911109,
+      "sha256": "3db1f54042cd952b561057efc808a81ee45dc5e9e0d611864e4c14fd5c2187d5"
+    }
+  },
+  "capturePath": "docs/qa/hero/egl-0122.jpg",
+  "gallerySourcePath": "docs/qa/hero/egl-1710.jpg",
+  "captureNativeSize": [
+    1920,
+    1080
+  ],
+  "gallerySourceNativeSize": [
+    1920,
+    1080
+  ],
+  "galleryStationMetres": 1710,
+  "gallerySector": "Piazza Goffredo Villa",
+  "galleryJpegIsExactCapture": true,
+  "coverImageLicense": "CC-BY-SA-4.0"
+}

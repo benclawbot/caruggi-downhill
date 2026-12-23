@@ -1,0 +1,15 @@
+Environment surface scans: Poly Haven, CC0 1.0 (https://polyhaven.com/license).
+Original procedural materials, matched physical detail, and game-specific colour grading are made for this project.
+No game runtime traffic to Poly Haven.
+
+asphalt_04: Asphalt 04 — Jenelle van Heerden, Sergej Majboroda. https://polyhaven.com/a/asphalt_04
+clay_roof_tiles: Clay Roof Tiles — Amal Kumar. https://polyhaven.com/a/clay_roof_tiles
+cobblestone_pavement: Cobblestone Pavement — Charlotte Baglioni. https://polyhaven.com/a/cobblestone_pavement
+dirt_floor: Dirt Floor — eye-candy.xyz. https://polyhaven.com/a/dirt_floor
+granite_tile_04: Granite Tile 04 — Amal Kumar. https://polyhaven.com/a/granite_tile_04
+monastery_stone_floor: Monastery Stone Floor — Amal Kumar. https://polyhaven.com/a/monastery_stone_floor
+old_stone_wall: Old Stone Wall — Charlotte Baglioni. https://polyhaven.com/a/old_stone_wall
+plaster_stone_wall_01: Plaster Stone Wall 01 — Charlotte Baglioni. https://polyhaven.com/a/plaster_stone_wall_01
+plastered_wall_02: Plastered Wall 02 — Charlotte Baglioni. https://polyhaven.com/a/plastered_wall_02
+red_brick: Red Brick — Rob Tuytel. https://polyhaven.com/a/red_brick
+wood_planks: Wood Planks — Amal Kumar. https://polyhaven.com/a/wood_planks

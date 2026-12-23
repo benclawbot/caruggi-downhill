@@ -1,0 +1,16 @@
+{
+  "albedo": "doors.webp",
+  "columns": 2,
+  "rows": 2,
+  "pixelSize": [
+    1024,
+    1024
+  ],
+  "source": "Original carved and metal entrance designs with derived CC0 timber and limewash grain",
+  "cells": [
+    "walnut double door",
+    "green painted paneled door",
+    "zinc shop shutter",
+    "glazed iron entrance"
+  ]
+}

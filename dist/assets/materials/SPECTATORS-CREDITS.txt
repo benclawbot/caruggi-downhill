@@ -1,0 +1,5 @@
+Eight original computer-generated race spectators, not photographs of real spectators. Clothes, limbs, poses, accessories, hair treatment, camera and lighting generated for this game.
+Anatomical face base: MakeHuman Community, CC0 1.0.
+https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj
+https://static.makehumancommunity.org/about/license.html
+https://creativecommons.org/publicdomain/zero/1.0/

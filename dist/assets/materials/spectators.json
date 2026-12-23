@@ -1,0 +1,22 @@
+{
+  "albedo": "spectators.webp",
+  "rows": 2,
+  "columns": 4,
+  "pixelSize": [
+    1024,
+    512
+  ],
+  "alphaMode": "mask",
+  "source": "Original clothes, poses, bodies, accessories, shading and lighting; MakeHuman CC0 head topology",
+  "sourceRecord": "SPECTATORS-CREDITS.txt",
+  "cells": [
+    "Double cheer",
+    "Phone filming",
+    "Arms folded",
+    "Clapping",
+    "Jacket and cap",
+    "Pointing uphill",
+    "Phone at chest",
+    "One hand high"
+  ]
+}

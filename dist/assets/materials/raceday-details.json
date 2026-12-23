@@ -1,0 +1,55 @@
+{
+  "raceRope": {
+    "albedo": "start-net.webp",
+    "pixelSize": [
+      256,
+      256
+    ],
+    "cells": [
+      2,
+      2
+    ],
+    "repeatMeters": [
+      0.13,
+      0.13
+    ],
+    "alphaMode": "mask",
+    "source": "Original modeled braided cord, connected knots and sagging square courses."
+  },
+  "materials": {
+    "plywood": {
+      "albedo": "plywood.jpg",
+      "normal": "plywood-n.jpg",
+      "roughness": "plywood-r.jpg",
+      "repeatMeters": [
+        2.44,
+        1.22
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "original+wood_planks"
+    },
+    "terraceStone": {
+      "albedo": "terraceStone.jpg",
+      "normal": "terraceStone-n.jpg",
+      "roughness": "terraceStone-r.jpg",
+      "repeatMeters": [
+        2.0,
+        1.8
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "original+granite_tile_04"
+    }
+  }
+}

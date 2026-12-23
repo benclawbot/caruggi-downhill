@@ -1,0 +1,12 @@
+{
+  "name": "caruggi-downhill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "First-person urban downhill mountain-bike time trial through Genoa-inspired Ligurian streets.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs && node tests/physics.mjs",
+    "start": "python3 -m http.server 4173 --directory dist"
+  },
+  "license": "MIT"
+}

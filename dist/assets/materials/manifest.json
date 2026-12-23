@@ -1,0 +1,429 @@
+{
+  "version": 1,
+  "normalConvention": "OpenGL tangent space, +Y",
+  "uv": "metres across and along the surface; divide by repeatMeters; road v along travel",
+  "maps": "albedo sRGB, normal/roughness linear",
+  "materials": {
+    "asphalt": {
+      "albedo": "asphalt.jpg",
+      "normal": "asphalt-n.jpg",
+      "roughness": "asphalt-r.jpg",
+      "repeatMeters": [
+        4.04,
+        4.04
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "asphalt_04"
+    },
+    "brick": {
+      "albedo": "brick.jpg",
+      "normal": "brick-n.jpg",
+      "roughness": "brick-r.jpg",
+      "repeatMeters": [
+        1.4,
+        1.4
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "red_brick"
+    },
+    "cobble": {
+      "albedo": "cobble.jpg",
+      "normal": "cobble-n.jpg",
+      "roughness": "cobble-r.jpg",
+      "repeatMeters": [
+        2.5,
+        2.5
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "cobblestone_pavement"
+    },
+    "creuza": {
+      "albedo": "creuza.jpg",
+      "normal": "creuza-n.jpg",
+      "roughness": "creuza-r.jpg",
+      "repeatMeters": [
+        2.6,
+        2.6
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "original+red_brick+granite_tile_04"
+    },
+    "dirt": {
+      "albedo": "dirt.jpg",
+      "normal": "dirt-n.jpg",
+      "roughness": "dirt-r.jpg",
+      "repeatMeters": [
+        2.07,
+        2.07
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "dirt_floor"
+    },
+    "flagstone": {
+      "albedo": "flagstone.jpg",
+      "normal": "flagstone-n.jpg",
+      "roughness": "flagstone-r.jpg",
+      "repeatMeters": [
+        1.8,
+        1.8
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "monastery_stone_floor"
+    },
+    "glove": {
+      "albedo": "glove.jpg",
+      "normal": "glove-n.jpg",
+      "roughness": "glove-r.jpg",
+      "repeatMeters": [
+        0.061,
+        0.061
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        512,
+        256,
+        128
+      ],
+      "source": "original"
+    },
+    "groundcover": {
+      "albedo": "foliage.jpg",
+      "normal": "foliage-n.jpg",
+      "roughness": "foliage-r.jpg",
+      "repeatMeters": [
+        1.7,
+        1.7
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        512,
+        256,
+        128
+      ],
+      "source": "original"
+    },
+    "metal": {
+      "albedo": "metal.jpg",
+      "normal": "metal-n.jpg",
+      "roughness": "metal-r.jpg",
+      "repeatMeters": [
+        0.55,
+        0.55
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        512,
+        256,
+        128
+      ],
+      "source": "original"
+    },
+    "paint": {
+      "albedo": "paint.jpg",
+      "normal": "paint-n.jpg",
+      "roughness": "paint-r.jpg",
+      "repeatMeters": [
+        0.3,
+        0.3
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        512,
+        256,
+        128
+      ],
+      "source": "original"
+    },
+    "plaster": {
+      "albedo": "plaster.jpg",
+      "normal": "plaster-n.jpg",
+      "roughness": "plaster-r.jpg",
+      "repeatMeters": [
+        2.23,
+        2.23
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "plastered_wall_02"
+    },
+    "plaster_spalled": {
+      "albedo": "plaster_spalled.jpg",
+      "normal": "plaster_spalled-n.jpg",
+      "roughness": "plaster_spalled-r.jpg",
+      "repeatMeters": [
+        2.3,
+        2.3
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "plaster_stone_wall_01"
+    },
+    "roadpaint": {
+      "albedo": "roadpaint.jpg",
+      "normal": "roadpaint-n.jpg",
+      "roughness": "roadpaint-r.jpg",
+      "repeatMeters": [
+        0.72,
+        0.72
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        512,
+        256,
+        128
+      ],
+      "source": "original"
+    },
+    "roof": {
+      "albedo": "roof.jpg",
+      "normal": "roof-n.jpg",
+      "roughness": "roof-r.jpg",
+      "repeatMeters": [
+        4.0,
+        4.0
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "clay_roof_tiles"
+    },
+    "rubber": {
+      "albedo": "rubber.jpg",
+      "normal": "rubber-n.jpg",
+      "roughness": "rubber-r.jpg",
+      "repeatMeters": [
+        0.085,
+        0.085
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        512,
+        256,
+        128
+      ],
+      "source": "original"
+    },
+    "stair": {
+      "albedo": "stair.jpg",
+      "normal": "stair-n.jpg",
+      "roughness": "stair-r.jpg",
+      "repeatMeters": [
+        2.8,
+        2.1
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "granite_tile_04"
+    },
+    "stone": {
+      "albedo": "stone.jpg",
+      "normal": "stone-n.jpg",
+      "roughness": "stone-r.jpg",
+      "repeatMeters": [
+        2.0,
+        2.0
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "old_stone_wall"
+    },
+    "wood": {
+      "albedo": "wood.jpg",
+      "normal": "wood-n.jpg",
+      "roughness": "wood-r.jpg",
+      "repeatMeters": [
+        1.5,
+        1.5
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1024,
+        512,
+        256
+      ],
+      "source": "wood_planks"
+    }
+  },
+  "facadeAtlas": {
+    "albedo": "windows.webp",
+    "rows": 2,
+    "columns": 2,
+    "resolution": [
+      1024,
+      1024
+    ],
+    "cells": 4,
+    "alphaMode": "mask",
+    "uv": "top row first, 2px inset; flip V for GL",
+    "source": "original procedural architecture, CC0 timber/plaster grain",
+    "tileBoundsPx": [
+      [
+        24,
+        17,
+        489,
+        490
+      ],
+      [
+        24,
+        17,
+        489,
+        490
+      ],
+      [
+        83,
+        17,
+        480,
+        490
+      ],
+      [
+        24,
+        17,
+        489,
+        490
+      ]
+    ]
+  },
+  "panorama": {
+    "path": "harbor.jpg",
+    "originalSize": [
+      4096,
+      1834
+    ],
+    "pixelSize": [
+      2048,
+      777
+    ],
+    "projection": "south-facing rectilinear crop, not a seamless 360 panorama",
+    "wrapS": "clamp",
+    "horizonFromTop": 0.505,
+    "sourceRecord": "HARBOR-LICENSE.txt",
+    "title": "Porto di Genova dal Righi",
+    "author": "Al*from*Lig",
+    "source": "https://commons.wikimedia.org/wiki/File:Porto_di_Genova_dal_Righi.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Porto_di_Genova_dal_Righi.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Cropped and downscaled; minor atmospheric colour matching. No endorsement implied."
+  },
+  "wearAtlas": {
+    "albedo": "wear.webp",
+    "columns": 4,
+    "rows": 1,
+    "pixelSize": [
+      1024,
+      256
+    ],
+    "cells": [
+      "spalled-plaster-brick",
+      "drip-stain",
+      "efflorescence",
+      "tyre-scuff"
+    ],
+    "source": "original masks; CC0 plaster/brick grains"
+  },
+  "crowdAtlas": {
+    "albedo": "spectators.webp",
+    "rows": 2,
+    "columns": 4,
+    "pixelSize": [
+      1024,
+      512
+    ],
+    "alphaMode": "mask",
+    "source": "Original clothes, poses, bodies, accessories, shading and lighting; MakeHuman CC0 head topology",
+    "sourceRecord": "SPECTATORS-CREDITS.txt",
+    "cells": [
+      "Double cheer",
+      "Phone filming",
+      "Arms folded",
+      "Clapping",
+      "Jacket and cap",
+      "Pointing uphill",
+      "Phone at chest",
+      "One hand high"
+    ]
+  },
+  "doorAtlas": {
+    "albedo": "doors.webp",
+    "columns": 2,
+    "rows": 2,
+    "pixelSize": [
+      1024,
+      1024
+    ],
+    "source": "Original carved and metal entrance designs with derived CC0 timber and limewash grain",
+    "cells": [
+      "walnut double door",
+      "green painted paneled door",
+      "zinc shop shutter",
+      "glazed iron entrance"
+    ]
+  }
+}
