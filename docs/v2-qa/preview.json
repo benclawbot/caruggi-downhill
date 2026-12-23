@@ -1,0 +1,99 @@
+{
+  "samples": [
+    {
+      "name": "Residential street",
+      "frames": 72,
+      "seconds": 3.0,
+      "firstStation": 774.0918864794592,
+      "lastStation": 816.5955411832102,
+      "minKmh": 41.6,
+      "maxKmh": 57.0,
+      "airborneFrames": 0,
+      "nativeDrawCalls": 21679,
+      "nonzeroShutter": 72,
+      "audioPeak": 0.5367,
+      "audioRMS": 0.1193
+    },
+    {
+      "name": "Fast brick descent",
+      "frames": 88,
+      "seconds": 3.6666666666666665,
+      "firstStation": 1057.0556545278519,
+      "lastStation": 1133.6157302713536,
+      "minKmh": 71.9,
+      "maxKmh": 79.0,
+      "airborneFrames": 0,
+      "nativeDrawCalls": 23402,
+      "nonzeroShutter": 88,
+      "audioPeak": 0.8916,
+      "audioRMS": 0.1882
+    },
+    {
+      "name": "Pratone timber bank",
+      "frames": 112,
+      "seconds": 4.666666666666667,
+      "firstStation": 416.00488093965646,
+      "lastStation": 466.0493782817013,
+      "minKmh": 34.9,
+      "maxKmh": 46.9,
+      "airborneFrames": 24,
+      "nativeDrawCalls": 31337,
+      "nonzeroShutter": 112,
+      "audioPeak": 0.5787,
+      "audioRMS": 0.0906
+    },
+    {
+      "name": "The pink arch and drain",
+      "frames": 88,
+      "seconds": 3.6666666666666665,
+      "firstStation": 1185.0143513072799,
+      "lastStation": 1225.7601747363908,
+      "minKmh": 34.4,
+      "maxKmh": 49.7,
+      "airborneFrames": 2,
+      "nativeDrawCalls": 25317,
+      "nonzeroShutter": 88,
+      "audioPeak": 0.5135,
+      "audioRMS": 0.097
+    }
+  ],
+  "sourceHashes": {
+    "vendor/three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
+    "js/building-kit.js": "236e9248ed1f3b00f363fbe5a95bad2c49b7b3adfa89d27f553529df78557016",
+    "js/cockpit.js": "cc5ac2a451f6b8366bda10ebf16c1e9ee90d65b5704caf58f03ee5f8b6c05103",
+    "js/daylight.js": "39703155b31f2e98e4500c9b301d2b8c1114c20c5480fe9cbb2c8b2fff81838e",
+    "js/helmet.js": "6413194c4b830255c772fe506937154bd3fefdfe369fabb8159f7f61a449e94e",
+    "js/hillside.js": "483240a48a93d28ac3a98b1f480446362ff1bc57a7c7ba39b569d960a742546c",
+    "js/landmarks.js": "cff4db5ed624830539bde522d1fbb4297c27556e95816cebdd13fb340993c259",
+    "js/materials.js": "a8d5e3da7b3c2b5380638bd642e765008f39bb1fc2bf0d32e6eddab254e0d447",
+    "js/mesh.js": "16caf3bf433a20f9bbcc136d372f51efdb93aec33ee9c283826d492398347a43",
+    "js/optics.js": "45ec556437cceddb2c58ae20097ff88b709099fac12f06588d821681c1781434",
+    "js/raster.js": "734f397395a94c3d6e4f3b439d62107142700823c0aa50d835c8953a32c02de5",
+    "js/render.js": "6b046574989f2443db24a10b4818aa091e9003bcf1ac66e3ad94730564c7f0b2",
+    "js/street-detail.js": "2aa3e03fc252eb1dbcd99e570668961e634bc7a69dfcfb8fe322ef311307a9e4",
+    "js/sunbake.js": "1978528a1627c23f9d4f02146bc3277bfa0b00ce577fec9ef46b440a7bd907fa",
+    "js/world.js": "958cddaf9988c96f945dfa615fef758509225490afa4a324099153b58459b397",
+    "main.js": "8cd72c082cd11f63e665cb1ef9020b0fe50f2c1723eb5dcf79be0d2b85e0fb6c",
+    "course.mjs": "df763b3ca54afeb8471626302d18cae1e83fd610ce3e4f6b838819202abcd446",
+    "physics.js": "70a2a594100cd59e298da51a2195ba7738a0143d0ba6b5c7a6b507e05f8cfe3f",
+    "audio.js": "fbabee6ecdbad872ee9a595d4b1d22304cd4bf04a4b1914b093655fda2d181d2",
+    "assets/materials/manifest.json": "adc6e4df6bebff7f9069a80cf3e223b513d4058345c868efdc68e0cf6134492f"
+  },
+  "previewFile": "Caruggi-Downhill-V2-preview.mp4",
+  "sha256": "c106f889b316024f92dbef89fa12a2f5e45404185cdcb3b94ba1a7622256068e",
+  "bytes": 9717336,
+  "frames": 360,
+  "fps": "24/1",
+  "duration": 15.0,
+  "video": [
+    960,
+    540,
+    "h264"
+  ],
+  "audio": [
+    "aac",
+    "48000",
+    2
+  ],
+  "notes": "Real fixed-step game and original RideAudio graph. Four short excerpts with cuts, no reference-video frames/audio or speed ramp. Speed labels sampled from actual simulation, not game HUD. Offline native EGL render is not phone performance."
+}

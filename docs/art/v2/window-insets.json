@@ -1,0 +1,22 @@
+{
+  "albedo": "v2-window-inset.webp",
+  "roughness": "v2-window-inset-r.jpg",
+  "columns": 2,
+  "rows": 2,
+  "pixelSize": [
+    1024,
+    1024
+  ],
+  "roughnessSize": [
+    512,
+    512
+  ],
+  "source": "Original parametric glass, reflected neighboring facades and interior joinery; no photographs",
+  "cells": [
+    "parted linen",
+    "part-drawn Venetian blind",
+    "sheer side curtain",
+    "angled ochre drape"
+  ],
+  "uv": "full aperture only; one square cell fitted to each rectangular physical pane; first row at top"
+}

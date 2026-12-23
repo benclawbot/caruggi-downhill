@@ -13,3 +13,13 @@ plaster_stone_wall_01: Plaster Stone Wall 01 — Charlotte Baglioni. https://pol
 plastered_wall_02: Plastered Wall 02 — Charlotte Baglioni. https://polyhaven.com/a/plastered_wall_02
 red_brick: Red Brick — Rob Tuytel. https://polyhaven.com/a/red_brick
 wood_planks: Wood Planks — Amal Kumar. https://polyhaven.com/a/wood_planks
+
+V2 close street materials: the following full Poly Haven PBR texture downloads were used under CC0-1.0. No web previews or gameplay frames are included. Individual URLs, credited authors and provider MD5s are in docs/art/v2/source-lock.json.
+grey_plaster_02: Rob Tuytel. https://polyhaven.com/a/grey_plaster_02
+red_plaster_weathered: Amal Kumar. https://polyhaven.com/a/red_plaster_weathered
+rock_face_04: Dimitrios Savva. https://polyhaven.com/a/rock_face_04
+rock_pitted_mossy: Dimitrios Savva, Rico Cilliers. https://polyhaven.com/a/rock_pitted_mossy
+rough_plaster_03: Rob Tuytel. https://polyhaven.com/a/rough_plaster_03
+stone_wall: Dario Barresi, Charlotte Baglioni. https://polyhaven.com/a/stone_wall
+worn_brick_floor: Amal Kumar. https://polyhaven.com/a/worn_brick_floor
+V2 aperture glass, reflected facades, curtains and blind designs; painted louvres, grain and wear on the shutter maps: original procedural artwork generated locally for this game. Original canopy provenance is in ../plants/ORIGINAL-CANOPY.json.

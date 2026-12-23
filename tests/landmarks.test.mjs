@@ -52,3 +52,10 @@ test('both film-aligned alley set pieces and the lower wing exist in native geom
  assert.ok((drain.b.get('plywood')?.i.length??0)>=24);assert.ok((drain.b.get('metal')?.i.length??0)>=6*13);
  for(const k of ['wood','crowd','foliage','terraceStone'])assert.ok((start.b.get(k)?.i.length??0)>0,k+' waiting-zone omission');
 });
+
+test('salmon entrance fanlight has eighteen genuinely lit, contiguous panes, not zero face normals',()=>{
+ const b=new Batch();addLandmarks(b,1196,1200);const g=b.b.get('window_inset');assert.ok(g);
+ assert.equal(g.p.length/12,18);
+ for(let i=0;i<g.n.length;i+=3)assert.ok(Math.abs(Math.hypot(g.n[i],g.n[i+1],g.n[i+2])-1)<1e-6,'a collapsed normal turns this pane black');
+ const door=b.b.get('door');assert.ok(door?.c.length);assert.ok(Math.min(...door.c)>.7,'dark green paint is already in the image; avoid multiplying by a second dark tint');
+});

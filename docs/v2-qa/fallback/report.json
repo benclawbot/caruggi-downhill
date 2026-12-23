@@ -1,0 +1,99 @@
+{
+  "path": "Canvas2D fallback",
+  "cssViewport": [
+    430,
+    860
+  ],
+  "actualLoadedImages": 31,
+  "failed": [],
+  "poses": [
+    {
+      "m": 25,
+      "sourceStation": 25.01253644702168,
+      "speedMps": 8.847381157751878,
+      "renderSize": [
+        274,
+        548
+      ],
+      "width": 274,
+      "height": 548,
+      "ratio": 0.66,
+      "drawCalls": 108,
+      "triangles": 19287,
+      "chunks": 5,
+      "textures": 29,
+      "scans": true,
+      "sampleColours": 3444,
+      "lumaRange": [
+        18,
+        226
+      ]
+    },
+    {
+      "m": 433,
+      "sourceStation": 433.0562520834706,
+      "speedMps": 10.24501221898089,
+      "renderSize": [
+        274,
+        548
+      ],
+      "width": 274,
+      "height": 548,
+      "ratio": 0.66,
+      "drawCalls": 84,
+      "triangles": 22987,
+      "chunks": 7,
+      "textures": 31,
+      "scans": true,
+      "sampleColours": 2743,
+      "lumaRange": [
+        14,
+        212
+      ]
+    },
+    {
+      "m": 790,
+      "sourceStation": 790.0680336765539,
+      "speedMps": 15.814761806696854,
+      "renderSize": [
+        274,
+        548
+      ],
+      "width": 274,
+      "height": 548,
+      "ratio": 0.66,
+      "drawCalls": 101,
+      "triangles": 15833,
+      "chunks": 8,
+      "textures": 31,
+      "scans": true,
+      "sampleColours": 2311,
+      "lumaRange": [
+        20,
+        225
+      ]
+    },
+    {
+      "m": 1194.5,
+      "sourceStation": 1194.5805240320406,
+      "speedMps": 12.877949296199851,
+      "renderSize": [
+        274,
+        548
+      ],
+      "width": 274,
+      "height": 548,
+      "ratio": 0.66,
+      "drawCalls": 105,
+      "triangles": 15620,
+      "chunks": 7,
+      "textures": 31,
+      "scans": true,
+      "sampleColours": 4155,
+      "lumaRange": [
+        4,
+        244
+      ]
+    }
+  ]
+}

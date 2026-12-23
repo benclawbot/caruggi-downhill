@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "normalConvention": "OpenGL tangent space, +Y",
   "uv": "metres across and along the surface; divide by repeatMeters; road v along travel",
   "maps": "albedo sRGB, normal/roughness linear",
@@ -56,21 +56,27 @@
       "source": "cobblestone_pavement"
     },
     "creuza": {
-      "albedo": "creuza.jpg",
-      "normal": "creuza-n.jpg",
-      "roughness": "creuza-r.jpg",
+      "albedo": "v2-creuza.jpg",
+      "normal": "v2-creuza-n.jpg",
+      "roughness": "v2-creuza-r.jpg",
       "repeatMeters": [
-        2.6,
-        2.6
+        3.36,
+        2.97
       ],
       "albedoColorSpace": "sRGB",
       "normalConvention": "OpenGL +Y",
       "resolution": [
+        2048,
         1024,
-        512,
-        256
+        384
       ],
-      "source": "original+red_brick+granite_tile_04"
+      "source": "worn_brick_floor",
+      "normalStrength": 0.82,
+      "sourceUnitDimensionsApproxMetres": [
+        0.22,
+        0.065
+      ],
+      "direction": "U across lane; V along travel; thin transverse red bricks and no duplicated stone leading edge"
     },
     "dirt": {
       "albedo": "dirt.jpg",
@@ -175,38 +181,40 @@
       "source": "original"
     },
     "plaster": {
-      "albedo": "plaster.jpg",
-      "normal": "plaster-n.jpg",
-      "roughness": "plaster-r.jpg",
+      "albedo": "v2-plaster.jpg",
+      "normal": "v2-plaster-n.jpg",
+      "roughness": "v2-plaster-r.jpg",
       "repeatMeters": [
-        2.23,
-        2.23
+        2.7,
+        2.7
       ],
       "albedoColorSpace": "sRGB",
       "normalConvention": "OpenGL +Y",
       "resolution": [
-        1024,
-        512,
-        256
+        1536,
+        768,
+        384
       ],
-      "source": "plastered_wall_02"
+      "source": "red_plaster_weathered+grey_plaster_02",
+      "normalStrength": 0.54
     },
     "plaster_spalled": {
-      "albedo": "plaster_spalled.jpg",
-      "normal": "plaster_spalled-n.jpg",
-      "roughness": "plaster_spalled-r.jpg",
+      "albedo": "v2-plaster_spalled.jpg",
+      "normal": "v2-plaster_spalled-n.jpg",
+      "roughness": "v2-plaster_spalled-r.jpg",
       "repeatMeters": [
-        2.3,
-        2.3
+        2.7,
+        2.7
       ],
       "albedoColorSpace": "sRGB",
       "normalConvention": "OpenGL +Y",
       "resolution": [
-        1024,
-        512,
-        256
+        1536,
+        768,
+        384
       ],
-      "source": "plaster_stone_wall_01"
+      "source": "red_plaster_weathered+grey_plaster_02+rough_plaster_03",
+      "normalStrength": 0.54
     },
     "roadpaint": {
       "albedo": "roadpaint.jpg",
@@ -260,38 +268,40 @@
       "source": "original"
     },
     "stair": {
-      "albedo": "stair.jpg",
-      "normal": "stair-n.jpg",
-      "roughness": "stair-r.jpg",
+      "albedo": "v2-stair.jpg",
+      "normal": "v2-stair-n.jpg",
+      "roughness": "v2-stair-r.jpg",
       "repeatMeters": [
-        2.8,
-        2.1
+        3.68,
+        1.7
       ],
       "albedoColorSpace": "sRGB",
       "normalConvention": "OpenGL +Y",
       "resolution": [
-        1024,
-        512,
-        256
+        1536,
+        768,
+        384
       ],
-      "source": "granite_tile_04"
+      "source": "rock_pitted_mossy",
+      "normalStrength": 0.54
     },
     "stone": {
-      "albedo": "stone.jpg",
-      "normal": "stone-n.jpg",
-      "roughness": "stone-r.jpg",
+      "albedo": "v2-stone.jpg",
+      "normal": "v2-stone-n.jpg",
+      "roughness": "v2-stone-r.jpg",
       "repeatMeters": [
-        2.0,
-        2.0
+        2.05,
+        2.05
       ],
       "albedoColorSpace": "sRGB",
       "normalConvention": "OpenGL +Y",
       "resolution": [
-        1024,
-        512,
-        256
+        1536,
+        768,
+        384
       ],
-      "source": "old_stone_wall"
+      "source": "stone_wall+rock_face_04",
+      "normalStrength": 0.54
     },
     "wood": {
       "albedo": "wood.jpg",
@@ -309,6 +319,79 @@
         256
       ],
       "source": "wood_planks"
+    },
+    "creuza_lane": {
+      "albedo": "v2-creuza_lane.jpg",
+      "normal": "v2-creuza_lane-n.jpg",
+      "roughness": "v2-creuza_lane-r.jpg",
+      "repeatMeters": [
+        3.36,
+        2.97
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        2048,
+        1024,
+        384
+      ],
+      "source": "worn_brick_floor+rock_pitted_mossy",
+      "normalStrength": 0.82,
+      "direction": "Continuous lane, U across / V along; two irregular grey capstone courses per material repeat"
+    },
+    "stair_nose": {
+      "albedo": "v2-stair_nose.jpg",
+      "normal": "v2-stair_nose-n.jpg",
+      "roughness": "v2-stair_nose-r.jpg",
+      "repeatMeters": [
+        3.68,
+        0.38
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1536,
+        768,
+        384
+      ],
+      "source": "rock_pitted_mossy",
+      "normalStrength": 0.54
+    },
+    "rubble_wall": {
+      "albedo": "v2-rubble_wall.jpg",
+      "normal": "v2-rubble_wall-n.jpg",
+      "roughness": "v2-rubble_wall-r.jpg",
+      "repeatMeters": [
+        1.86,
+        1.95
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "resolution": [
+        1536,
+        768,
+        384
+      ],
+      "source": "stone_wall+rock_face_04",
+      "normalStrength": 0.72
+    },
+    "painted_shutter": {
+      "albedo": "v2-painted_shutter.jpg",
+      "normal": "v2-painted_shutter-n.jpg",
+      "roughness": "v2-painted_shutter-r.jpg",
+      "repeatMeters": [
+        0.64,
+        0.59
+      ],
+      "resolution": [
+        512,
+        512,
+        256
+      ],
+      "albedoColorSpace": "sRGB",
+      "normalConvention": "OpenGL +Y",
+      "source": "Original game-authored weathered green enamel and ten timber louvers per 0.59m",
+      "normalStrength": 0.79
     }
   },
   "facadeAtlas": {
@@ -425,5 +508,83 @@
       "zinc shop shutter",
       "glazed iron entrance"
     ]
+  },
+  "v2SurfaceNotes": "Metric UVs, neutral scanned albedo; directional shadows and contact response rendered at runtime.",
+  "windowInsetAtlas": {
+    "albedo": "v2-window-inset.webp",
+    "roughness": "v2-window-inset-r.jpg",
+    "columns": 2,
+    "rows": 2,
+    "pixelSize": [
+      1024,
+      1024
+    ],
+    "roughnessSize": [
+      512,
+      512
+    ],
+    "source": "Original parametric glass, reflected neighboring facades and interior joinery; no photographs",
+    "cells": [
+      "parted linen",
+      "part-drawn Venetian blind",
+      "sheer side curtain",
+      "angled ochre drape"
+    ],
+    "uv": "full aperture only; one square cell fitted to each rectangular physical pane; first row at top"
+  },
+  "compactTextures": {
+    "selection": "Coarse-pointer browser; can be explicitly overridden by renderer.artTextureProfile for repeatable QA. The software renderer downloads albedos only.",
+    "files": {
+      "asphalt.jpg": "compact/asphalt.jpg",
+      "asphalt-n.jpg": "compact/asphalt-n.jpg",
+      "brick.jpg": "compact/brick.jpg",
+      "brick-n.jpg": "compact/brick-n.jpg",
+      "cobble.jpg": "compact/cobble.jpg",
+      "cobble-n.jpg": "compact/cobble-n.jpg",
+      "v2-creuza.jpg": "compact/v2-creuza.jpg",
+      "v2-creuza-n.jpg": "compact/v2-creuza-n.jpg",
+      "v2-creuza-r.jpg": "compact/v2-creuza-r.jpg",
+      "dirt.jpg": "compact/dirt.jpg",
+      "dirt-n.jpg": "compact/dirt-n.jpg",
+      "flagstone.jpg": "compact/flagstone.jpg",
+      "flagstone-n.jpg": "compact/flagstone-n.jpg",
+      "v2-plaster.jpg": "compact/v2-plaster.jpg",
+      "v2-plaster-n.jpg": "compact/v2-plaster-n.jpg",
+      "v2-plaster-r.jpg": "compact/v2-plaster-r.jpg",
+      "v2-plaster_spalled.jpg": "compact/v2-plaster_spalled.jpg",
+      "v2-plaster_spalled-n.jpg": "compact/v2-plaster_spalled-n.jpg",
+      "v2-plaster_spalled-r.jpg": "compact/v2-plaster_spalled-r.jpg",
+      "roof.jpg": "compact/roof.jpg",
+      "roof-n.jpg": "compact/roof-n.jpg",
+      "v2-stair.jpg": "compact/v2-stair.jpg",
+      "v2-stair-n.jpg": "compact/v2-stair-n.jpg",
+      "v2-stair-r.jpg": "compact/v2-stair-r.jpg",
+      "v2-stone.jpg": "compact/v2-stone.jpg",
+      "v2-stone-n.jpg": "compact/v2-stone-n.jpg",
+      "v2-stone-r.jpg": "compact/v2-stone-r.jpg",
+      "wood.jpg": "compact/wood.jpg",
+      "wood-n.jpg": "compact/wood-n.jpg",
+      "v2-creuza_lane.jpg": "compact/v2-creuza_lane.jpg",
+      "v2-creuza_lane-n.jpg": "compact/v2-creuza_lane-n.jpg",
+      "v2-creuza_lane-r.jpg": "compact/v2-creuza_lane-r.jpg",
+      "v2-stair_nose.jpg": "compact/v2-stair_nose.jpg",
+      "v2-stair_nose-n.jpg": "compact/v2-stair_nose-n.jpg",
+      "v2-stair_nose-r.jpg": "compact/v2-stair_nose-r.jpg",
+      "v2-rubble_wall.jpg": "compact/v2-rubble_wall.jpg",
+      "v2-rubble_wall-n.jpg": "compact/v2-rubble_wall-n.jpg",
+      "v2-rubble_wall-r.jpg": "compact/v2-rubble_wall-r.jpg",
+      "v2-painted_shutter-n.jpg": "compact/v2-painted_shutter-n.jpg",
+      "terraceStone.jpg": "compact/terraceStone.jpg",
+      "terraceStone-n.jpg": "compact/terraceStone-n.jpg",
+      "plywood.jpg": "compact/plywood.jpg",
+      "plywood-n.jpg": "compact/plywood-n.jpg",
+      "city-front-varied.webp": "compact/city-front-varied.webp",
+      "windows.webp": "compact/windows.webp",
+      "doors.webp": "compact/doors.webp",
+      "wear.webp": "compact/wear.webp",
+      "spectators.webp": "compact/spectators.webp",
+      "v2-window-inset-r.jpg": "compact/v2-window-inset-r.jpg",
+      "ligurian-canopy.webp": "compact/ligurian-canopy.webp"
+    }
   }
 }

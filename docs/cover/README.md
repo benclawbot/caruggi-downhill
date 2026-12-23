@@ -10,6 +10,8 @@ The harbor background, when visible, incorporates **Porto di Genova dal Righi**,
 
 To regenerate from an approved native capture:
 
-    python tools/build_cover.py docs/qa/hero/egl-0122.jpg --station 122 --gallery-frame docs/qa/hero/egl-1710.jpg
+    python tools/build_cover.py docs/qa/hero/egl-2142.jpg --station 2142 --gallery-frame docs/qa/hero/egl-1710.jpg
 
 No screenshot retouching or third-party video footage.
+
+V2: the public Games artwork is the unlettered **1,710 m ramp-and-crowd view**, the repository panel is the **2,142 m run to Zecca**, and the loading cover features the **1,585 m residential street**. All three are final live-engine frames from this release.

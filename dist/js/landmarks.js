@@ -285,13 +285,19 @@ function entrance(b,from,to){
    b.quad('plaster_spalled',A,C,Cu,Au,0xdbada1,uv(Math.abs(rad*(Math.cos(a)-Math.cos(c))),ht-g-spring,a,0));
    b.quad('stair',pos(a+.006,-.046),pos(c-.006,-.046),pos(c-.006,-.046,.128),pos(a+.006,-.046,.128),i%3?0xd7b1a4:0xcfa69a,uv(rad*PI/n,.128));
    b.quad('plaster',pos(a,-.042),pos(c,-.042),pos(c,.205),pos(a,.205),0xa28b7b,uv(rad*.18,.25));
-   b.quad('paint',T(S,g+spring,.208),pos(c,.208),pos(a,.208),T(S,g+spring,.208),0x394637,uv(rad,.28));
+   // The previous centre-first degenerate quad duplicated A as D, producing
+   // an identically zero face normal and a pitch-black semicircle on native GL.
+   // Keep the SAME triangle and aperture; duplicate the third corner, not its
+   // origin. Sample a continuous glazed opening across all 18 sectors.
+   const uvs=atlas(3,2,2),u0=uvs[0]+.035,u1=uvs[2]-.035,v0=uvs[1]+.130,v1=uvs[5]-.037;
+   const pane=(angle)=>[u0+(u1-u0)*(.5+.5*Math.cos(angle)),v0+(v1-v0)*Math.sin(angle)];
+   const uc=(u0+u1)/2; b.quad('window_inset',T(S,g+spring,.208),pos(c,.208),pos(a,.208),pos(a,.208),i%6===0?0xdde3dc:0xf6f0e4,[uc,v0,...pane(c),...pane(a),...pane(a)]);
   }
   for(const side of [-1,1]){let x=S+rad*side,k=.13*side;
    b.quad('stair',W(x,g-.05,-.046),W(x+k,g-.05,-.046),W(x+k,g+spring,-.046),W(x,g+spring,-.046),0xd2aea1,uv(.13,spring));
    b.quad('plaster',W(x,g-.04,-.042),W(x,g-.04,.205),W(x,g+spring,.205),W(x,g+spring,-.042),0x8c7d71,uv(.25,spring));
   }
-  b.quad('door',W(S-rad,g-.04,.205),W(S+rad,g-.04,.205),W(S+rad,g+spring,.205),W(S-rad,g+spring,.205),0x747d64,atlas(1,2,2));
+  b.quad('door',W(S-rad,g-.04,.205),W(S+rad,g-.04,.205),W(S+rad,g+spring,.205),W(S-rad,g+spring,.205),0xfff6df,atlas(1,2,2));
   b.quad('flagstone',W(S-rad-.18,g+.037,-.32),W(S+rad+.18,g+.037,-.32),W(S+rad+.18,g+.053,.24),W(S-rad-.18,g+.053,.24),0xbdb6a7,uv(1.95,.56));
   for(let j=0;j<8;j++){let ss=S-3.5+j*.82,h=.28+((j*23)%7)*.087,w=.19+.04*(j%4);
    const y=q(ss).y+.38;b.quad('wear',W(ss-w,y,-.020),W(ss+w,y,-.020),W(ss+w,y+h,-.020),W(ss-w,y+h,-.020),0xebddc9,atlas(j%4,4,1));
@@ -342,7 +348,7 @@ function gutterWalls(b,from,to){
   for(const side of [-1,1]){
    let h0=height(a,side),h1=height(e,side),inset=-.015,cap=side===1?.08:.074;
    const A=W(a,side,0,-.22),E=W(e,side,0,-.22),U=W(a,side,0,h0),V=W(e,side,0,h1),outA=W(a,side,.38,h0+.018),outE=W(e,side,.38,h1+.018);
-   b.quad(side===1?'stone':'plaster_spalled',A,E,V,U,side===1?0xa3a299:0xbab0a8,[a*.94,-.22,e*.94,-.22,e*.94,h1*.91,a*.94,h0*.91],[.60,.64,1,.94]);
+   b.quad(side===1?'rubble_wall':'plaster_spalled',A,E,V,U,side===1?0xa3a299:0xbab0a8,[a*.94,-.22,e*.94,-.22,e*.94,h1*.91,a*.94,h0*.91],[.60,.64,1,.94]);
    b.quad(side===1?'stone':'stair',U,V,outE,outA,side===1?0xb4afa2:0xc5bdb1,uv(d,.39)); // stone coping only, not a race barrier
    if(side===-1) b.quad('stair',W(a,side,inset,.0),W(e,side,inset,.0),W(e,side,inset,.17),W(a,side,inset,.17),0x928d81,uv(d,.17));
    if(i===0||i===n-1){const s=i===0?a:e,h=height(s,side);b.quad('stone',W(s,side,0,-.21),W(s,side,.38,-.21),W(s,side,.38,h+.018),W(s,side,0,h),0xa6a293,uv(.38,h));}

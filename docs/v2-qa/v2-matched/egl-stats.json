@@ -1,0 +1,765 @@
+{
+  "driver": {
+    "driver": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+    "msaa": 0,
+    "extensions": [
+      "EXT_color_buffer_float",
+      "EXT_color_buffer_half_float",
+      "EXT_texture_filter_anisotropic",
+      "OES_texture_float_linear"
+    ]
+  },
+  "quality": "high",
+  "artTextureProfile": "full",
+  "pointer": "fine",
+  "environmentMaps": {
+    "world": true,
+    "bike": true
+  },
+  "viewport": [
+    960,
+    540
+  ],
+  "renderCalls": 38286,
+  "loadedImages": 76,
+  "materialBindings": {
+    "plaster": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/v2-plaster.jpg",
+      "normal": "./assets/materials/v2-plaster-n.jpg",
+      "roughness": "./assets/materials/v2-plaster-r.jpg"
+    },
+    "stone": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/v2-stone.jpg",
+      "normal": "./assets/materials/v2-stone-n.jpg",
+      "roughness": "./assets/materials/v2-stone-r.jpg"
+    },
+    "brick": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/brick.jpg",
+      "normal": "./assets/materials/brick-n.jpg",
+      "roughness": "./assets/materials/brick-r.jpg"
+    },
+    "creuza": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/v2-creuza.jpg",
+      "normal": "./assets/materials/v2-creuza-n.jpg",
+      "roughness": "./assets/materials/v2-creuza-r.jpg"
+    },
+    "cobble": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/cobble.jpg",
+      "normal": "./assets/materials/cobble-n.jpg",
+      "roughness": "./assets/materials/cobble-r.jpg"
+    },
+    "stair": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/v2-stair.jpg",
+      "normal": "./assets/materials/v2-stair-n.jpg",
+      "roughness": "./assets/materials/v2-stair-r.jpg"
+    },
+    "wood": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/wood.jpg",
+      "normal": "./assets/materials/wood-n.jpg",
+      "roughness": "./assets/materials/wood-r.jpg"
+    },
+    "asphalt": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/asphalt.jpg",
+      "normal": "./assets/materials/asphalt-n.jpg",
+      "roughness": "./assets/materials/asphalt-r.jpg"
+    },
+    "metal": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/metal.jpg",
+      "normal": "./assets/materials/metal-n.jpg",
+      "roughness": "./assets/materials/metal-r.jpg"
+    },
+    "rubber": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/rubber.jpg",
+      "normal": "./assets/materials/rubber-n.jpg",
+      "roughness": "./assets/materials/rubber-r.jpg"
+    },
+    "glove": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/glove.jpg",
+      "normal": "./assets/materials/glove-n.jpg",
+      "roughness": "./assets/materials/glove-r.jpg"
+    },
+    "paint": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/paint.jpg",
+      "normal": "./assets/materials/paint-n.jpg",
+      "roughness": "./assets/materials/paint-r.jpg"
+    },
+    "roof": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/roof.jpg",
+      "normal": "./assets/materials/roof-n.jpg",
+      "roughness": "./assets/materials/roof-r.jpg"
+    },
+    "dirt": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/dirt.jpg",
+      "normal": "./assets/materials/dirt-n.jpg",
+      "roughness": "./assets/materials/dirt-r.jpg"
+    },
+    "flagstone": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/flagstone.jpg",
+      "normal": "./assets/materials/flagstone-n.jpg",
+      "roughness": "./assets/materials/flagstone-r.jpg"
+    },
+    "plaster_spalled": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/v2-plaster_spalled.jpg",
+      "normal": "./assets/materials/v2-plaster_spalled-n.jpg",
+      "roughness": "./assets/materials/v2-plaster_spalled-r.jpg"
+    },
+    "plywood": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/plywood.jpg",
+      "normal": "./assets/materials/plywood-n.jpg",
+      "roughness": "./assets/materials/plywood-r.jpg"
+    },
+    "terraceStone": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/terraceStone.jpg",
+      "normal": "./assets/materials/terraceStone-n.jpg",
+      "roughness": "./assets/materials/terraceStone-r.jpg"
+    },
+    "creuza_lane": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/v2-creuza_lane.jpg",
+      "normal": "./assets/materials/v2-creuza_lane-n.jpg",
+      "roughness": "./assets/materials/v2-creuza_lane-r.jpg"
+    },
+    "stair_nose": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/v2-stair_nose.jpg",
+      "normal": "./assets/materials/v2-stair_nose-n.jpg",
+      "roughness": "./assets/materials/v2-stair_nose-r.jpg"
+    },
+    "rubble_wall": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/v2-rubble_wall.jpg",
+      "normal": "./assets/materials/v2-rubble_wall-n.jpg",
+      "roughness": "./assets/materials/v2-rubble_wall-r.jpg"
+    },
+    "painted_shutter": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/v2-painted_shutter.jpg",
+      "normal": "./assets/materials/v2-painted_shutter-n.jpg",
+      "roughness": "./assets/materials/v2-painted_shutter-r.jpg"
+    },
+    "farFacade": {
+      "type": "MeshLambertMaterial",
+      "albedo": "./assets/materials/city-front-varied.webp",
+      "normal": null,
+      "roughness": null
+    },
+    "wear": {
+      "type": "MeshLambertMaterial",
+      "albedo": "./assets/materials/wear.webp",
+      "normal": null,
+      "roughness": null
+    },
+    "door": {
+      "type": "MeshLambertMaterial",
+      "albedo": "./assets/materials/doors.webp",
+      "normal": null,
+      "roughness": null
+    },
+    "plain": {
+      "type": "MeshStandardMaterial",
+      "albedo": null,
+      "normal": null,
+      "roughness": null
+    },
+    "glass": {
+      "type": "MeshStandardMaterial",
+      "albedo": null,
+      "normal": null,
+      "roughness": null
+    },
+    "mark": {
+      "type": "MeshBasicMaterial",
+      "albedo": null,
+      "normal": null,
+      "roughness": null
+    },
+    "foliage": {
+      "type": "MeshLambertMaterial",
+      "albedo": "./assets/plants/ligurian-canopy.webp",
+      "normal": null,
+      "roughness": null
+    },
+    "crowd": {
+      "type": "MeshLambertMaterial",
+      "albedo": "./assets/materials/spectators.webp",
+      "normal": null,
+      "roughness": null
+    },
+    "window": {
+      "type": "MeshLambertMaterial",
+      "albedo": "./assets/materials/windows.webp",
+      "normal": null,
+      "roughness": null
+    },
+    "label": {
+      "type": "MeshLambertMaterial",
+      "albedo": "runtime canvas",
+      "normal": null,
+      "roughness": null
+    },
+    "window_inset": {
+      "type": "MeshStandardMaterial",
+      "albedo": "./assets/materials/v2-window-inset.webp",
+      "normal": null,
+      "roughness": "./assets/materials/v2-window-inset-r.jpg"
+    },
+    "net": {
+      "type": "MeshLambertMaterial",
+      "albedo": "./assets/materials/start-net.webp",
+      "normal": null,
+      "roughness": null
+    },
+    "far": {
+      "type": "MeshLambertMaterial",
+      "albedo": null,
+      "normal": null,
+      "roughness": null
+    },
+    "skyOnly": {
+      "type": "MeshBasicMaterial",
+      "albedo": null,
+      "normal": null,
+      "roughness": null
+    }
+  },
+  "imageHashes": {
+    "./assets/materials/asphalt-n.jpg": "5cab73ac8dfb9f5f8fe9756ec1739450fd1f952a25035767c85414937f11213b",
+    "./assets/materials/asphalt-r.jpg": "944d9a44e703501db7115bc6f55018843e5f995d94a2d81780c39c6b676c7c23",
+    "./assets/materials/asphalt.jpg": "fa5b422475491f6a59fa4712ba98a292a4639f79f936808dd6740d37fd945b0d",
+    "./assets/materials/brick-n.jpg": "346aa80b2f8945484971b186998d7037cbedae9fd23dd818a619943c3ef44747",
+    "./assets/materials/brick-r.jpg": "6a56fd06c526e61e5a24fc6aff6761dd7707c1a5fbbc499684443cbcf44139c0",
+    "./assets/materials/brick.jpg": "f97f364ef9a6f2572d754c9660bb4b9094a4d81aed6899899a0fb13095ff3693",
+    "./assets/materials/city-front-varied.webp": "751d0d87c1a5b5124d9b40f56f77b0f2665a622314a952e1b5b3f198b139e4e7",
+    "./assets/materials/cobble-n.jpg": "c45ff52856f75ea9a63ae5139f406003825c71b0a66d6fad039346137076c44d",
+    "./assets/materials/cobble-r.jpg": "1b2685bd4aac2fd68d8c6a947be0f5959312d48039ba7f73543fe0df6191b2f3",
+    "./assets/materials/cobble.jpg": "1ff2bc34294de23f3ddfd212240e615e048a21c73bc507b14f82eb1a6279b762",
+    "./assets/materials/dirt-n.jpg": "c3064d18f38e1ca6cf71c19de03e4ad5ec97cd0bb7ad07c364823b1e56e9b169",
+    "./assets/materials/dirt-r.jpg": "a4a3188eefc2a2e8bd20a54fa66bf039b08a3f6c3f526e0ab08ba84b5de7c7f2",
+    "./assets/materials/dirt.jpg": "deb274dfe5a738ef0f72391672dea455e39420d96ac363c44b8fe4bc9faba1cb",
+    "./assets/materials/doors.webp": "d2bda4a0a62c5f0c770a063dc3e501e5602929532398db41079354f7ccfb5c3f",
+    "./assets/materials/flagstone-n.jpg": "d622b6341e6123a6eb9fb35e416dfdfbd67164e97478995f0e385d6c8ad37f9c",
+    "./assets/materials/flagstone-r.jpg": "d526840ff6bf5be0c900baee16fe8c9317da0cb6676b7f2df4edd5b9c880b3c9",
+    "./assets/materials/flagstone.jpg": "b4554789a2ef9e2eab8387e52e509cbbfeb57b80d0e38a21b9e068637ae41932",
+    "./assets/materials/glove-n.jpg": "33cb356ba63d74594838098463ece5945138742cdd4bd137de6d52a001c36787",
+    "./assets/materials/glove-r.jpg": "c5142ddc11eb381e75d0b3796a51851df733813ae6e63b1c0c349c5b0f1b709f",
+    "./assets/materials/glove.jpg": "8535dac31af1844bc946e6d915663d53aac2ab28f91f36d8d81f82002377fcfe",
+    "./assets/materials/harbor.jpg": "4d5b233746d2e58485c40c9e6e5e153b1c186b816eadbcedddcc8c94625dc561",
+    "./assets/materials/metal-n.jpg": "c4e5248a2d774fc960e75c8c59db968574248b9e0599ea23ad1e529505737435",
+    "./assets/materials/metal-r.jpg": "d5189a1988713830d433f3968bbf98f83210ac850ff01c383a18c93073d972be",
+    "./assets/materials/metal.jpg": "689c48d2a7a6e51ac0f8298ebb086aec78b43519d7ee2ee76fa81b207f276cb7",
+    "./assets/materials/paint-n.jpg": "5c3a24b6fda0d133ed6b09a8542bfbd15380dd4cf91f8ca7b9e0b7c267e044f2",
+    "./assets/materials/paint-r.jpg": "26ef13e6de32c8dbd2cf4f20dfe5e0d85290a8ee82739707db3f1795c273c6fe",
+    "./assets/materials/paint.jpg": "a880def8b1f41a087e8713547b04ea6748d07ec757bdd0edd363b1a275793838",
+    "./assets/materials/plywood-n.jpg": "3e3d17d124882889a04692e035d0b304d0313114822530579551a20d60d461e6",
+    "./assets/materials/plywood-r.jpg": "baa0d52e8d0e74695ddf60008ad77689f915f60dc41b7697967584ee8a8ddfb6",
+    "./assets/materials/plywood.jpg": "1b6dcb9a1d46389d1203015be1d2a892780b472d9a572ba26bcf66ad0d11030c",
+    "./assets/materials/roof-n.jpg": "72a5a37ccc14a79554c8b981b6427d4ef961a76232997cba0e2adc0374f76655",
+    "./assets/materials/roof-r.jpg": "792aaad142905cd5ea2290eed14c54e1003c19ef5aadd28aca184f66ec10db0e",
+    "./assets/materials/roof.jpg": "8037dc058907ec535e9580dd55b87914c885f0ab110a590dcc45dd6dba57a33a",
+    "./assets/materials/rubber-n.jpg": "229c7a6bdcccdd8d3a56ecbd9b6e1f510cc00ff45a7c81e3659e851e992cd124",
+    "./assets/materials/rubber-r.jpg": "0a816f12637c7d56a7e0cf9ff86ffafe7e86afbfcbd0407c9ed34685bc481f3e",
+    "./assets/materials/rubber.jpg": "c718f0be303bf197894c0bca0ef73df60091c064abfea219123ef5f97cec41fd",
+    "./assets/materials/spectators.webp": "dad0fb911c0745bb3a899832e062c6b0ee255c9ddc0f493aca3a00a676c8c586",
+    "./assets/materials/start-net.webp": "f4b50192a508fed817df91d85800b6d54ea4f989b4e6bfbaa8cd8801c816ac25",
+    "./assets/materials/terraceStone-n.jpg": "cd1e1825e5df34d5721d82014b3f8590f66f58016aca700cca1ead11a086ebab",
+    "./assets/materials/terraceStone-r.jpg": "04c7ce2d7fe9f8234632f1071bef3272ea2ab69304ac0baaa21d23e6bd04cc35",
+    "./assets/materials/terraceStone.jpg": "23f26260f2113ea78f28b15990357fe87ae1be63ff3add74306e8f29313a2884",
+    "./assets/materials/v2-creuza-n.jpg": "ad10dac13b760ed1f404c78253400d41946c0fd7ed59cc184016f0f82b9ed7d6",
+    "./assets/materials/v2-creuza-r.jpg": "6fb6df783591918c85456ccaa889a14f26c10d4f6f3a578140d93a9f10272cf2",
+    "./assets/materials/v2-creuza.jpg": "3dfccf05289e9505f3da97d256518b1205b73aa70b009ff0f3de7a3fba8c0917",
+    "./assets/materials/v2-creuza_lane-n.jpg": "d0c43351190d3cd4dcadd492e57e247f1d613828b3539064a2d3782e26be9a5f",
+    "./assets/materials/v2-creuza_lane-r.jpg": "1f50348e5df83d9a99f1813ffb1f77772634fe9dd8c1055c5c2e0c4bb24ddf81",
+    "./assets/materials/v2-creuza_lane.jpg": "3f83c426fbed3a40092d4e2c2651a431d6033d7242cf6cb89ba2f5744cd7a622",
+    "./assets/materials/v2-painted_shutter-n.jpg": "66400feea39a70aa090e273d89d7024160d6417c0e974fae47652d8baf68c6a9",
+    "./assets/materials/v2-painted_shutter-r.jpg": "b3514fa50ba534f43a1b7b61b8b43f0966b756c95471f09c5b71e8fb02db3ffc",
+    "./assets/materials/v2-painted_shutter.jpg": "1248930244477669b44e37697345364624fe3ff29553210769476fb86fb3e440",
+    "./assets/materials/v2-plaster-n.jpg": "d3c4acddf3bec6d1e2159da0735c873a31e94de66eb2e96bd0cfd6914c04ccdf",
+    "./assets/materials/v2-plaster-r.jpg": "431338c21e1dd51453a6da91c06fdcf310eb68666e96314dd595401f8ca9d6da",
+    "./assets/materials/v2-plaster.jpg": "cc75258a4e51b6dfec1dd22460c1575a17f76ba6b36eb7d13462f6b2e9516398",
+    "./assets/materials/v2-plaster_spalled-n.jpg": "153df8ae3ee3998fb00eef4fe2fa950d79ad12dac204d0b2651f588550adb8c8",
+    "./assets/materials/v2-plaster_spalled-r.jpg": "938095ec9494ffbc9e00246c75e31c9fa28f417039314a5360c6917f23e3de9b",
+    "./assets/materials/v2-plaster_spalled.jpg": "f8122316f3e7e047d32358c4b70907d17d0dff364aeeeb7e8abd8bb46212eb42",
+    "./assets/materials/v2-rubble_wall-n.jpg": "9e4788ba7e5d79aa39b57d0402f298d66f40cf6e479d6d794a3e537346fbc481",
+    "./assets/materials/v2-rubble_wall-r.jpg": "5a1d5861aec90d83764c114ccce45ceadbfd5a557ef7c675d4335ef5ea3e0124",
+    "./assets/materials/v2-rubble_wall.jpg": "2b355af51b5a0d2e346304cd9e18a92c662345a63e2bb1711dc0d1a406bb1c02",
+    "./assets/materials/v2-stair-n.jpg": "0f1b94ad1c06c0b4e67970153884ea8e3128a6f2712d0e8f46d239ba1a753eb1",
+    "./assets/materials/v2-stair-r.jpg": "cb4c6e3bf3129e86174fd4f8acb2a1d0e2006c1e46a1b6920964634a6aa481b3",
+    "./assets/materials/v2-stair.jpg": "971b2bbf2fd1ea2b76c98ce25e27f966d74cc32aa9f463429b2bd5338e338688",
+    "./assets/materials/v2-stair_nose-n.jpg": "85b65b30012a9a3b3c9c191cddba037c36dcb1a5176c1617be78aac7fe9d0726",
+    "./assets/materials/v2-stair_nose-r.jpg": "13073acb3751b7dd6bb73d13c8284b1f719078f515d5ccc7ef614a8f88bac33b",
+    "./assets/materials/v2-stair_nose.jpg": "4973014de47aab15dba576c0a62294cbf3ce85d735c9df6ffe751cf0e8a3c5d0",
+    "./assets/materials/v2-stone-n.jpg": "1003b264cefa6a659d55efea770b62fd58b35bf06c05ae9fbe3f0fbf8f1f1172",
+    "./assets/materials/v2-stone-r.jpg": "0c97b725678419cac24ea081edb8f5c9b301191ce4c4d81dc11b1803e2cf491d",
+    "./assets/materials/v2-stone.jpg": "39b0bef50c761f08c9fd926db052cdb7f56058055ae78b589fc055e8df98a9a8",
+    "./assets/materials/v2-window-inset-r.jpg": "543396d17807037e49202b808101a502949519f949587473e7d06bd463759324",
+    "./assets/materials/v2-window-inset.webp": "2f01af58905d761f9b62ec3209722192f59dbeb258cfab826cd8d24d4d87133d",
+    "./assets/materials/wear.webp": "b4982b64c470ce8ba82eafbff9f4fd57a38c519563268f58789bdc23a4e9ecac",
+    "./assets/materials/windows.webp": "b8d39056106e502d2be7cecd2aa3606711da864bfd2d36ee9d06846623a13f18",
+    "./assets/materials/wood-n.jpg": "6dcda972dbcfa928e11e8029e8444a371ea4ebe1bdada25eeee87ed72b452bfd",
+    "./assets/materials/wood-r.jpg": "0950a8ea7664371533bef6aa936d8dd97f59b4ef218fea66fcea4bd2231ae4fa",
+    "./assets/materials/wood.jpg": "441b29489172da3cec36438d2ad75138e2978cd895cfa4bd03f406edea2add3f",
+    "./assets/plants/ligurian-canopy.webp": "056f81a5a8d8f44a34aa690cc6a0a50acb6f1d8ff818725d03a97a91e10b8454"
+  },
+  "materialStatus": {
+    "profile": "full",
+    "errors": []
+  },
+  "productionSources": {
+    "vendor/three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
+    "js/building-kit.js": "236e9248ed1f3b00f363fbe5a95bad2c49b7b3adfa89d27f553529df78557016",
+    "js/cockpit.js": "cc5ac2a451f6b8366bda10ebf16c1e9ee90d65b5704caf58f03ee5f8b6c05103",
+    "js/daylight.js": "39703155b31f2e98e4500c9b301d2b8c1114c20c5480fe9cbb2c8b2fff81838e",
+    "js/helmet.js": "6413194c4b830255c772fe506937154bd3fefdfe369fabb8159f7f61a449e94e",
+    "js/hillside.js": "483240a48a93d28ac3a98b1f480446362ff1bc57a7c7ba39b569d960a742546c",
+    "js/landmarks.js": "cff4db5ed624830539bde522d1fbb4297c27556e95816cebdd13fb340993c259",
+    "js/materials.js": "a8d5e3da7b3c2b5380638bd642e765008f39bb1fc2bf0d32e6eddab254e0d447",
+    "js/mesh.js": "16caf3bf433a20f9bbcc136d372f51efdb93aec33ee9c283826d492398347a43",
+    "js/optics.js": "45ec556437cceddb2c58ae20097ff88b709099fac12f06588d821681c1781434",
+    "js/raster.js": "734f397395a94c3d6e4f3b439d62107142700823c0aa50d835c8953a32c02de5",
+    "js/render.js": "6b046574989f2443db24a10b4818aa091e9003bcf1ac66e3ad94730564c7f0b2",
+    "js/street-detail.js": "2aa3e03fc252eb1dbcd99e570668961e634bc7a69dfcfb8fe322ef311307a9e4",
+    "js/sunbake.js": "1978528a1627c23f9d4f02146bc3277bfa0b00ce577fec9ef46b440a7bd907fa",
+    "js/world.js": "958cddaf9988c96f945dfa615fef758509225490afa4a324099153b58459b397",
+    "main.js": "8cd72c082cd11f63e665cb1ef9020b0fe50f2c1723eb5dcf79be0d2b85e0fb6c",
+    "course.mjs": "df763b3ca54afeb8471626302d18cae1e83fd610ce3e4f6b838819202abcd446",
+    "physics.js": "70a2a594100cd59e298da51a2195ba7738a0143d0ba6b5c7a6b507e05f8cfe3f",
+    "audio.js": "fbabee6ecdbad872ee9a595d4b1d22304cd4bf04a4b1914b093655fda2d181d2",
+    "assets/materials/manifest.json": "adc6e4df6bebff7f9069a80cf3e223b513d4058345c868efdc68e0cf6134492f"
+  },
+  "reports": [
+    {
+      "s": 25,
+      "tag": "egl-0025",
+      "pose": "matched route-local stationary camera",
+      "simulationStation": 25,
+      "clock": 0,
+      "speedMps": 0,
+      "worldFovY": 77,
+      "worldCameraPosition": [
+        -0.00436674529278264,
+        277.21608541977537,
+        -24.54350947961984
+      ],
+      "worldYawPitchRollRad": [
+        -0.013072013327694155,
+        -0.3428230330781398,
+        0
+      ],
+      "bikeRoll": 0,
+      "forkTravelM": null,
+      "shutter": 0,
+      "frameDraws": 298,
+      "draws": 298,
+      "programs": 19,
+      "errors": [],
+      "bufferDataBytesCumulative": 6003144,
+      "width": 960,
+      "height": 540,
+      "shaderIssues": [],
+      "shaders": 38,
+      "localCamera": {
+        "lateral": 0,
+        "forward": 0,
+        "height": 1.509999999999991,
+        "yaw": 0,
+        "pitch": -0.3428230330781398,
+        "roll": 0,
+        "fov": 77
+      },
+      "grounded": true,
+      "roadRelativeBikeHeightM": 0
+    },
+    {
+      "s": 33,
+      "tag": "egl-0033",
+      "pose": "matched route-local stationary camera",
+      "simulationStation": 33,
+      "clock": 0,
+      "speedMps": 0,
+      "worldFovY": 77,
+      "worldCameraPosition": [
+        -2.285582758411853,
+        275.0350333745918,
+        -31.705631990788522
+      ],
+      "worldYawPitchRollRad": [
+        -0.7330382858376184,
+        -0.3349882998017576,
+        0
+      ],
+      "bikeRoll": 0,
+      "forkTravelM": null,
+      "shutter": 0,
+      "frameDraws": 279,
+      "draws": 577,
+      "programs": 19,
+      "errors": [],
+      "bufferDataBytesCumulative": 6400764,
+      "width": 960,
+      "height": 540,
+      "shaderIssues": [],
+      "shaders": 38,
+      "localCamera": {
+        "lateral": 0,
+        "forward": 0,
+        "height": 1.509999999999991,
+        "yaw": 0,
+        "pitch": -0.3349882998017576,
+        "roll": 0,
+        "fov": 77
+      },
+      "grounded": true,
+      "roadRelativeBikeHeightM": 0
+    },
+    {
+      "s": 110,
+      "tag": "egl-0110",
+      "pose": "matched route-local stationary camera",
+      "simulationStation": 110,
+      "clock": 0,
+      "speedMps": 0,
+      "worldFovY": 77,
+      "worldCameraPosition": [
+        -36.35095567164765,
+        264.7699869251556,
+        -85.52591477351903
+      ],
+      "worldYawPitchRollRad": [
+        0.5410520681182421,
+        -0.3004277124323998,
+        0
+      ],
+      "bikeRoll": 0,
+      "forkTravelM": null,
+      "shutter": 0,
+      "frameDraws": 322,
+      "draws": 899,
+      "programs": 20,
+      "errors": [],
+      "bufferDataBytesCumulative": 7320460,
+      "width": 960,
+      "height": 540,
+      "shaderIssues": [],
+      "shaders": 40,
+      "localCamera": {
+        "lateral": 0,
+        "forward": 0,
+        "height": 1.509999999999991,
+        "yaw": 0,
+        "pitch": -0.3004277124323998,
+        "roll": 0,
+        "fov": 77
+      },
+      "grounded": true,
+      "roadRelativeBikeHeightM": 0
+    },
+    {
+      "s": 433,
+      "tag": "egl-0433",
+      "pose": "matched route-local stationary camera",
+      "simulationStation": 433,
+      "clock": 0,
+      "speedMps": 0,
+      "worldFovY": 77,
+      "worldCameraPosition": [
+        115.29145016648512,
+        205.0574869651714,
+        -352.6609590429309
+      ],
+      "worldYawPitchRollRad": [
+        -0.7973345605685692,
+        -0.27095464695748844,
+        0.26260535634002474
+      ],
+      "bikeRoll": 0,
+      "forkTravelM": null,
+      "shutter": 0,
+      "frameDraws": 271,
+      "draws": 1170,
+      "programs": 20,
+      "errors": [],
+      "bufferDataBytesCumulative": 11605168,
+      "width": 960,
+      "height": 540,
+      "shaderIssues": [],
+      "shaders": 40,
+      "localCamera": {
+        "lateral": 0,
+        "forward": 0,
+        "height": 1.509999999999991,
+        "yaw": -0.029389689691064258,
+        "pitch": -0.27095464695748844,
+        "roll": 0.26260535634002474,
+        "fov": 77
+      },
+      "grounded": true,
+      "roadRelativeBikeHeightM": 0
+    },
+    {
+      "s": 438,
+      "tag": "egl-0438",
+      "pose": "matched route-local stationary camera",
+      "simulationStation": 438,
+      "clock": 0,
+      "speedMps": 0,
+      "worldFovY": 77,
+      "worldCameraPosition": [
+        111.8279428689295,
+        205.3954026383102,
+        -356.2475258415845
+      ],
+      "worldYawPitchRollRad": [
+        -0.8138040851369205,
+        -0.4606853972953695,
+        0.31209330479753183
+      ],
+      "bikeRoll": 0,
+      "forkTravelM": null,
+      "shutter": 0,
+      "frameDraws": 284,
+      "draws": 1454,
+      "programs": 20,
+      "errors": [],
+      "bufferDataBytesCumulative": 11608176,
+      "width": 960,
+      "height": 540,
+      "shaderIssues": [],
+      "shaders": 40,
+      "localCamera": {
+        "lateral": 0,
+        "forward": 0,
+        "height": 1.509999999999991,
+        "yaw": -0.045859214259415526,
+        "pitch": -0.4606853972953695,
+        "roll": 0.31209330479753183,
+        "fov": 77
+      },
+      "grounded": true,
+      "roadRelativeBikeHeightM": 0
+    },
+    {
+      "s": 977,
+      "tag": "egl-0977",
+      "pose": "matched route-local stationary camera",
+      "simulationStation": 977,
+      "clock": 0,
+      "speedMps": 0,
+      "worldFovY": 77,
+      "worldCameraPosition": [
+        -123.79809016938145,
+        154.3001656586252,
+        -637.128453585447
+      ],
+      "worldYawPitchRollRad": [
+        0.648725484640327,
+        -0.3181562753322561,
+        0
+      ],
+      "bikeRoll": 0,
+      "forkTravelM": null,
+      "shutter": 0,
+      "frameDraws": 244,
+      "draws": 1698,
+      "programs": 20,
+      "errors": [],
+      "bufferDataBytesCumulative": 14477620,
+      "width": 960,
+      "height": 540,
+      "shaderIssues": [],
+      "shaders": 40,
+      "localCamera": {
+        "lateral": 0,
+        "forward": 0,
+        "height": 1.509999999999991,
+        "yaw": 0,
+        "pitch": -0.3181562753322561,
+        "roll": 0,
+        "fov": 77
+      },
+      "grounded": true,
+      "roadRelativeBikeHeightM": 0
+    },
+    {
+      "s": 1194.5,
+      "tag": "egl-1194p5",
+      "pose": "matched route-local stationary camera",
+      "simulationStation": 1194.5,
+      "clock": 0,
+      "speedMps": 0,
+      "worldFovY": 77,
+      "worldCameraPosition": [
+        -44.59048477960879,
+        106.13285868412139,
+        -824.7823746187646
+      ],
+      "worldYawPitchRollRad": [
+        -0.4188790204786391,
+        -0.2946017502717255,
+        0
+      ],
+      "bikeRoll": 0,
+      "forkTravelM": null,
+      "shutter": 0,
+      "frameDraws": 286,
+      "draws": 1984,
+      "programs": 20,
+      "errors": [],
+      "bufferDataBytesCumulative": 18216564,
+      "width": 960,
+      "height": 540,
+      "shaderIssues": [],
+      "shaders": 40,
+      "localCamera": {
+        "lateral": 0,
+        "forward": 0,
+        "height": 1.5100000000000051,
+        "yaw": 0,
+        "pitch": -0.2946017502717255,
+        "roll": 0,
+        "fov": 77
+      },
+      "grounded": true,
+      "roadRelativeBikeHeightM": 0
+    },
+    {
+      "s": 1222,
+      "tag": "egl-1222",
+      "pose": "matched route-local stationary camera",
+      "simulationStation": 1222,
+      "clock": 0,
+      "speedMps": 0,
+      "worldFovY": 77,
+      "worldCameraPosition": [
+        -42.39611702070255,
+        101.31683584586473,
+        -849.8240555158161
+      ],
+      "worldYawPitchRollRad": [
+        0.5759586531581288,
+        -0.28945786453715383,
+        0
+      ],
+      "bikeRoll": 0,
+      "forkTravelM": null,
+      "shutter": 0,
+      "frameDraws": 260,
+      "draws": 2244,
+      "programs": 21,
+      "errors": [],
+      "bufferDataBytesCumulative": 18858208,
+      "width": 960,
+      "height": 540,
+      "shaderIssues": [],
+      "shaders": 42,
+      "localCamera": {
+        "lateral": 0,
+        "forward": 0,
+        "height": 1.5100000000000051,
+        "yaw": 0,
+        "pitch": -0.28945786453715383,
+        "roll": 0,
+        "fov": 77
+      },
+      "grounded": true,
+      "roadRelativeBikeHeightM": 0
+    }
+  ],
+  "nativeRequests": {
+    "getShaderPrecisionFormat": 2,
+    "getParameter": 15,
+    "createTexture": 87,
+    "bindTexture": 736,
+    "texParameteri": 340,
+    "texImage2D": 11,
+    "texImage3D": 2,
+    "clearColor": 27,
+    "clearDepth": 1,
+    "clearStencil": 1,
+    "enable": 66,
+    "depthFunc": 1,
+    "frontFace": 77,
+    "cullFace": 1,
+    "createFramebuffer": 4,
+    "activeTexture": 615,
+    "bindFramebuffer": 60,
+    "framebufferTexture2D": 5,
+    "drawBuffers": 5,
+    "viewport": 25,
+    "scissor": 25,
+    "createBuffer": 4164,
+    "bindBuffer": 8747,
+    "bufferData": 4164,
+    "createProgram": 23,
+    "createShader": 46,
+    "shaderSource": 46,
+    "compileShader": 46,
+    "attachShader": 46,
+    "linkProgram": 23,
+    "getProgramInfoLog": 23,
+    "getShaderInfoLog": 46,
+    "getProgramParameter": 69,
+    "deleteShader": 46,
+    "getActiveUniform": 509,
+    "getUniformLocation": 509,
+    "getActiveAttrib": 73,
+    "getAttribLocation": 73,
+    "useProgram": 291,
+    "uniform1i": 439,
+    "pixelStorei": 79,
+    "texStorage2D": 79,
+    "texSubImage2D": 78,
+    "disable": 67,
+    "depthMask": 78,
+    "colorMask": 1,
+    "createVertexArray": 1059,
+    "bindVertexArray": 2237,
+    "enableVertexAttribArray": 3533,
+    "vertexAttribPointer": 3533,
+    "drawArrays": 23,
+    "uniform1fv": 14,
+    "uniform1f": 314,
+    "uniform3f": 327,
+    "deleteTexture": 2,
+    "deleteVertexArray": 364,
+    "deleteProgram": 2,
+    "deleteFramebuffer": 1,
+    "deleteBuffer": 1214,
+    "stencilMask": 1,
+    "clear": 32,
+    "createRenderbuffer": 1,
+    "bindRenderbuffer": 2,
+    "renderbufferStorage": 1,
+    "framebufferRenderbuffer": 1,
+    "uniformMatrix4fv": 633,
+    "drawElements": 2221,
+    "uniformMatrix3fv": 604,
+    "texParameterf": 76,
+    "generateMipmap": 77,
+    "uniform2f": 104,
+    "uniform3fv": 15,
+    "uniform1iv": 13,
+    "blendEquation": 1,
+    "blendFuncSeparate": 1,
+    "polygonOffset": 1,
+    "capture": 8
+  }
+}

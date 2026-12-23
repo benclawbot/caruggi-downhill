@@ -19,3 +19,11 @@ Khronos XML SHA-256 used for these frames: `b9ca2cfa5c676e901c20d34af3407f1687cd
 **Limits:** Single-sample, sRGB native test frames. Landscape uses the high tier; by default a tall viewport uses the coarse-pointer adaptive tier at its initial undropped resolution. Override these with `QA_POINTER=fine|coarse` or `QA_QUALITY=auto|high|light`. Not an Android/WebGL-driver, touch, audio, timing, browser performance, hardware antialiasing or FPS certification. This game-specific adapter implements only the needed WebGL surface. It verifies the native shader/output path and can reveal visual issues; it does not prove the CPU fallback renders identically or that the course is an exact survey. The runtime CSS/HUD and browser chrome are deliberately absent. Reusing an image does not replace device testing.
 
 See [visual QA](../../docs/qa/README.md) and [art credits](../../dist/assets/materials/CREDITS.txt).
+
+### V2 release suite
+
+Set QA_REFERENCE_COURSE to an absolute path to the licensed V1.1 dist/course.mjs, set QA_CANVAS_MODULE, then run *bash tools/native-qa/release-captures.sh*. The V1.1 image-fingerprint record supplies matched poses. A **course-local** camera from the reference road is reconstructed on the current road, never transplanted at absolute XYZ. QA_MEDIA chooses the video work directory. For continuous clips, QA_CLIP_START=416, QA_FRAMES=112 and QA_FPS=24 capture the fixed-step rider after that station. Production hashes are checked at both start and finish.
+
+Supply AUDIO_QA_MODULE pointing to an installation of node-web-audio-api 2.3.0 and run *python3 tools/native-qa/assemble-preview.py /tmp/caruggi-v2-media /tmp/Caruggi-Downhill-V2.mp4*. Requires ffmpeg and ffprobe. This checks frame/timestamp continuity, consistent source hashes, native shader success, unclipped non-silent stereo audio and a full decode. Optional telemetry labels use the simulated bike’s actual speed.
+
+*QA_OUTPUT=/existing/path node tools/native-qa/fallback.mjs 25 433 790 1194.5* exercises the separate Canvas2D renderer on an explicitly denied WebGL2 context. The expected Three.js lack-of-WebGL diagnostic is not a fallback failure. It is not a phone benchmark.

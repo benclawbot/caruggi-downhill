@@ -1,0 +1,170 @@
+{
+  "creuza": {
+    "albedo": "v2-creuza.jpg",
+    "normal": "v2-creuza-n.jpg",
+    "roughness": "v2-creuza-r.jpg",
+    "repeatMeters": [
+      3.36,
+      2.97
+    ],
+    "albedoColorSpace": "sRGB",
+    "normalConvention": "OpenGL +Y",
+    "resolution": [
+      2048,
+      1024,
+      384
+    ],
+    "source": "worn_brick_floor",
+    "normalStrength": 0.82,
+    "sourceUnitDimensionsApproxMetres": [
+      0.22,
+      0.065
+    ],
+    "direction": "U across lane; V along travel; thin transverse red bricks and no duplicated stone leading edge"
+  },
+  "creuza_lane": {
+    "albedo": "v2-creuza_lane.jpg",
+    "normal": "v2-creuza_lane-n.jpg",
+    "roughness": "v2-creuza_lane-r.jpg",
+    "repeatMeters": [
+      3.36,
+      2.97
+    ],
+    "albedoColorSpace": "sRGB",
+    "normalConvention": "OpenGL +Y",
+    "resolution": [
+      2048,
+      1024,
+      384
+    ],
+    "source": "worn_brick_floor+rock_pitted_mossy",
+    "normalStrength": 0.82,
+    "direction": "Continuous lane, U across / V along; two irregular grey capstone courses per material repeat"
+  },
+  "stair": {
+    "albedo": "v2-stair.jpg",
+    "normal": "v2-stair-n.jpg",
+    "roughness": "v2-stair-r.jpg",
+    "repeatMeters": [
+      3.68,
+      1.7
+    ],
+    "albedoColorSpace": "sRGB",
+    "normalConvention": "OpenGL +Y",
+    "resolution": [
+      1536,
+      768,
+      384
+    ],
+    "source": "rock_pitted_mossy",
+    "normalStrength": 0.54
+  },
+  "stair_nose": {
+    "albedo": "v2-stair_nose.jpg",
+    "normal": "v2-stair_nose-n.jpg",
+    "roughness": "v2-stair_nose-r.jpg",
+    "repeatMeters": [
+      3.68,
+      0.38
+    ],
+    "albedoColorSpace": "sRGB",
+    "normalConvention": "OpenGL +Y",
+    "resolution": [
+      1536,
+      768,
+      384
+    ],
+    "source": "rock_pitted_mossy",
+    "normalStrength": 0.54
+  },
+  "plaster": {
+    "albedo": "v2-plaster.jpg",
+    "normal": "v2-plaster-n.jpg",
+    "roughness": "v2-plaster-r.jpg",
+    "repeatMeters": [
+      2.7,
+      2.7
+    ],
+    "albedoColorSpace": "sRGB",
+    "normalConvention": "OpenGL +Y",
+    "resolution": [
+      1536,
+      768,
+      384
+    ],
+    "source": "red_plaster_weathered+grey_plaster_02",
+    "normalStrength": 0.54
+  },
+  "plaster_spalled": {
+    "albedo": "v2-plaster_spalled.jpg",
+    "normal": "v2-plaster_spalled-n.jpg",
+    "roughness": "v2-plaster_spalled-r.jpg",
+    "repeatMeters": [
+      2.7,
+      2.7
+    ],
+    "albedoColorSpace": "sRGB",
+    "normalConvention": "OpenGL +Y",
+    "resolution": [
+      1536,
+      768,
+      384
+    ],
+    "source": "red_plaster_weathered+grey_plaster_02+rough_plaster_03",
+    "normalStrength": 0.54
+  },
+  "stone": {
+    "albedo": "v2-stone.jpg",
+    "normal": "v2-stone-n.jpg",
+    "roughness": "v2-stone-r.jpg",
+    "repeatMeters": [
+      2.05,
+      2.05
+    ],
+    "albedoColorSpace": "sRGB",
+    "normalConvention": "OpenGL +Y",
+    "resolution": [
+      1536,
+      768,
+      384
+    ],
+    "source": "stone_wall+rock_face_04",
+    "normalStrength": 0.54
+  },
+  "rubble_wall": {
+    "albedo": "v2-rubble_wall.jpg",
+    "normal": "v2-rubble_wall-n.jpg",
+    "roughness": "v2-rubble_wall-r.jpg",
+    "repeatMeters": [
+      1.86,
+      1.95
+    ],
+    "albedoColorSpace": "sRGB",
+    "normalConvention": "OpenGL +Y",
+    "resolution": [
+      1536,
+      768,
+      384
+    ],
+    "source": "stone_wall+rock_face_04",
+    "normalStrength": 0.72
+  },
+  "painted_shutter": {
+    "albedo": "v2-painted_shutter.jpg",
+    "normal": "v2-painted_shutter-n.jpg",
+    "roughness": "v2-painted_shutter-r.jpg",
+    "repeatMeters": [
+      0.64,
+      0.59
+    ],
+    "resolution": [
+      512,
+      512,
+      256
+    ],
+    "albedoColorSpace": "sRGB",
+    "normalConvention": "OpenGL +Y",
+    "source": "Original game-authored weathered green enamel and ten timber louvers per 0.59m",
+    "normalStrength": 0.79
+  }
+}

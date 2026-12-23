@@ -1,6 +1,6 @@
 ![Caruggi Downhill — Genova urban MTB time trial](docs/cover/caruggi-downhill-hero.jpg)
 
-# Caruggi Downhill
+# Caruggi Downhill — V2
 
 **[Play in your browser](https://caruggi-downhill.benclawbot.chatgpt.site/)** · [Course map & references](docs/course-reference.md) · [Real engine captures](docs/qa/README.md) · [POV comparison: matched and missing](docs/reference-comparison.md)
 
@@ -22,7 +22,7 @@ Pedalling is automatic; **brake before the tighter turns**. Light steering assis
 
 ## How close to the real ride?
 
-The setting and landmark sequence follow the 2024 Genoa event and the [specific rider POV](https://youtu.be/iWWUSiERE2I). The starting terrace, red-brick *creuze* with stone nosings, garden bank, Cavallo hairpin, Costa road gap, Castelletto drop, Carbonara bank and final city sectors are identifiable. The geometry is authored for riding with touch, a keyboard or a pad. It is **not a surveyed reproduction, an official event product, or a frame-for-frame match**. The linked reference comparison distinguishes direct visual evidence from reconstruction. No reference-video pictures, logos, audio or footage ship in the game.
+V2 retains the reference-led layout and changes the landscape, riding model and camera. The setting and landmark sequence follow the 2024 Genoa event and the [specific rider POV](https://youtu.be/iWWUSiERE2I). The starting terrace, red-brick *creuze* with stone nosings, garden bank, Cavallo hairpin, Costa road gap, Castelletto drop, Carbonara bank and final city sectors are identifiable. The geometry is authored for riding with touch, a keyboard or a pad. It is **not a surveyed reproduction, an official event product, or a frame-for-frame match**. The linked reference comparison distinguishes direct visual evidence from reconstruction. No reference-video pictures, logos, audio or footage ship in the game.
 
 ![San Simone from the actual 3D renderer](docs/qa/egl-0122.jpg)
 
@@ -39,11 +39,13 @@ The start script uses Python 3's standard static-file server. A static host can 
 
 ## Implementation
 
-- Fixed-step independent rider dynamics, combined braking/turning traction, track-relative heading and lateral position, steering assist that can be disabled, ballistic jumps, contact/landing response and crash recovery. Details: [riding model](docs/ride-dynamics.md).
-- Streamed 40 m street chunks with authored elevation, surfaces and architecture. The banked path remains separate from the surrounding hillside. Warm plaster façades, weathering, shuttered windows, cut-stone stairs and original event architecture use locally bundled materials.
-- Three.js WebGL 2: physically based materials with color, normal and roughness maps; directional shadows; filtered environment lighting; color management and filmic tone mapping. The primary and software renderers share geometry and the cockpit.
-- Original Web Audio wind, tyre, road, drivetrain, freehub, brake, crowd and impact layers. The app never opens a microphone.
+- Fixed-step rider/bike dynamics: gravity, real aerodynamic drag, cadence-limited pedal torque, brake load transfer, independent front/rear suspension, lean, and stair-edge impacts. Three deterministic full-course runs (manual, assisted, and mobile-style input) all cleared 11 landings and 10 checkpoints with zero wall contacts. The assisted benchmark reached 79.4 km/h in 2:42.84. Details and event-speed caveats: [riding model](docs/ride-dynamics.md).
+- Streamed 40 m chunks with reference-led authored elevations, tight hillside passages and asymmetric street buildings. 245 street parcels contain physical window recesses, individual angled shutters, brick and plaster relief, projecting cornices, balconies and drainpipes. The geometry is not cadastral or photogrammetric.
+- Three.js WebGL 2: locally bundled color, normal and roughness maps, contact shading, directional shadows, filmic tone mapping, independent stabilized helmet camera and depth-aware speed motion cues. The lower-detail software fallback shares the same geometry and rider simulation.
+- Original Web Audio wind, tyre, road, drivetrain, freehub, brake, crowd and impact layers. Speed-dependent helmet pressure and air turbulence communicate acceleration without fake engine sounds. The app never opens a microphone.
 - [Visual verification](docs/qa/README.md), [artwork provenance](docs/cover/README.md) and [course geometry](dist/course.mjs).
+
+[V2 changes and speed benchmarks](docs/v2-change-notes.md)
 
 ## Verify
 
@@ -52,6 +54,7 @@ npm test
 # Optional native stereo audio render test:
 # Install node-web-audio-api@2.3.0 in a QA environment or set AUDIO_QA_MODULE.
 node tests/audio.mjs
+node tests/audio-speed.mjs
 ```
 
 The test suite covers course geometry, surfaces, jump clearances, landmark geometry and materials, complete rider-input replay without assist, and scene buffers across all chunks. Native EGL captures run the production Three.js renderer and materials, not screenshots taken from the reference video. The managed browser was exercised with the actual software 3D renderer; neither a physical Android phone nor a physical gamepad was benchmarked.
@@ -60,7 +63,7 @@ The test suite covers course geometry, surfaces, jump clearances, landmark geome
 
 Original code: [MIT](LICENSE). Third-party art and font licenses remain separate:
 
-- [Poly Haven surface scan credits and local authored art](dist/assets/materials/CREDITS.txt), [tree source credits](dist/assets/plants/CREDITS.txt).
+- [Poly Haven surface scan credits and local authored art](dist/assets/materials/CREDITS.txt), [original procedural tree art credits](dist/assets/plants/CREDITS.txt).
 - [Genoa harbor photograph from Righi, by Al*from*Lig](dist/assets/materials/HARBOR-LICENSE.txt), adapted under CC BY-SA 4.0.
 - [Three.js](dist/vendor/THREE-LICENSE.txt), MIT. [Barlow Condensed](dist/assets/fonts/Barlow-OFL.txt) and [DM Mono](dist/assets/fonts/DM-OFL.txt), SIL Open Font License.
 

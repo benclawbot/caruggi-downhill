@@ -1,0 +1,393 @@
+{
+  "materials": {
+    "asphalt": {
+      "maps": [
+        1024,
+        512,
+        256
+      ],
+      "seamErrorXY8bit": [
+        1.89,
+        2.12
+      ],
+      "normalLengthError": 0.012
+    },
+    "brick": {
+      "maps": [
+        1024,
+        512,
+        256
+      ],
+      "seamErrorXY8bit": [
+        1.41,
+        1.93
+      ],
+      "normalLengthError": 0.0225
+    },
+    "cobble": {
+      "maps": [
+        1024,
+        512,
+        256
+      ],
+      "seamErrorXY8bit": [
+        2.23,
+        2.36
+      ],
+      "normalLengthError": 0.0072
+    },
+    "creuza": {
+      "maps": [
+        2048,
+        1024,
+        384
+      ],
+      "seamErrorXY8bit": [
+        2.68,
+        2.22
+      ],
+      "normalLengthError": 0.027
+    },
+    "dirt": {
+      "maps": [
+        1024,
+        512,
+        256
+      ],
+      "seamErrorXY8bit": [
+        1.6,
+        1.69
+      ],
+      "normalLengthError": 0.0267
+    },
+    "flagstone": {
+      "maps": [
+        1024,
+        512,
+        256
+      ],
+      "seamErrorXY8bit": [
+        2.06,
+        1.99
+      ],
+      "normalLengthError": 0.0271
+    },
+    "glove": {
+      "maps": [
+        512,
+        256,
+        128
+      ],
+      "seamErrorXY8bit": [
+        0.95,
+        0.87
+      ],
+      "normalLengthError": 0.0447
+    },
+    "groundcover": {
+      "maps": [
+        512,
+        256,
+        128
+      ],
+      "seamErrorXY8bit": [
+        2.06,
+        2.08
+      ],
+      "normalLengthError": 0.0363
+    },
+    "metal": {
+      "maps": [
+        512,
+        256,
+        128
+      ],
+      "seamErrorXY8bit": [
+        1.57,
+        1.21
+      ],
+      "normalLengthError": 0.0184
+    },
+    "paint": {
+      "maps": [
+        512,
+        256,
+        128
+      ],
+      "seamErrorXY8bit": [
+        1.5,
+        1.43
+      ],
+      "normalLengthError": 0.0138
+    },
+    "plaster": {
+      "maps": [
+        1536,
+        768,
+        384
+      ],
+      "seamErrorXY8bit": [
+        2.06,
+        2.15
+      ],
+      "normalLengthError": 0.0027
+    },
+    "plaster_spalled": {
+      "maps": [
+        1536,
+        768,
+        384
+      ],
+      "seamErrorXY8bit": [
+        2.05,
+        2.13
+      ],
+      "normalLengthError": 0.0028
+    },
+    "roadpaint": {
+      "maps": [
+        512,
+        256,
+        128
+      ],
+      "seamErrorXY8bit": [
+        1.5,
+        1.83
+      ],
+      "normalLengthError": 0.0368
+    },
+    "roof": {
+      "maps": [
+        1024,
+        512,
+        256
+      ],
+      "seamErrorXY8bit": [
+        2.82,
+        3.11
+      ],
+      "normalLengthError": 0.0372
+    },
+    "rubber": {
+      "maps": [
+        512,
+        256,
+        128
+      ],
+      "seamErrorXY8bit": [
+        1.38,
+        1.33
+      ],
+      "normalLengthError": 0.0505
+    },
+    "stair": {
+      "maps": [
+        1536,
+        768,
+        384
+      ],
+      "seamErrorXY8bit": [
+        1.65,
+        2.53
+      ],
+      "normalLengthError": 0.0288
+    },
+    "stone": {
+      "maps": [
+        1536,
+        768,
+        384
+      ],
+      "seamErrorXY8bit": [
+        1.76,
+        1.73
+      ],
+      "normalLengthError": 0.0375
+    },
+    "wood": {
+      "maps": [
+        1024,
+        512,
+        256
+      ],
+      "seamErrorXY8bit": [
+        1.79,
+        1.37
+      ],
+      "normalLengthError": 0.0079
+    },
+    "creuza_lane": {
+      "maps": [
+        2048,
+        1024,
+        384
+      ],
+      "seamErrorXY8bit": [
+        2.65,
+        2.22
+      ],
+      "normalLengthError": 0.0272
+    },
+    "stair_nose": {
+      "maps": [
+        1536,
+        768,
+        384
+      ],
+      "seamErrorXY8bit": [
+        1.36,
+        2.07
+      ],
+      "normalLengthError": 0.0241
+    },
+    "rubble_wall": {
+      "maps": [
+        1536,
+        768,
+        384
+      ],
+      "seamErrorXY8bit": [
+        2.08,
+        2.08
+      ],
+      "normalLengthError": 0.0385
+    },
+    "painted_shutter": {
+      "maps": [
+        512,
+        512,
+        256
+      ],
+      "seamErrorXY8bit": [
+        1.0,
+        0.98
+      ],
+      "normalLengthError": 0.0063
+    }
+  },
+  "atlases": {
+    "facadeAtlas": {
+      "pixels": [
+        1024,
+        1024
+      ],
+      "nonemptyCoverage": [
+        0.818,
+        0.818,
+        0.703,
+        0.818
+      ]
+    },
+    "wearAtlas": {
+      "pixels": [
+        1024,
+        256
+      ],
+      "nonemptyCoverage": [
+        0.247,
+        0.303,
+        0.206,
+        0.165
+      ]
+    },
+    "crowdAtlas": {
+      "pixels": [
+        1024,
+        512
+      ],
+      "nonemptyCoverage": [
+        0.33,
+        0.303,
+        0.335,
+        0.263,
+        0.331,
+        0.353,
+        0.271,
+        0.319
+      ]
+    },
+    "doorAtlas": {
+      "pixels": [
+        1024,
+        1024
+      ],
+      "colorMeans": [
+        [
+          99.5,
+          73.5999984741211,
+          52.900001525878906
+        ],
+        [
+          69.30000305175781,
+          88.0,
+          76.4000015258789
+        ],
+        [
+          105.80000305175781,
+          113.5999984741211,
+          107.30000305175781
+        ],
+        [
+          72.0,
+          71.0,
+          65.19999694824219
+        ]
+      ]
+    },
+    "windowInsetAtlas": {
+      "pixels": [
+        1024,
+        1024
+      ],
+      "distinctCells": 4,
+      "minimumPairDifference8bit": 36.47
+    }
+  },
+  "v2SurfaceSources": [
+    "grey_plaster_02",
+    "red_plaster_weathered",
+    "rock_face_04",
+    "rock_pitted_mossy",
+    "rough_plaster_03",
+    "stone_wall",
+    "worn_brick_floor"
+  ],
+  "raceNet": {
+    "pixels": [
+      256,
+      256
+    ],
+    "openingsPerAxis": 2,
+    "openingMetres": 0.065,
+    "opacityCoverage": 0.08351,
+    "alphaSeamErrorXY8bit": [
+      0.223,
+      0.23
+    ]
+  },
+  "additionalCourseMaterials": [
+    "plywood",
+    "terraceStone"
+  ],
+  "farFacade": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "storeys": 5,
+    "windowPlacements": 30,
+    "edgeColorErrorXY8bit": [
+      1.811,
+      0.657
+    ]
+  },
+  "compactProfile": {
+    "activeSlots": 75,
+    "derivatives": 50,
+    "assetBytes": 4596379,
+    "gpuRGBA8MippedBytes": 111236084,
+    "baseRGBA8Bytes": 83427328
+  },
+  "count": 22,
+  "totalDiskBytes": 14698179
+}

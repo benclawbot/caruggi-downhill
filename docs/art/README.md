@@ -2,6 +2,8 @@
 
 [Material study](material-contact-sheet.jpg) · [Race details](raceday-contact-sheet.jpg) · [Far façade](far-facade-study.jpg) · [Windows](window-contact-sheet.jpg) · [Door variants](door-contact-sheet.jpg) · [Spectators](spectator-contact-sheet.jpg) · [Surface sources](material-sources.json) · [Face source](spectator-sources.json) · [Asset checks](validation.json)
 
+V2 close architecture: [new materials, insets, sources and regression evidence](v2/README.md). The rest of this page records the original baseline art pipeline.
+
 All assets load locally. The reference video informed staging, not textures. No video frames, sponsor logos or athlete likeness.
 
 - 11 actual surface scans are from [Poly Haven (CC0)](https://polyhaven.com/license). Color, tangent directions, tile edges and map/detail resolution are prepared for the course.
@@ -30,7 +32,3 @@ These release assets are already built. To rebuild: Python, NumPy, Pillow, SciPy
     python tools/test_art_assets.py > docs/art/validation.json
 
 The regression checks dimensions, encoded channels, repeat seams in both axes, tangent normal vector lengths, nonempty cell silhouettes, source count and panorama licensing. They do not establish device-specific FPS or a one-to-one reconstruction of the footage.
-
-## Original vegetation
-
-The four species in the [local atlas](../../dist/assets/plants/ligurian-canopy.webp) are made from individually seeded procedural trees and shrubs. The offline [generator](../../tools/build_foliage.py) uses only geometry, lighting and random seeds, with no external image or tracing. The [provenance and hash](../../dist/assets/plants/ORIGINAL-CANOPY.json) and [credits](../../dist/assets/plants/CREDITS.txt) accompany the artwork.

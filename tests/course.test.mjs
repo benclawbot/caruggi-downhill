@@ -13,7 +13,7 @@ test('clamped endpoints; finite path and orthonormal forward/right axes',()=>{
  for(const q of samples) {
   for(const key of ['x','y','z','s','heading','grade','curvature','width','tx','ty','tz','rx','rz','bank'])assert.ok(Number.isFinite(q[key]),key);
   near(Math.hypot(q.tx,q.ty,q.tz),1,1e-9);near(Math.hypot(q.rx,q.rz),1,1e-9);near(q.tx*q.rx+q.tz*q.rz,0,1e-9);
-  near(q.ty,q.grade,1e-9);assert.ok(q.width>2&&q.width<9);
+  near(q.ty,q.grade,1e-9);assert.ok(q.width>=1.76&&q.width<9);
  }
 });
 test('3D tangent follows actual road including launches; no vertical snaps at feature or theme changes',()=>{
@@ -54,7 +54,7 @@ test('every station has exactly one zone and a declared material/surface; all pr
  const surfaces=new Set(['stairs','wood','asphalt','cobble','stone','brick']);
  for(let i=0;i<zones.length;i++){assert.equal(zones[i].from,(zones[i-1]?.to??0));assert.ok(zones[i].from<zones[i].to);assert.ok(zones[i].name&&zones[i].landmark&&zones[i].composition);}
  assert.equal(zones.at(-1).to,length);
- for(const q of samples){assert.ok(surfaces.has(q.surface));assert.equal(q.material,q.surface==='brick'||(q.surface==='stairs'&&q.feature?.style==='brick-nosings')?'creuza':q.surface==='stairs'?'stair':q.surface);assert.equal(zones[q.zoneIndex].id,q.zone);}
+ for(const q of samples){assert.ok(surfaces.has(q.surface));assert.equal(q.material,q.feature?.id==='station-chute'?'cobble':q.surface==='brick'?'creuza_lane':(q.surface==='stairs'&&q.feature?.style==='brick-nosings')?'creuza':q.surface==='stairs'?'stair':q.surface);assert.equal(zones[q.zoneIndex].id,q.zone);}
  const mapLandmarks=['lanterna-start','pratone-sharkfin','big-air','cavallo-hairpin','costa-road-gap','castelletto-drop','carbonara-sharkfin','lira-gap','zecca-gate'];
  let last=-1;for(const id of mapLandmarks){const f=features.find(f=>f.id===id);assert.ok(f.s>last,id);last=f.s;}
  assert.equal(features.find(f=>f.id==='big-air').lip-features.find(f=>f.id==='pratone-sharkfin').lip,300);

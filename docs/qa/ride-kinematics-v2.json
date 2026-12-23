@@ -1,0 +1,112 @@
+{
+  "units": "metres, seconds, km/h as labelled",
+  "description": "Synthetic rider inputs to actual production game dynamics; no hardware or athlete telemetry claim.",
+  "checksPassed": 22,
+  "raceRuns": [
+    {
+      "rate": 120,
+      "assist": 0,
+      "digital": false,
+      "finished": true,
+      "time": 163.13,
+      "meanKmh": 48.55,
+      "maxKmh": 79.42,
+      "peakStation": 349.8,
+      "secondsAbove70": 10.7,
+      "secondsBelow30": 10.9,
+      "checkpoints": 10,
+      "wallBrushes": 0,
+      "crashes": 0,
+      "landings": 11
+    },
+    {
+      "rate": 120,
+      "assist": 0.54,
+      "digital": false,
+      "finished": true,
+      "time": 162.84,
+      "meanKmh": 48.64,
+      "maxKmh": 79.41,
+      "peakStation": 349.8,
+      "secondsAbove70": 10.7,
+      "secondsBelow30": 10.9,
+      "checkpoints": 10,
+      "wallBrushes": 0,
+      "crashes": 0,
+      "landings": 11
+    },
+    {
+      "rate": 30,
+      "assist": 0.54,
+      "digital": true,
+      "finished": true,
+      "time": 166.89,
+      "meanKmh": 47.46,
+      "maxKmh": 79.43,
+      "peakStation": 353.6,
+      "secondsAbove70": 9.9,
+      "secondsBelow30": 12.9,
+      "checkpoints": 10,
+      "wallBrushes": 0,
+      "crashes": 0,
+      "landings": 11
+    }
+  ],
+  "manualRunLandings": [
+    {
+      "s": 16.2,
+      "flight": 0.33,
+      "groundClearance": 0.1
+    },
+    {
+      "s": 68,
+      "flight": 0.47,
+      "groundClearance": 0.33
+    },
+    {
+      "s": 246.7,
+      "flight": 0.88,
+      "groundClearance": 1.32
+    },
+    {
+      "s": 448.3,
+      "flight": 0.97,
+      "groundClearance": 1.72
+    },
+    {
+      "s": 756.7,
+      "flight": 1.27,
+      "groundClearance": 2.81
+    },
+    {
+      "s": 935,
+      "flight": 0.61,
+      "groundClearance": 0.64
+    },
+    {
+      "s": 1377.4,
+      "flight": 1.21,
+      "groundClearance": 2.47
+    },
+    {
+      "s": 1725.1,
+      "flight": 0.97,
+      "groundClearance": 1.67
+    },
+    {
+      "s": 1851,
+      "flight": 0.98,
+      "groundClearance": 1.62
+    },
+    {
+      "s": 2072.7,
+      "flight": 0.78,
+      "groundClearance": 1.01
+    },
+    {
+      "s": 2149.9,
+      "flight": 0.92,
+      "groundClearance": 1.58
+    }
+  ]
+}

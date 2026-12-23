@@ -1,7 +1,7 @@
 import * as T from '../vendor/three.module.min.js';
 import {clamp} from './mesh.js';
 const PI=Math.PI,TAU=2*PI,vec=a=>new T.Vector3(...a),up=new T.Vector3(0,1,0),X=new T.Vector3(1,0,0);
-const lerp=(a,b,t)=>a+(b-a)*t;
+const lerp=(a,b,t)=>a+(b-a)*t;const valAccel=a=>Number.isFinite(a)?clamp(a,-10,10):0;
 const curve=pts=>new T.CatmullRomCurve3(pts.map(p=>vec(p.slice(0,3))),false,'centripetal',.5);
 function geom(pos,uv,idx){let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();return g;}
 function scaleUV(g,w,h){const u=g.getAttribute('uv');for(let i=0;i<u.count;i++)u.setXY(i,u.getX(i)*w,u.getY(i)*h);return g;}
@@ -42,9 +42,9 @@ function knobs(){
 }
 export class Cockpit{
  constructor(bank){this.m=bank;this.scene=new T.Scene();this.scene.name='cpu-cockpit';this.eye=new T.PerspectiveCamera(65,1,.025,8);
- this.body=new T.Group();this.scene.add(this.body);this.steer=new T.Group();this.steer.position.set(0,-.293,-.670);this.body.add(this.steer);this.steer.rotation.x=.19;const g=this.steer;
+ this.body=new T.Group();this.scene.add(this.body);this.steer=new T.Group();this.steer.position.set(0,-.293,-.670);this.body.add(this.steer);this.steer.rotation.x=.19;const g=this.steer;this.sleeves=new T.Group();g.add(this.sleeves);this._neutralSteer=g.matrix.clone();
  this.parts=[];const material=(key,rough,metal,normal=.55)=>{const m=new T.MeshStandardMaterial({color:0xffffff,roughness:rough,metalness:metal,vertexColors:true,envMapIntensity:.5});m.normalScale.set(normal,normal);this.parts.push({mat:m,key});return m};
- const cloth=material('glove',.83,.012,.54),alloy=material('metal',.34,.32,.19),paint=material('paint',.43,.19,.43),
+ const cloth=material('glove',.88,.005,.73),alloy=material('metal',.34,.32,.19),paint=material('paint',.43,.19,.43),
        rubber=material('rubber',.83,.01,.63),machine=material(null,.31,.36),plastic=material(null,.57,.045),finish=material('glove',.65,.015,.35);
  const add=(parent,geo,ma,color,at=[0,0,0])=>{const o=new T.Mesh(geo,ma);o.position.fromArray(at);o.userData.tint=color;parent.add(o);return o;};
  const cylinder=(p,a,b,r1,r2,ma,col,k=14)=>{const A=vec(a),B=vec(b),v=B.clone().sub(A),l=v.length(),o=add(p,scaleUV(new T.CylinderGeometry(r2,r1,l,k),TAU*(r1+r2)*.5,l),ma,col,A.clone().lerp(B,.5).toArray());o.quaternion.setFromUnitVectors(up,v.normalize());return o};
@@ -101,16 +101,17 @@ export class Cockpit{
  pipe(g,[[.269,-.006,-.050],[.230,-.026,-.126],[.160,-.068,-.192],[.066,-.105,-.201],[-.008,-.153,-.180]],.0037,plastic,0x373c37,19);
  pipe(g,[[.263,-.014,-.038],[.225,-.047,-.095],[.146,-.092,-.145],[.050,-.134,-.154],[.016,-.196,-.174]],.0025,plastic,0x545852,15);
  for(let s of [-1,1]){
-  const A=s<0?{shell:0xdd6258,kn:0xe67869,panel:0xab4846,palm:0x774544,trim:0xe69d8b}:{shell:0xebc124,kn:0xf6d445,panel:0xad8b2c,palm:0x776743,trim:0xeed294};
-  const inset=z=>.051*clamp((z-.134)/.083,0,1);
+  const A=s<0?{shell:0xd84d40,kn:0xea7160,panel:0x943737,palm:0x66383b,trim:0xe8a594}:{shell:0xe8b929,kn:0xe9c63a,panel:0x967527,palm:0x645c3d,trim:0xe6ce89};
+  let sleeve=true;const inset=z=>.051*clamp((z-.134)/.083,0,1);
   const pos=rows=>rows.map(([x,y,z,...p])=>[s*(x-inset(z)),y,z,...p]),
-        H=(rows,m,col)=>add(g,handLoft(rows.map(([x,y,z,...r])=>[x-inset(z),y,z,...r]),s,18),m,col),
+        H=(rows,m,col)=>add(sleeve?this.sleeves:g,handLoft(rows.map(([x,y,z,...r])=>[x-inset(z),y,z,...r]),s,18),m,col),
         C=(rows,m,col,n=14,rad=9)=>cable(g,pos(rows),m,col,n,rad),
         line=(rows,r,m,col,n=12)=>pipe(g,pos(rows),r,m,col,n,5);
   // A non-circular, slightly twisted forearm in a cuff, not a truncated cone.
   H([[.81,-.31,.440,.081,.085,-.30],[.72,-.259,.379,.082,.079,-.27],[.65,-.209,.316,.077,.071,-.23],[.596,-.171,.269,.068,.061,-.21],[.546,-.129,.224,.061,.050,-.18],[.508,-.093,.185,.057,.043,-.14],[.484,-.069,.164,.051,.041,-.10]],cloth,0x3d81b5);
   H([[.558,-.14,.235,.060,.050,-.2],[.54,-.124,.218,.066,.053,-.21],[.527,-.113,.203,.058,.044,-.16],[.51,-.098,.188,.055,.043,-.16],[.490,-.079,.171,.052,.041,-.12]],cloth,0x5693b5);
-  H([[.502,-.095,.190,.057,.046,-.13],[.494,-.085,.181,.058,.046,-.13],[.481,-.073,.162,.055,.043,-.1],[.472,-.065,.155,.054,.040,-.09]],finish,0x30597d);
+  H([[.502,-.095,.190,.057,.046,-.13],[.494,-.085,.181,.058,.046,-.13],[.481,-.073,.162,.055,.043,-.1],[.472,-.065,.155,.054,.040,-.09]],cloth,0x30597d);
+  sleeve=false;
   // Anatomically tapered dorsal surface: narrow wrist, broad metacarpals,
   // four knuckles. The thumb emerges from an offset then hooks under the grip.
   H([[.485,-.077,.174,.048,.039,-.15],[.467,-.052,.150,.053,.038,-.13],[.441,-.025,.129,.061,.038,-.1],[.415,-.001,.106,.062,.037,-.06],[.400,.017,.089,.058,.035,-.04],[.398,.027,.071,.055,.025,.01],[.396,.029,.054,.047,.014,.02]],cloth,A.shell);
@@ -141,10 +142,14 @@ export class Cockpit{
  pipe(this.frame,[[.015,-.144,-.063],[.018,-.16,.012],[.021,-.185,.102],[.022,-.201,.169]],.0017,paint,0x97a99d,12);
  this._anchor=vec([0,-.091,-.155]);this._base=g.position.clone();this._pivot0=this._anchor.clone().applyEuler(g.rotation);this._pv=new T.Vector3();
  this.eye.position.set(-.023,.003,.004);
- for(const pg of [wheel,this.forks,g,this.frame])mergeStatic(pg);
- const hemi=this.hemi=new T.HemisphereLight(0xfff0db,0xacb9c2,1.48);this.scene.add(hemi);
- this.sun=new T.DirectionalLight(0xffe5b8,2.06);this.sun.position.set(-2.8,4.8,1.6);this.scene.add(this.sun);
- this.fill=new T.DirectionalLight(0xbad4e9,.91);this.fill.position.set(3.4,1.2,-2.2);this.scene.add(this.fill);this.spin=0;this.refresh();}
+ for(const pg of [wheel,this.forks,this.sleeves,g,this.frame])mergeStatic(pg);
+ g.updateMatrix();this._neutralSteer.copy(g.matrix);this._forearmMx=new T.Matrix4();this._invQ=new T.Quaternion();
+ this._arms=this.sleeves.children.map(o=>{const geo=o.geometry,P=geo.attributes.position,N=geo.attributes.normal;const w=new Float32Array(P.count);
+ for(let i=0;i<w.length;i++){let t=clamp((P.getZ(i)-.160)/.161,0,1);w[i]=t*t*(3-2*t);}
+ P.setUsage(T.DynamicDrawUsage);N.setUsage(T.DynamicDrawUsage);return {P,N,p:P.array.slice(),n:N.array.slice(),w};});
+ const hemi=this.hemi=new T.HemisphereLight(0xe4edf2,0x897c70,1.25);this.scene.add(hemi);
+ this.sun=new T.DirectionalLight(0xffedd7,2.45);this.sun.position.set(-2.8,4.8,1.6);this.scene.add(this.sun);
+ this.fill=new T.DirectionalLight(0xcaddeb,.45);this.fill.position.set(3.4,1.2,-2.2);this.scene.add(this.fill);this.spin=0;this.refresh();}
  // The fallback rasterizer multiplies display-encoded bytes, unlike the GPU's
  // linear-light PBR path. Neutralize the scan's dark base only there; the
  // measured rubber grain remains, without multiplying black rubber by black twice.
@@ -155,16 +160,43 @@ export class Cockpit{
    cx.putImageData(image,0,0);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.copy(src.repeat);if(this._rubberCPU)this._rubberCPU.dispose();this._rubberSrc=src;return this._rubberCPU=t;
   }catch{return src;}}
  refresh(){for(const p of this.parts){const q=this.m[p.key];if(!q)continue;let changed=false;for(const prop of ['map','normalMap','roughnessMap'])if(q[prop]&&q[prop]!==p.mat[prop]){p.mat[prop]=q[prop];changed=true;}if(changed)p.mat.needsUpdate=true;}}
- resize(aspect){this.eye.aspect=aspect;this.eye.fov=2*Math.atan(Math.max(.570,.85/aspect))*180/PI;this.eye.updateProjectionMatrix();
-  // Off-axis framing keeps handlebars and sleeves down at the rider's body
-  // rather than a detached wheel floating in the middle of tall phone screens.
-  const portrait=clamp((1.13-aspect)/.57,0,1);this.eye.projectionMatrix.elements[9]=lerp(-.083,.445,portrait);
+ resize(aspect){this.aspect=aspect;this.eye.aspect=aspect;this.eye.fov=2*Math.atan(Math.max(.651,.89/aspect))*180/PI;this.eye.updateProjectionMatrix();
+  // Wide helmet view exposes a sliver of cobalt cuff at desktop corners. A tall
+  // phone crops horizontal scenery, not the rider's anchored hands / steer tube.
+  const portrait=clamp((1.13-aspect)/.57,0,1);this._offAxis=lerp(-.037,.445,portrait);this.eye.projectionMatrix.elements[9]=this._offAxis;
   this.eye.projectionMatrixInverse.copy(this.eye.projectionMatrix).invert();}
- draw(r,st,time,quality,motion=1){let steer=st.steer||0,lean=st.lean||0,h=clamp(st.suspension||0,-.08,.08);
-  this.steer.rotation.set(.19,-steer*.159,lean*.038,'YXZ');this.steer.position.copy(this._base).add(this._pivot0).sub(this._pv.copy(this._anchor).applyQuaternion(this.steer.quaternion));this.body.rotation.z=lean*.128;
-  this.body.rotation.x=clamp((st.pitch||0)*.13,-.087,.077);this.body.position.set(steer*.010,-.065+(h*.30+(st.speed>1?.0016*Math.sin(time*14.8+st.s):0))*motion,0);
-  this.spin-=Math.min(.06,Math.max(0,time-(this.lastTime??time)))*(st.speed||0)/.379;this.lastTime=time;this.wheel.rotation.x=this.spin;
-  this.forks.position.set(0,-h*.29,-h*.145);const tunnel=st.feature?.type==='tunnel';this.sun.intensity=tunnel?.53:2.06;this.hemi.intensity=tunnel?.93:1.48;
+ _elbows(){this.steer.updateMatrix();const e=this._forearmMx.copy(this.steer.matrix).invert().multiply(this._neutralSteer).elements;
+  const sig=e[0]+e[1]*2+e[2]*3+e[3]+e[12]+e[13]+e[14];if(Math.abs((this._lastArm??10)-sig)<.0015)return;this._lastArm=sig;
+  for(const b of this._arms){const pp=b.P.array,nn=b.N.array;for(let i=0,j=0;i<b.w.length;i++,j+=3){let t=b.w[i];if(!t)continue;let x=b.p[j],y=b.p[j+1],z=b.p[j+2];
+   pp[j]=x+t*(e[0]*x+e[4]*y+e[8]*z+e[12]-x);pp[j+1]=y+t*(e[1]*x+e[5]*y+e[9]*z+e[13]-y);pp[j+2]=z+t*(e[2]*x+e[6]*y+e[10]*z+e[14]-z);
+   x=b.n[j];y=b.n[j+1];z=b.n[j+2];nn[j]=x+t*(e[0]*x+e[4]*y+e[8]*z-x);nn[j+1]=y+t*(e[1]*x+e[5]*y+e[9]*z-y);nn[j+2]=z+t*(e[2]*x+e[6]*y+e[10]*z-z);}
+   b.P.needsUpdate=true;b.N.needsUpdate=true;}}
+ draw(r,st,time,quality,motion=1,head=null){const steer=st.steer||0,bike=st.bikeRoll??st.lean??0;
+  const steerAngle=Number.isFinite(st.steerAngle)?st.steerAngle:steer*.156,roll=head?.headRoll??bike*.24,speed=st.flowSpeed??st.speed??0;
+  const fork=clamp(st.forkTravel??(st.suspension||0),-.085,.15),rear=st.rearTravel||0,heave=st.headHeave||0;
+  const bodyReact=clamp(motion,0,1);
+  // On a technical flight a standing rider pedals behind the bar and looks at
+  // their front contact patch; handlebar drops to the lower edge while the
+  // tyre remains outlined ahead. Do not simulate this by scaling the wheel.
+  const tight=head?.technical||0,wide=clamp(((this.aspect||1.78)-.65)/.62,0,1);
+  const eyeAbove= head?( .055+.094*tight+.036*clamp((speed-2)/13,0,1))*wide:0;
+  if(this._offAxis!==undefined){this.eye.projectionMatrix.elements[9]=this._offAxis-eyeAbove*.98;this.eye.projectionMatrixInverse.copy(this.eye.projectionMatrix).invert();}
+  this.steer.rotation.set(.19,-clamp(steerAngle,-.45,.45),0,'YXZ');this.steer.position.copy(this._base).add(this._pivot0).sub(this._pv.copy(this._anchor).applyQuaternion(this.steer.quaternion));
+  this._elbows();
+  // The frame leans into the corner; the helmet mostly stays level. The bar is
+  // rendered in relative coordinates rather than rolling an entire screen.
+  const relRoll=clamp(bike-roll,-.72,.72),bikePitch=st.bikePitch??st.pitch??0,grade=head?.grade??bikePitch;
+  const headTurn=head?Math.atan2(Math.sin(head.yaw-head.bikeYaw),Math.cos(head.yaw-head.bikeYaw)):0;
+  this.body.rotation.set(clamp((bikePitch-grade)*.73+valAccel(st.longAccel)*.0028,-.22,.19)*bodyReact,clamp(headTurn,-.28,.28)*.82*bodyReact,-relRoll*(head?.80:.44)*bodyReact,'YXZ');
+  this.body.position.set(clamp(relRoll*.105,-.070,.070)*bodyReact,-.055-eyeAbove+(heave*.21-fork*.19-rear*.28)*bodyReact,clamp(-(st.brake||0)*.023+(st.tuck||0)*.024,-.03,.032)*bodyReact);
+  // Separate the front unsprung mass from the bar. Positive travel means the
+  // axle moves upward and rearward along the stanchions, never detaches.
+  this.forks.position.set(0,fork*.871,fork*.466);
+  if(Number.isFinite(this.prevStation)&&Math.abs(st.s-this.prevStation)<12&&!head?.reset){this.spin-=(st.s-this.prevStation)/.379;}
+  else this.spin=-(st.s||0)/.379;this.prevStation=st.s;this.wheel.rotation.x=this.spin;
+  const exposed=head?.light??(st.feature?.type==='tunnel'?.18:1);
+  this.sun.intensity=.12+2.52*exposed;this.hemi.intensity=.93+.30*exposed;this.fill.intensity=.27+.18*exposed;
+  if(head?.camQuaternion&&head.sunDir)this.sun.position.copy(head.sunDir).applyQuaternion(this._invQ.copy(head.camQuaternion).invert()).multiplyScalar(5.2);
   if(r.isSoftware&&this.m.rubber?.map){const rubber=this.parts.find(p=>p.key==='rubber').mat,readable=this._rubberForCPU(this.m.rubber.map);if(rubber.map!==readable){rubber.map=readable;rubber.needsUpdate=true;}}
   r.clearDepth();r.render(this.scene,this.eye);}
 }

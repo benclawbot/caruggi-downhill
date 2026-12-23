@@ -42,7 +42,10 @@ funcs={}
 def gl(n,*args):
  if n not in funcs:
   u=spec[n];t=getattr(GL,n);t.argtypes=[ctype(p) for p in u.findall('param')];t.restype=ctype(u.find('proto'));funcs[n]=t
- return funcs[n](*args)
+ # WebIDL integer conversion truncates a Number toward zero (e.g. log2 mip levels
+ # for a non-power-of-two image); ctypes by itself rejects the float entirely.
+ fn=funcs[n];args=[int(a) if isinstance(a,float) and t in (I,U,B,C.c_short,C.c_ushort,C.c_byte,C.c_ssize_t) else a for a,t in zip(args,fn.argtypes)]
+ return fn(*args)
 def string(p):
  return C.string_at(p).decode(errors='replace') if p else ''
 def geti(n,obj,k):

@@ -1,11 +1,11 @@
 {
   "title": "Caruggi Downhill",
-  "stationMetres": 122,
-  "sector": "Salita Superiore San Simone",
-  "capture": "egl-0122.jpg",
-  "captureSha256": "75454c950c059a76de75df1dbe1d8e30bb7e88d03ec569b2f1b03d9db89e43e2",
+  "stationMetres": 2142,
+  "sector": "Salita San Nicolosio",
+  "capture": "egl-2142.jpg",
+  "captureSha256": "013d6d67248364fe1b084b18a6fb94c6d8a70fc6b7330c9a75388790d498fec8",
   "gallerySource": "egl-1710.jpg",
-  "gallerySourceSha256": "3db1f54042cd952b561057efc808a81ee45dc5e9e0d611864e4c14fd5c2187d5",
+  "gallerySourceSha256": "2cd3394c9f50e57946d15cf5d7ded081c756c7451db5a7d8796031fa380670af",
   "galleryStyle": "unlettered native game frame, 16:9",
   "heroStyle": "repository cover: original editorial typography and elevation line beside native gameplay frame, 3:1",
   "outputs": {
@@ -14,35 +14,35 @@
         1920,
         640
       ],
-      "bytes": 399880,
-      "sha256": "08b825bca9b3b638060d137a19fa6d62bf36e42a259003a86fb7de5fd31ab67f"
+      "bytes": 323645,
+      "sha256": "8871b732ea11f0310798bb5dc17966c261e54a9af94bd6c3a0dd10fa387059dc"
     },
     "caruggi-downhill-hero.webp": {
       "size": [
         1920,
         640
       ],
-      "bytes": 227700,
-      "sha256": "2fac41ea24fcaaa320ef498e775fcb8ada614ac19a50d90b2e4871d307d943fc"
+      "bytes": 147964,
+      "sha256": "aec29e2a4f125abf0a78ba274708dfbe5710a295396887f0cd758806bc7dea1b"
     },
     "caruggi-downhill-gallery.webp": {
       "size": [
         1920,
         1080
       ],
-      "bytes": 476194,
-      "sha256": "e55232a39409bfd516009e3f58b47a967dc138152aedf58dc1967b056ca87b4d"
+      "bytes": 293778,
+      "sha256": "4d9f03ed59295ec993429cd0e85007954d40aaa5ea09ee7fee275f34d7a43dfe"
     },
     "caruggi-downhill-gallery.jpg": {
       "size": [
         1920,
         1080
       ],
-      "bytes": 911109,
-      "sha256": "3db1f54042cd952b561057efc808a81ee45dc5e9e0d611864e4c14fd5c2187d5"
+      "bytes": 649136,
+      "sha256": "2cd3394c9f50e57946d15cf5d7ded081c756c7451db5a7d8796031fa380670af"
     }
   },
-  "capturePath": "docs/qa/hero/egl-0122.jpg",
+  "capturePath": "docs/qa/hero/egl-2142.jpg",
   "gallerySourcePath": "docs/qa/hero/egl-1710.jpg",
   "captureNativeSize": [
     1920,
@@ -55,5 +55,16 @@
   "galleryStationMetres": 1710,
   "gallerySector": "Piazza Goffredo Villa",
   "galleryJpegIsExactCapture": true,
-  "coverImageLicense": "CC-BY-SA-4.0"
+  "coverImageLicense": "CC-BY-SA-4.0",
+  "loading": {
+    "path": "dist/assets/loading.webp",
+    "source": "docs/qa/hero/egl-1585.jpg",
+    "description": "Native live V2 bicycle view on the residential stair street, resized without overlay.",
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "bdef2abbbedfc4fe056fdc0f28af09ad63e12c4fb7f919b41d1918d89c9d7eb8",
+    "sourceSha256": "f5a702c43df56dc92745aeb8da89953c360b5f22bb33390e95f089e9e106dc78"
+  }
 }

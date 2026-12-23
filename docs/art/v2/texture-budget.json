@@ -1,0 +1,884 @@
+{
+  "scope": "75 shared material textures only, excluding environment map/sky, temporary resident previews, mesh, RT/shadows, display and decoder/work memory. Logical full mip pyramid of four 8-bit channels per pixel, even for grayscale JPEG, not a hardware measurement.",
+  "countsByProfile": {
+    "full": {
+      "albedo": {
+        "maps": 30,
+        "assetBytes": 8793118,
+        "gpuRGBA8MippedBytes": 210064656,
+        "baseRGBA8Bytes": 157548544
+      },
+      "normal": {
+        "maps": 22,
+        "assetBytes": 3740060,
+        "gpuRGBA8MippedBytes": 45438224,
+        "baseRGBA8Bytes": 34078720
+      },
+      "roughness": {
+        "maps": 23,
+        "assetBytes": 168983,
+        "gpuRGBA8MippedBytes": 11534252,
+        "baseRGBA8Bytes": 8650752
+      },
+      "all": {
+        "maps": 75,
+        "assetBytes": 12702161,
+        "gpuRGBA8MippedBytes": 267037132,
+        "baseRGBA8Bytes": 200278016
+      }
+    },
+    "compact": {
+      "albedo": {
+        "maps": 30,
+        "assetBytes": 3334919,
+        "gpuRGBA8MippedBytes": 88691880,
+        "baseRGBA8Bytes": 66519040
+      },
+      "normal": {
+        "maps": 22,
+        "assetBytes": 1151880,
+        "gpuRGBA8MippedBytes": 15553728,
+        "baseRGBA8Bytes": 11665408
+      },
+      "roughness": {
+        "maps": 23,
+        "assetBytes": 109580,
+        "gpuRGBA8MippedBytes": 6990476,
+        "baseRGBA8Bytes": 5242880
+      },
+      "all": {
+        "maps": 75,
+        "assetBytes": 4596379,
+        "gpuRGBA8MippedBytes": 111236084,
+        "baseRGBA8Bytes": 83427328
+      }
+    }
+  },
+  "sourcesAndCompactPixels": {
+    "asphalt.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "asphalt-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "asphalt-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "brick.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "brick-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "brick-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "cobble.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "cobble-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "cobble-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "v2-creuza.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        2048,
+        2048
+      ],
+      "compactPixels": [
+        1024,
+        1024
+      ]
+    },
+    "v2-creuza-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "v2-creuza-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        384,
+        384
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "dirt.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "dirt-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "dirt-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "flagstone.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "flagstone-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "flagstone-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "glove.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        512,
+        512
+      ]
+    },
+    "glove-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "glove-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        128,
+        128
+      ],
+      "compactPixels": [
+        128,
+        128
+      ]
+    },
+    "metal.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        512,
+        512
+      ]
+    },
+    "metal-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "metal-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        128,
+        128
+      ],
+      "compactPixels": [
+        128,
+        128
+      ]
+    },
+    "paint.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        512,
+        512
+      ]
+    },
+    "paint-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "paint-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        128,
+        128
+      ],
+      "compactPixels": [
+        128,
+        128
+      ]
+    },
+    "v2-plaster.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1536,
+        1536
+      ],
+      "compactPixels": [
+        1024,
+        1024
+      ]
+    },
+    "v2-plaster-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        768,
+        768
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "v2-plaster-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        384,
+        384
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "v2-plaster_spalled.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1536,
+        1536
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "v2-plaster_spalled-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        768,
+        768
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "v2-plaster_spalled-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        384,
+        384
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "roof.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "roof-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "roof-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "rubber.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        512,
+        512
+      ]
+    },
+    "rubber-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "rubber-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        128,
+        128
+      ],
+      "compactPixels": [
+        128,
+        128
+      ]
+    },
+    "v2-stair.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1536,
+        1536
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "v2-stair-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        768,
+        768
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "v2-stair-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        384,
+        384
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "v2-stone.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1536,
+        1536
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "v2-stone-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        768,
+        768
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "v2-stone-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        384,
+        384
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "wood.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "wood-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "wood-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "v2-creuza_lane.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        2048,
+        2048
+      ],
+      "compactPixels": [
+        1024,
+        1024
+      ]
+    },
+    "v2-creuza_lane-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "v2-creuza_lane-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        384,
+        384
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "v2-stair_nose.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1536,
+        1536
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "v2-stair_nose-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        768,
+        768
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "v2-stair_nose-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        384,
+        384
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "v2-rubble_wall.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1536,
+        1536
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "v2-rubble_wall-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        768,
+        768
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "v2-rubble_wall-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        384,
+        384
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "v2-painted_shutter.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        512,
+        512
+      ]
+    },
+    "v2-painted_shutter-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "v2-painted_shutter-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "terraceStone.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "terraceStone-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "terraceStone-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "plywood.jpg": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "plywood-n.jpg": {
+      "role": "normal",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        384,
+        384
+      ]
+    },
+    "plywood-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "start-net.webp": {
+      "role": "albedo",
+      "fullPixels": [
+        256,
+        256
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "city-front-varied.webp": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "windows.webp": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "v2-window-inset.webp": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        1024,
+        1024
+      ]
+    },
+    "doors.webp": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    },
+    "wear.webp": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        256
+      ],
+      "compactPixels": [
+        768,
+        192
+      ]
+    },
+    "spectators.webp": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        512
+      ],
+      "compactPixels": [
+        768,
+        384
+      ]
+    },
+    "v2-window-inset-r.jpg": {
+      "role": "roughness",
+      "fullPixels": [
+        512,
+        512
+      ],
+      "compactPixels": [
+        256,
+        256
+      ]
+    },
+    "ligurian-canopy.webp": {
+      "role": "albedo",
+      "fullPixels": [
+        1024,
+        1024
+      ],
+      "compactPixels": [
+        768,
+        768
+      ]
+    }
+  }
+}
