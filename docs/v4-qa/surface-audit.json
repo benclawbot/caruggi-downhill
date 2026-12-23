@@ -1,0 +1,525 @@
+{
+  "description": "Game-world production meshes only. Counts include hidden stringer parts, not course physics. On ramp cross-sections test interior triangles’ vertices (50 mm from either edge), tangent-refined to the banked existing physics surface; max delta includes a flush fastener above its plank.",
+  "frozenPhysics": "70a2a594100cd59e298da51a2195ba7738a0143d0ba6b5c7a6b507e05f8cfe3f",
+  "frozenSampler": "df763b3ca54afeb8471626302d18cae1e83fd610ce3e4f6b838819202abcd446",
+  "surfaceSource": "f136c09ceae05f250f351da78eabf7305ae4d877ce1010938ef8b3d7e8a6ebf5",
+  "worldSource": "0d3c7d061fea27c062e4df620c3164a61f8a33522825a9950985e4ab93295ef5",
+  "bankSource": "7f83339c0f3c76db478ab5d40c7fb9184ef40b226493d6b266064215d0fc3353",
+  "totalBoards": 1145,
+  "rangeBoardCounts": 1145,
+  "distinctFeatures": 13,
+  "totalCoveredDistanceM": 286,
+  "sectors": [
+    {
+      "id": "lanterna",
+      "stations": [
+        0,
+        96
+      ],
+      "dressingTriangles": 1620,
+      "boards": 54,
+      "slots": {
+        "flagstone": 570,
+        "stair": 288,
+        "wood": 190,
+        "metal": 410,
+        "plywood": 158,
+        "rubber": 4
+      }
+    },
+    {
+      "id": "simone",
+      "stations": [
+        96,
+        365
+      ],
+      "dressingTriangles": 3208,
+      "boards": 47,
+      "slots": {
+        "stair": 484,
+        "brick": 1874,
+        "flagstone": 18,
+        "metal": 490,
+        "rubber": 10,
+        "wood": 268,
+        "plywood": 64
+      }
+    },
+    {
+      "id": "pratone",
+      "stations": [
+        365,
+        517
+      ],
+      "dressingTriangles": 3088,
+      "boards": 124,
+      "slots": {
+        "stair": 160,
+        "flagstone": 630,
+        "metal": 1434,
+        "rubber": 6,
+        "wood": 710,
+        "plywood": 148
+      }
+    },
+    {
+      "id": "chiodo",
+      "stations": [
+        517,
+        798
+      ],
+      "dressingTriangles": 3544,
+      "boards": 107,
+      "slots": {
+        "stair": 356,
+        "flagstone": 1282,
+        "paint": 8,
+        "asphalt": 116,
+        "metal": 1018,
+        "rubber": 8,
+        "wood": 616,
+        "plywood": 140
+      }
+    },
+    {
+      "id": "cavallo",
+      "stations": [
+        798,
+        953
+      ],
+      "dressingTriangles": 1778,
+      "boards": 39,
+      "slots": {
+        "stair": 228,
+        "flagstone": 846,
+        "metal": 410,
+        "rubber": 8,
+        "wood": 124,
+        "plywood": 162
+      }
+    },
+    {
+      "id": "gerolamo",
+      "stations": [
+        953,
+        1262
+      ],
+      "dressingTriangles": 5556,
+      "boards": 169,
+      "slots": {
+        "stair": 588,
+        "brick": 1874,
+        "flagstone": 18,
+        "metal": 1940,
+        "rubber": 16,
+        "wood": 944,
+        "plywood": 176
+      }
+    },
+    {
+      "id": "costa",
+      "stations": [
+        1262,
+        1463
+      ],
+      "dressingTriangles": 3036,
+      "boards": 122,
+      "slots": {
+        "stair": 214,
+        "flagstone": 724,
+        "metal": 1144,
+        "rubber": 12,
+        "asphalt": 88,
+        "paint": 16,
+        "wood": 690,
+        "plywood": 148
+      }
+    },
+    {
+      "id": "castelletto",
+      "stations": [
+        1463,
+        1658
+      ],
+      "dressingTriangles": 1700,
+      "boards": 0,
+      "slots": {
+        "stair": 376,
+        "flagstone": 1258,
+        "metal": 58,
+        "rubber": 8
+      }
+    },
+    {
+      "id": "villa",
+      "stations": [
+        1658,
+        1797
+      ],
+      "dressingTriangles": 2604,
+      "boards": 111,
+      "slots": {
+        "stair": 154,
+        "flagstone": 638,
+        "wood": 342,
+        "metal": 1034,
+        "plywood": 430,
+        "rubber": 6
+      }
+    },
+    {
+      "id": "carbonara",
+      "stations": [
+        1797,
+        1888
+      ],
+      "dressingTriangles": 2778,
+      "boards": 131,
+      "slots": {
+        "stair": 78,
+        "flagstone": 252,
+        "asphalt": 48,
+        "metal": 1496,
+        "rubber": 4,
+        "wood": 744,
+        "plywood": 156
+      }
+    },
+    {
+      "id": "incarnazione",
+      "stations": [
+        1888,
+        1933
+      ],
+      "dressingTriangles": 298,
+      "boards": 0,
+      "slots": {
+        "stair": 60,
+        "flagstone": 212,
+        "metal": 22,
+        "rubber": 4
+      }
+    },
+    {
+      "id": "turchine",
+      "stations": [
+        1933,
+        1997
+      ],
+      "dressingTriangles": 708,
+      "boards": 0,
+      "slots": {
+        "stair": 98,
+        "brick": 558,
+        "metal": 40,
+        "rubber": 6,
+        "flagstone": 6
+      }
+    },
+    {
+      "id": "nicolosio",
+      "stations": [
+        1997,
+        2149
+      ],
+      "dressingTriangles": 5050,
+      "boards": 241,
+      "slots": {
+        "wood": 1208,
+        "metal": 2416,
+        "plywood": 444,
+        "stair": 324,
+        "flagstone": 658
+      }
+    },
+    {
+      "id": "zecca",
+      "stations": [
+        2149,
+        2200
+      ],
+      "dressingTriangles": 498,
+      "boards": 0,
+      "slots": {
+        "stair": 84,
+        "flagstone": 284,
+        "paint": 16,
+        "metal": 58,
+        "rubber": 8,
+        "asphalt": 48
+      }
+    }
+  ],
+  "ranges": [
+    {
+      "id": "terrazza-upper",
+      "type": "takeoff",
+      "range": [
+        7,
+        14
+      ],
+      "woodBoards": 27,
+      "steelTriangles": 144,
+      "woodTriangles": 102,
+      "plyTriangles": 44,
+      "maxPlayingSurfaceDeltaMetres": 0.0089,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 356
+    },
+    {
+      "id": "terrazza-lower",
+      "type": "takeoff",
+      "range": [
+        57,
+        64
+      ],
+      "woodBoards": 27,
+      "steelTriangles": 252,
+      "woodTriangles": 88,
+      "plyTriangles": 114,
+      "maxPlayingSurfaceDeltaMetres": 0.0096,
+      "minInsideSurfaceEnvelopeMetres": -0.0475,
+      "playingEnvelopeVertices": 684
+    },
+    {
+      "id": "san-simone-stakes",
+      "type": "takeoff",
+      "range": [
+        218,
+        230
+      ],
+      "woodBoards": 47,
+      "steelTriangles": 424,
+      "woodTriangles": 268,
+      "plyTriangles": 64,
+      "maxPlayingSurfaceDeltaMetres": 0.0101,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 1132
+    },
+    {
+      "id": "pratone-sharkfin",
+      "type": "takeoff",
+      "range": [
+        421,
+        438
+      ],
+      "woodBoards": 76,
+      "steelTriangles": 844,
+      "woodTriangles": 434,
+      "plyTriangles": 88,
+      "maxPlayingSurfaceDeltaMetres": 0.0102,
+      "minInsideSurfaceEnvelopeMetres": -0.0481,
+      "playingEnvelopeVertices": 2128
+    },
+    {
+      "id": "pratone-sharkfin",
+      "type": "landing",
+      "range": [
+        446,
+        459
+      ],
+      "woodBoards": 48,
+      "steelTriangles": 544,
+      "woodTriangles": 276,
+      "plyTriangles": 60,
+      "maxPlayingSurfaceDeltaMetres": 0.0102,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 1372
+    },
+    {
+      "id": "big-air",
+      "type": "takeoff",
+      "range": [
+        721,
+        738
+      ],
+      "woodBoards": 67,
+      "steelTriangles": 596,
+      "woodTriangles": 382,
+      "plyTriangles": 84,
+      "maxPlayingSurfaceDeltaMetres": 0.01,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 1588
+    },
+    {
+      "id": "big-air",
+      "type": "landing",
+      "range": [
+        751,
+        762
+      ],
+      "woodBoards": 40,
+      "steelTriangles": 364,
+      "woodTriangles": 234,
+      "plyTriangles": 56,
+      "maxPlayingSurfaceDeltaMetres": 0.0101,
+      "minInsideSurfaceEnvelopeMetres": -0.0474,
+      "playingEnvelopeVertices": 980
+    },
+    {
+      "id": "cavallo-drop",
+      "type": "takeoff",
+      "range": [
+        918,
+        928
+      ],
+      "woodBoards": 39,
+      "steelTriangles": 352,
+      "woodTriangles": 124,
+      "plyTriangles": 162,
+      "maxPlayingSurfaceDeltaMetres": 0.0099,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 956
+    },
+    {
+      "id": "gerolamo-wall",
+      "type": "bank",
+      "range": [
+        1153,
+        1193
+      ],
+      "woodBoards": 169,
+      "steelTriangles": 1848,
+      "woodTriangles": 944,
+      "plyTriangles": 176,
+      "maxPlayingSurfaceDeltaMetres": 0.0107,
+      "minInsideSurfaceEnvelopeMetres": -0.048,
+      "playingEnvelopeVertices": 4620
+    },
+    {
+      "id": "costa-road-gap",
+      "type": "takeoff",
+      "range": [
+        1343,
+        1361
+      ],
+      "woodBoards": 71,
+      "steelTriangles": 624,
+      "woodTriangles": 400,
+      "plyTriangles": 84,
+      "maxPlayingSurfaceDeltaMetres": 0.0101,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 1656
+    },
+    {
+      "id": "costa-road-gap",
+      "type": "landing",
+      "range": [
+        1371,
+        1385
+      ],
+      "woodBoards": 51,
+      "steelTriangles": 452,
+      "woodTriangles": 290,
+      "plyTriangles": 64,
+      "maxPlayingSurfaceDeltaMetres": 0.0101,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 1208
+    },
+    {
+      "id": "castelletto-drop",
+      "type": "takeoff",
+      "range": [
+        1694,
+        1711
+      ],
+      "woodBoards": 67,
+      "steelTriangles": 596,
+      "woodTriangles": 206,
+      "plyTriangles": 260,
+      "maxPlayingSurfaceDeltaMetres": 0.01,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 1588
+    },
+    {
+      "id": "castelletto-drop",
+      "type": "landing",
+      "range": [
+        1720,
+        1732
+      ],
+      "woodBoards": 44,
+      "steelTriangles": 392,
+      "woodTriangles": 136,
+      "plyTriangles": 170,
+      "maxPlayingSurfaceDeltaMetres": 0.01,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 1044
+    },
+    {
+      "id": "carbonara-sharkfin",
+      "type": "takeoff",
+      "range": [
+        1823,
+        1841
+      ],
+      "woodBoards": 80,
+      "steelTriangles": 888,
+      "woodTriangles": 454,
+      "plyTriangles": 92,
+      "maxPlayingSurfaceDeltaMetres": 0.0104,
+      "minInsideSurfaceEnvelopeMetres": -0.0478,
+      "playingEnvelopeVertices": 2228
+    },
+    {
+      "id": "carbonara-sharkfin",
+      "type": "landing",
+      "range": [
+        1851,
+        1865
+      ],
+      "woodBoards": 51,
+      "steelTriangles": 572,
+      "woodTriangles": 290,
+      "plyTriangles": 64,
+      "maxPlayingSurfaceDeltaMetres": 0.01,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 1448
+    },
+    {
+      "id": "turchine-wall",
+      "type": "bank",
+      "range": [
+        1997,
+        2027
+      ],
+      "woodBoards": 127,
+      "steelTriangles": 1400,
+      "woodTriangles": 714,
+      "plyTriangles": 140,
+      "maxPlayingSurfaceDeltaMetres": 0.0109,
+      "minInsideSurfaceEnvelopeMetres": -0.0489,
+      "playingEnvelopeVertices": 3516
+    },
+    {
+      "id": "nicolosio-drop",
+      "type": "takeoff",
+      "range": [
+        2050,
+        2064
+      ],
+      "woodBoards": 55,
+      "steelTriangles": 492,
+      "woodTriangles": 314,
+      "plyTriangles": 72,
+      "maxPlayingSurfaceDeltaMetres": 0.0097,
+      "minInsideSurfaceEnvelopeMetres": -0.0478,
+      "playingEnvelopeVertices": 1316
+    },
+    {
+      "id": "lira-gap",
+      "type": "takeoff",
+      "range": [
+        2123,
+        2138
+      ],
+      "woodBoards": 59,
+      "steelTriangles": 524,
+      "woodTriangles": 180,
+      "plyTriangles": 232,
+      "maxPlayingSurfaceDeltaMetres": 0.01,
+      "minInsideSurfaceEnvelopeMetres": -0.047,
+      "playingEnvelopeVertices": 1396
+    }
+  ]
+}

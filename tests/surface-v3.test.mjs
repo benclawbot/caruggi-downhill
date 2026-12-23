@@ -1,6 +1,6 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';
 import {features,zones,length} from '../dist/course.mjs';import {Batch} from '../dist/js/mesh.js';import {addRampDetail,deckSections,addCellDetail} from '../dist/js/surface-detail.js';
-const json=JSON.parse(fs.readFileSync(new URL('../docs/v3-qa/surface-audit.json',import.meta.url)));
+const json=JSON.parse(fs.readFileSync(new URL('../docs/v4-qa/surface-audit.json',import.meta.url)));
 const triangles=b=>[...b.b.values()].reduce((a,x)=>a+x.i.length/3,0);
 const attrs=b=>{for(const[k,g]of b.b){let n=g.p.length/3;assert.ok(n>0&&g.n.length===n*3&&g.c.length===n*3&&g.uv.length===n*2,k);assert(g.p.every(Number.isFinite)&&g.n.every(Number.isFinite)&&g.uv.every(Number.isFinite)&&g.c.every(Number.isFinite));assert(g.i.every(i=>Number.isInteger(i)&&i>=0&&i<n));}};
 const sha=p=>createHash('sha256').update(fs.readFileSync(new URL('../dist/'+p,import.meta.url))).digest('hex');

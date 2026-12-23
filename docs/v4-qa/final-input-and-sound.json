@@ -1,0 +1,12 @@
+{
+  "controlInputs": {
+    "main.js": "bb1862e756385e19bfd852ec32ec923a8610d9881c11cb64ff403d13a1bfa5c2",
+    "js/tilt-input.js": "644e32cefab44f1861edc91b4dedd5d623677a3822e8d990b299b47420dc7800",
+    "index.html": "cabd92d74310775bf0c32d430c6852ee3a23f23ab6841963cec0b413339685e8",
+    "style.css": "12044b1f93d6ee5ecaec225f5f6d4fbdcd85cec2a533face2f09e13da41d3409"
+  },
+  "soundGraph": "e99e1d40907e874582d20ddeaf9a0080d6528e449a76871cd836e2771090fc06",
+  "fieldRecordingsWav": "6c6f6e83be3e2ff8847e6501ef3bf3976d1e2983230c368d9e252424f49c7268",
+  "fieldCueTable": "a0e66da582a672405eb63b4a3dd4b1faf1d5ceb53ce2a612aad783e9d0a2cebb",
+  "note": "Runtime UI/tilt permission and calibration were tested separately in the browser fixture. Native offline capture imports only the renderer, game simulation and a test rider, not a second web user interface. Raw capture logs retain their original fingerprints; do not infer they tested a physical handset."
+}

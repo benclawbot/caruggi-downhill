@@ -19,3 +19,11 @@ body[data-mode=loading] #game{background:#3d4238 url('./assets/loading.webp') ce
 .mobile-controls .readout{bottom:max(102px,calc(env(safe-area-inset-bottom) + 85px))}
 .mobile-controls[data-mode=finish] #touch,.mobile-controls[data-mode=pause] #touch{display:none}
 @media(orientation:landscape) and (max-height:580px){.mobile-controls .touch-right #hop{height:58px;width:75px}.mobile-controls .readout{bottom:82px}.mobile-controls .mobile-how{font-size:10px;margin:4px 0 0}}
+
+/* Fine control in settings, not another driving button. */
+.sensitivity{display:block;padding:10px 12px 6px;cursor:default}
+.sensitivity label{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sensitivity output{color:#ffa67d;font:400 13px var(--mono)}
+.sensitivity input[type=range]{width:100%;height:44px;margin:2px 0 -2px;accent-color:var(--tangerine);touch-action:pan-x;cursor:pointer}
+.sensitivity input[type=range]:focus-visible{outline:2px solid #ffb594;outline-offset:2px}
+.sliderEnds{display:flex;justify-content:space-between;color:#d8ddce;font-size:11px;padding-bottom:5px}

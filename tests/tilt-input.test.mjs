@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {screenBank,TiltSteering,RideContacts,requestMotionPermission,normalizedAngle} from '../dist/js/tilt-input.js';
+import {screenBank,TiltSteering,RideContacts,requestMotionPermission,normalizedAngle,sensitivityPercent,tiltFullAngle,steeringGain} from '../dist/js/tilt-input.js';
 import {BikePhysics} from '../dist/physics.js';
 import {course} from '../dist/course.mjs';
 import {testRider} from './ride-pilot.mjs';
@@ -60,4 +60,23 @@ test('full 2.2 km simulated mobile run through real tilt mapping, smoothing and 
  }
  console.log('SYNTHETIC_TILT_RACE',JSON.stringify({finished:b.state.finished,time:b.state.clock,maxKmh:vmax,scrapes:b.state.scrapes,crashes:b.state.crashes,landings:b.state.lands}));
  assert(b.state.finished);assert.equal(b.state.crashes,0);assert.equal(b.state.scrapes,0);assert(vmax>75&&vmax<85);
+});
+
+test('manual reset captures a fresh neutral; subsequent updates preserve it until orientation or explicit calibration changes',()=>{
+ const t=new TiltSteering();
+ t.sample(0,2,0,0);assert(t.finishCalibration(0));t.sample(0,12,0,40);
+ assert(t.target(40)>.2);
+ t.beginCalibration();t.sample(0,12,0,100);assert(t.finishCalibration(100));assert(t.hasNeutral(0));near(t.target(100),0);
+ t.sample(0,21,0,200);assert(t.hasNeutral(0));near(t.baseline,12);assert(t.target(200)>0);
+ t.sample(0,12,0,250);near(t.target(250),0);
+ t.sample(12,0,90,300);assert(!t.hasNeutral(0));assert(!t.hasNeutral(90));assert(t.finishCalibration(300));assert(t.hasNeutral(90));
+});
+
+test('steering sensitivity slider is bounded, monotonic, default-compatible and migrates V3 preset settings',()=>{
+ near(tiltFullAngle(50),23);near(steeringGain(50),1);near(tiltFullAngle(0),34);near(tiltFullAngle(100),12);
+ assert.equal(sensitivityPercent(-20),0);assert.equal(sensitivityPercent(120),100);assert.equal(sensitivityPercent(NaN,'relaxed'),9);assert.equal(sensitivityPercent(undefined,'sensitive'),82);
+ const t=new TiltSteering();t.sample(0,4,0,0);assert(t.finishCalibration(0));t.sample(0,14,0,100);
+ const values=[0,50,100].map(p=>{t.full=tiltFullAngle(p);return t.target(100)});
+ assert(values[0]<values[1]&&values[1]<values[2]);near(t.baseline,4);
+ t.sample(0,4,0,200);near(t.target(200),0);
 });

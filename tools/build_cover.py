@@ -92,7 +92,7 @@ def paint(frame,gallery,station,loading=None):
   p=OUT/s;digest['outputs'][s]={'size':list(Image.open(p).size),'bytes':p.stat().st_size,'sha256':sha(p)}
  if loading:
   load=Image.open(loading).convert('RGB');load.thumbnail((1280,720),Image.Resampling.LANCZOS);dst=ROOT/'dist/assets/loading.webp';load.save(dst,'WEBP',quality=83,method=5)
-  digest['loading']={'path':sourcepath(dst),'source':sourcepath(loading),'description':'V3 1,585 m residential street, resized directly from final native rider frame.','size':list(load.size),'sha256':sha(dst),'sourceSha256':sha(loading)}
+  digest['loading']={'path':sourcepath(dst),'source':sourcepath(loading),'description':'Residential street, resized directly from native rider frame.','size':list(load.size),'sha256':sha(dst),'sourceSha256':sha(loading)}
  (OUT/'artwork.json').write_text(json.dumps(digest,indent=2)+'\n')
  print(json.dumps(digest,indent=2))
 if __name__=='__main__':

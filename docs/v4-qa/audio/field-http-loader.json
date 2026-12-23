@@ -1,0 +1,1 @@
+{"passed":true,"method":"actual shipped ESM with HTTP origin, native OfflineAudioContext + actual PCM decode; not a physical browser/handset","sampleRequestsSuccessful":1,"samplesDecoded":18,"fallback":"HTTP 404","loadedRms":0.12237973545947314,"fallbackRms":0.11856333392883421,"loadedVsFallbackDifferenceRms":0.14197965785869968,"initialAudioUnlockedBeforeNetworkResponse":true}

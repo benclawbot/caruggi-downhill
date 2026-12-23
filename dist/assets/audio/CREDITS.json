@@ -1,0 +1,374 @@
+{
+  "license": "CC0 1.0",
+  "sampleRate": 24000,
+  "format": "Mono PCM16 little endian; playback mixed into the stereo game graph",
+  "lengthSeconds": 12.317,
+  "bytes": 591260,
+  "sha256": "6c6f6e83be3e2ff8847e6501ef3bf3976d1e2983230c368d9e252424f49c7268",
+  "sources": [
+    {
+      "id": "1282",
+      "title": "Bike on a road (MTB)",
+      "author": "Joseph Sardin",
+      "source": "https://bigsoundbank.com/bike-on-a-road-mtb-s1282.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1282.wav",
+      "version": "Author lossless BWF WAV",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "486b7ab569072d9a076e1965c1bbbe976a91b172ca23f02bcea6679d274bb994"
+    },
+    {
+      "id": "1284",
+      "title": "Bike on gravel (MTB) #1",
+      "author": "Joseph Sardin",
+      "source": "https://bigsoundbank.com/bike-on-gravel-mtb-1-s1284.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1284.wav",
+      "version": "Author lossless BWF WAV",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "3077882ac6e1fc5c3a39a82a81d015d8319943b48e3558be8a5887935e2e2f05"
+    },
+    {
+      "id": "0140",
+      "title": "Bicycle Rear Wheel",
+      "author": "Joseph Sardin",
+      "source": "https://bigsoundbank.com/bicycle-rear-wheel-s0140.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0140.wav",
+      "version": "Author lossless BWF WAV",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "8176acf0c3e850a5ad21289ec092fa41acf638de52b84217487121c9d53499f8"
+    },
+    {
+      "id": "1087",
+      "title": "Bike Brake #1",
+      "author": "Joseph Sardin",
+      "source": "https://bigsoundbank.com/bike-brake-1-s1087.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1087.wav",
+      "version": "Author lossless BWF WAV",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "75caa875ba929eb69f93030267a96a91ec5e271e5dbec8b79182e0e8e3751dee"
+    },
+    {
+      "id": "494321",
+      "title": "disc brake.wav",
+      "author": "stib",
+      "source": "https://freesound.org/people/stib/sounds/494321/",
+      "download": "https://cdn.freesound.org/previews/494/494321_470543-hq.mp3",
+      "version": "Public HQ MP3 player version; no API or original-download endpoint used",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "1f070f77a3ce4e91032b71cca135e1ebf84802a867d3ce02059b92ed09442598"
+    },
+    {
+      "id": "340183",
+      "title": "Brake_Gravel_High_Speed_OS.wav",
+      "author": "KevinDuffy1234",
+      "source": "https://freesound.org/people/KevinDuffy1234/sounds/340183/",
+      "download": "https://cdn.freesound.org/previews/340/340183_5769530-hq.mp3",
+      "version": "Public HQ MP3 player version; no API or original-download endpoint used",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "99679a2515415f48a681bed3f6de7e55b03494166e8a34165785284e389f6db9"
+    },
+    {
+      "id": "267918",
+      "title": "bike_thumps_front.wav",
+      "author": "ChemiCatz",
+      "source": "https://freesound.org/people/ChemiCatz/sounds/267918/",
+      "download": "https://cdn.freesound.org/previews/267/267918_59530-hq.mp3",
+      "version": "Public HQ MP3 player version; no API or original-download endpoint used",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "f31c190ccf863b4f77ca626f82f3b1dd3308c4f2e690ddbc15c3185f764f305e"
+    },
+    {
+      "id": "267916",
+      "title": "bike_thump3.wav",
+      "author": "ChemiCatz",
+      "source": "https://freesound.org/people/ChemiCatz/sounds/267916/",
+      "download": "https://cdn.freesound.org/previews/267/267916_59530-hq.mp3",
+      "version": "Public HQ MP3 player version; no API or original-download endpoint used",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "b959144b76ed3c21228e3b4998748409ca976345e17056df5bd2dcd4b10a4470"
+    },
+    {
+      "id": "267919",
+      "title": "bike_thump.wav",
+      "author": "ChemiCatz",
+      "source": "https://freesound.org/people/ChemiCatz/sounds/267919/",
+      "download": "https://cdn.freesound.org/previews/267/267919_59530-hq.mp3",
+      "version": "Public HQ MP3 player version; no API or original-download endpoint used",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "6dd8fe5bf71401f83bb5f01c20f14515d91ee2e79e026d57e8b1466075df67de"
+    },
+    {
+      "id": "267920",
+      "title": "bike_thump2.wav",
+      "author": "ChemiCatz",
+      "source": "https://freesound.org/people/ChemiCatz/sounds/267920/",
+      "download": "https://cdn.freesound.org/previews/267/267920_59530-hq.mp3",
+      "version": "Public HQ MP3 player version; no API or original-download endpoint used",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "fc46be103c77d06cda766e726657664300491466c9d705493859804b59214779"
+    }
+  ],
+  "edits": [
+    {
+      "cue": "asphalt",
+      "recording": "1282",
+      "inputStartSeconds": 23.52,
+      "inputLengthSeconds": 2.62,
+      "loopCrosslapSeconds": 0.18,
+      "eqHz": [
+        105,
+        4300
+      ],
+      "rms": 0.16221035733259725,
+      "peak": 0.5889241981714126,
+      "storedFrames": 58560
+    },
+    {
+      "cue": "loose",
+      "recording": "1284",
+      "inputStartSeconds": 8.9,
+      "inputLengthSeconds": 3.24,
+      "loopCrosslapSeconds": 0.24,
+      "eqHz": [
+        170,
+        5700
+      ],
+      "rms": 0.16173909034148562,
+      "peak": 0.83998465950339,
+      "storedFrames": 72000
+    },
+    {
+      "cue": "hub",
+      "recording": "0140",
+      "inputStartSeconds": 11.4,
+      "inputLengthSeconds": 1.52,
+      "loopCrosslapSeconds": 0.12,
+      "eqHz": [
+        430,
+        7600
+      ],
+      "rms": 0.11417427657214212,
+      "peak": 0.6193575805473464,
+      "storedFrames": 33600
+    },
+    {
+      "cue": "disc",
+      "recording": "494321",
+      "inputStartSeconds": 1.105,
+      "inputLengthSeconds": 1.21,
+      "loopCrosslapSeconds": 0.1,
+      "eqHz": [
+        235,
+        5200
+      ],
+      "rms": 0.1751944113933203,
+      "peak": 0.8439231771311503,
+      "storedFrames": 26640
+    },
+    {
+      "cue": "brakeBite",
+      "recording": "1087",
+      "inputStartSeconds": 0.232,
+      "inputLengthSeconds": 0.89,
+      "loopCrosslapSeconds": 0.095,
+      "eqHz": [
+        650,
+        4900
+      ],
+      "rms": 0.1870705366063575,
+      "peak": 0.5212951381821359,
+      "storedFrames": 19080
+    },
+    {
+      "cue": "skid",
+      "recording": "340183",
+      "inputStartSeconds": 9.64,
+      "inputLengthSeconds": 1.53,
+      "loopCrosslapSeconds": 0.115,
+      "eqHz": [
+        320,
+        6400
+      ],
+      "rms": 0.18656421173492543,
+      "peak": 0.8037223758654037,
+      "storedFrames": 33960
+    },
+    {
+      "cue": "front0",
+      "recording": "267918",
+      "inputStartSeconds": 0.151,
+      "inputLengthSeconds": 0.112,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        78,
+        3950
+      ],
+      "rms": 0.16149497493449277,
+      "peak": 0.7900207081476918,
+      "storedFrames": 2688
+    },
+    {
+      "cue": "front1",
+      "recording": "267918",
+      "inputStartSeconds": 3.828,
+      "inputLengthSeconds": 0.131,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        87,
+        4250
+      ],
+      "rms": 0.16748961404078136,
+      "peak": 0.769747692383519,
+      "storedFrames": 3144
+    },
+    {
+      "cue": "front2",
+      "recording": "267918",
+      "inputStartSeconds": 7.895,
+      "inputLengthSeconds": 0.129,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        85,
+        3950
+      ],
+      "rms": 0.16398256970062172,
+      "peak": 0.8118873394621265,
+      "storedFrames": 3096
+    },
+    {
+      "cue": "front3",
+      "recording": "267918",
+      "inputStartSeconds": 10.69,
+      "inputLengthSeconds": 0.155,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        90,
+        3800
+      ],
+      "rms": 0.15898436441835195,
+      "peak": 0.8219131581557377,
+      "storedFrames": 3720
+    },
+    {
+      "cue": "rear0",
+      "recording": "267916",
+      "inputStartSeconds": 0.294,
+      "inputLengthSeconds": 0.123,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        55,
+        2500
+      ],
+      "rms": 0.17920495346926438,
+      "peak": 0.759482544769192,
+      "storedFrames": 2952
+    },
+    {
+      "cue": "rear1",
+      "recording": "267919",
+      "inputStartSeconds": 0.308,
+      "inputLengthSeconds": 0.132,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        53,
+        2650
+      ],
+      "rms": 0.15920148945544774,
+      "peak": 0.8263490563350104,
+      "storedFrames": 3168
+    },
+    {
+      "cue": "rear2",
+      "recording": "267918",
+      "inputStartSeconds": 3.828,
+      "inputLengthSeconds": 0.14,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        48,
+        2300
+      ],
+      "rms": 0.1788685200999858,
+      "peak": 0.7763429732996406,
+      "storedFrames": 3360
+    },
+    {
+      "cue": "rear3",
+      "recording": "267918",
+      "inputStartSeconds": 10.69,
+      "inputLengthSeconds": 0.144,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        48,
+        2620
+      ],
+      "rms": 0.16987172828970587,
+      "peak": 0.8232250599572286,
+      "storedFrames": 3456
+    },
+    {
+      "cue": "land0",
+      "recording": "267916",
+      "inputStartSeconds": 0.292,
+      "inputLengthSeconds": 0.396,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        39,
+        6100
+      ],
+      "rms": 0.15457548635732699,
+      "peak": 0.9096760383274015,
+      "storedFrames": 9504
+    },
+    {
+      "cue": "land1",
+      "recording": "267919",
+      "inputStartSeconds": 0.147,
+      "inputLengthSeconds": 0.475,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        39,
+        6100
+      ],
+      "rms": 0.15952529076398625,
+      "peak": 0.9188896555030007,
+      "storedFrames": 11400
+    },
+    {
+      "cue": "rattle0",
+      "recording": "267920",
+      "inputStartSeconds": 0.323,
+      "inputLengthSeconds": 0.077,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        530,
+        5900
+      ],
+      "rms": 0.14162210063387656,
+      "peak": 0.713232759915474,
+      "storedFrames": 1848
+    },
+    {
+      "cue": "rattle1",
+      "recording": "267920",
+      "inputStartSeconds": 0.467,
+      "inputLengthSeconds": 0.095,
+      "loopCrosslapSeconds": 0,
+      "eqHz": [
+        630,
+        5600
+      ],
+      "rms": 0.1511455486211901,
+      "peak": 0.6658219093062929,
+      "storedFrames": 2280
+    }
+  ]
+}

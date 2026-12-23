@@ -1,5 +1,6 @@
 import * as T from '../vendor/three.module.min.js';
 import {clamp} from './mesh.js';
+import {BRAKE_KEYS,brakeHandPose,brakeTravel} from './brake-hand.js';
 const PI=Math.PI,TAU=2*PI,vec=a=>new T.Vector3(...a),up=new T.Vector3(0,1,0),X=new T.Vector3(1,0,0);
 const lerp=(a,b,t)=>a+(b-a)*t;const valAccel=a=>Number.isFinite(a)?clamp(a,-10,10):0;
 const curve=pts=>new T.CatmullRomCurve3(pts.map(p=>vec(p.slice(0,3))),false,'centripetal',.5);
@@ -47,6 +48,7 @@ export class Cockpit{
  const cloth=material('glove',.88,.005,.73),alloy=material('metal',.34,.32,.19),paint=material('paint',.43,.19,.43),
        rubber=material('rubber',.83,.01,.63),machine=material(null,.31,.36),plastic=material(null,.57,.045),finish=material('glove',.65,.015,.35);
  const add=(parent,geo,ma,color,at=[0,0,0])=>{const o=new T.Mesh(geo,ma);o.position.fromArray(at);o.userData.tint=color;parent.add(o);return o;};
+ const moving=(parent,build,ma,col,side,id)=>{const keys=[];let original;for(let i=0;i<=BRAKE_KEYS;i++){const geo=build(brakeHandPose(i/BRAKE_KEYS));keys.push({p:geo.attributes.position.array,n:geo.attributes.normal.array});if(i===0)original=geo;else geo.dispose();}const o=add(parent,original,ma,col);o.userData.brake={keys,id,side};return o;};
  const cylinder=(p,a,b,r1,r2,ma,col,k=14)=>{const A=vec(a),B=vec(b),v=B.clone().sub(A),l=v.length(),o=add(p,scaleUV(new T.CylinderGeometry(r2,r1,l,k),TAU*(r1+r2)*.5,l),ma,col,A.clone().lerp(B,.5).toArray());o.quaternion.setFromUnitVectors(up,v.normalize());return o};
  const pipe=(parent,pts,r,ma,col,n=15,rad=7)=>add(parent,swept(pts.map(q=>[...q,r]),n,rad),ma,col);
  const cable=(p,pts,ma,col,n=15,r=7)=>add(p,swept(pts,n,r),ma,col);
@@ -92,8 +94,11 @@ export class Cockpit{
   cylinder(g,[s*.291,.021,.015],[s*.302,.0217,.018],.023,.021,alloy,0xa4a596,14);
   cylinder(g,[s*.468,.0278,.058],[s*.479,.029,.060],.024,.0215,alloy,0x83877f,14);
   ell(g,[s*.276,.000,-.021],[.032,.021,.038],alloy,0x6e7468,[.22,s*.26,0]);
-  const lever=[[s*.274,-.003,-.039,.010],[s*.298,-.005,-.056,.009],[s*.326,-.009,-.068,.008],[s*.366,-.012,-.065,.0065],[s*.381,-.008,-.053,.0042]];
-  cable(g,lever,alloy,0xb6b6a8,16,8);
+  // Pivot bolt remains still; blade and fingertip move in lockstep without
+  // transforming the grip, the housing, the hydraulic line, or the wrist.
+  cylinder(g,[s*.274,-.014,-.039],[s*.274,.006,-.039],.0076,.0077,machine,0x9da9a5,12);
+  cylinder(g,[s*.274,.006,-.039],[s*.274,.0068,-.039],.0030,.0030,plastic,0x48514d,6);
+  moving(g,p=>swept(p.lever.map(([x,y,z,r])=>[s*x,y,z,r]),20,8),alloy,0xbec2b6,s,'blade');
  }
  // One long hose descends the left fork; the shorter shifter housing dives
  // toward the frame. Their silhouettes are intentionally not mirrored hoops.
@@ -121,12 +126,13 @@ export class Cockpit{
   // bar at staggered lengths. Each has a separate knuckle and palm-side tip.
   const digits=[[.352,.0168,.067,.0060,-.051],[.377,.0175,.071,.016,.024],[.402,.0172,.073,.028,.036],[.425,.0155,.075,.035,.049]];
   for(let j=0;j<4;j++){const [x,w,z0,zm,tip]=digits[j],isIndex=j===0,y=.044-(j===3?.004:0);
-   const spine=isIndex?[[x+.008,y-.004,z0+.014,w*.83,w*.73],[x+.002,y+.011,z0-.001,w,w*.90],[x-.002,y+.011,.040,w*.93,w*.80],[x-.009,y+.006,.019,w*.87,w*.77],[x-.014,.034,-.008,w*.77,w*.68],[x-.013,.014,tip,w*.59,w*.55],[x-.010,-.001,tip-.008,w*.24,w*.20]]:
+   const spine=isIndex?brakeHandPose(0).spine:
     [[x+.005,y-.004,z0+.012,w*.88,w*.67],[x+.001,y+.011,z0-.003,w,w*.91],[x-.0005,y+.013,zm+.012,w*.93,w*.79],[x-.002,y+.004,zm-.001,w*.90,w*.77],[x-.001,.024,tip-.014,w*.80,w*.73],[x+.002,.008,tip-.011,w*.67,w*.60],[x+.005,-.002,tip+.003,w*.34,w*.36]];
-   C(spine,cloth,A.shell,17,10);
+   if(isIndex){const f=moving(g,p=>swept(pos(p.spine),24,10),cloth,A.shell,s,'index');f.userData.fingerPaint={pad:A.palm,knuckle:A.kn};}
+   else {const finger=C(spine,cloth,A.shell,17,10);finger.userData.holdDigit={side:s,digit:j};}
    // Flush flexible knuckle patch, separated by recessed dark seams rather than white end caps.
    const kn=spine[1];C([[x+.004,kn[1]+.008,kn[2]+.010,w*.49,.003],[x+.002,kn[1]+.014,kn[2]+.002,w*.76,.0047],[x,kn[1]+.013,kn[2]-.010,w*.69,.004],[x-.002,kn[1]+.009,kn[2]-.016,w*.39,.002]],finish,A.kn,9,8);
-   const tail=spine.slice(-3).map((v,i)=>[v[0],v[1]-.002,v[2]-.001,v[3]*1.009,v[4]*1.016]);C(tail,cloth,A.palm,7,8);
+   if(!isIndex){const tail=spine.slice(-3).map(v=>[v[0],v[1]-.002,v[2]-.001,v[3]*1.009,v[4]*1.016]);C(tail,cloth,A.palm,7,8);}
    line([[x-w*.72,y+.016,z0-.004],[x-w*.75,y+.012,z0+.010],[x-w*.71,y+.004,z0+.018]],.00135,cloth,A.panel,7);
   }
   // Back-of-hand flank and restrained original two-chevron stitch details.
@@ -143,6 +149,7 @@ export class Cockpit{
  this._anchor=vec([0,-.091,-.155]);this._base=g.position.clone();this._pivot0=this._anchor.clone().applyEuler(g.rotation);this._pv=new T.Vector3();
  this.eye.position.set(-.023,.003,.004);
  for(const pg of [wheel,this.forks,this.sleeves,g,this.frame])mergeStatic(pg);
+ this._brakeMeshes=g.userData.brakeMeshes||[];this.brakePose=0;
  g.updateMatrix();this._neutralSteer.copy(g.matrix);this._forearmMx=new T.Matrix4();this._invQ=new T.Quaternion();
  this._arms=this.sleeves.children.map(o=>{const geo=o.geometry,P=geo.attributes.position,N=geo.attributes.normal;const w=new Float32Array(P.count);
  for(let i=0;i<w.length;i++){let t=clamp((P.getZ(i)-.160)/.161,0,1);w[i]=t*t*(3-2*t);}
@@ -171,6 +178,14 @@ export class Cockpit{
    pp[j]=x+t*(e[0]*x+e[4]*y+e[8]*z+e[12]-x);pp[j+1]=y+t*(e[1]*x+e[5]*y+e[9]*z+e[13]-y);pp[j+2]=z+t*(e[2]*x+e[6]*y+e[10]*z+e[14]-z);
    x=b.n[j];y=b.n[j+1];z=b.n[j+2];nn[j]=x+t*(e[0]*x+e[4]*y+e[8]*z-x);nn[j+1]=y+t*(e[1]*x+e[5]*y+e[9]*z-y);nn[j+2]=z+t*(e[2]*x+e[6]*y+e[10]*z-z);}
    b.P.needsUpdate=true;b.N.needsUpdate=true;}}
+ _setBrake(raw){const b=brakeTravel(raw);if(Math.abs(b-this.brakePose)<.00014&&b!==0&&b!==1||b===this.brakePose)return;this.brakePose=b;
+  const v=b*BRAKE_KEYS,k=Math.min(BRAKE_KEYS-1,Math.floor(v)),t=v-k;
+  // Only four small vertex ranges are touched, in the EXISTING material batches.
+  // Updating direct attributes works identically on the PBR and Canvas2D paths.
+  for(const {P,N,ranges} of this._brakeMeshes){P.clearUpdateRanges();N.clearUpdateRanges();for(const {base,keys} of ranges){
+   const a=keys[k],z=keys[k+1];for(let j=0;j<a.p.length;j++){P.array[base+j]=a.p[j]+(z.p[j]-a.p[j])*t;N.array[base+j]=a.n[j]+(z.n[j]-a.n[j])*t;}
+   P.addUpdateRange(base,a.p.length);N.addUpdateRange(base,a.n.length);
+  }P.needsUpdate=true;N.needsUpdate=true;}}
  draw(r,st,time,quality,motion=1,head=null){const steer=st.steer||0,bike=st.bikeRoll??st.lean??0;
   const steerAngle=Number.isFinite(st.steerAngle)?st.steerAngle:steer*.156,roll=head?.headRoll??bike*.24,speed=st.flowSpeed??st.speed??0;
   const fork=clamp(st.forkTravel??(st.suspension||0),-.085,.15),rear=st.rearTravel||0,heave=st.headHeave||0;
@@ -182,7 +197,7 @@ export class Cockpit{
   const eyeAbove= head?( .055+.094*tight+.036*clamp((speed-2)/13,0,1))*wide:0;
   if(this._offAxis!==undefined){this.eye.projectionMatrix.elements[9]=this._offAxis-eyeAbove*.98;this.eye.projectionMatrixInverse.copy(this.eye.projectionMatrix).invert();}
   this.steer.rotation.set(.19,-clamp(steerAngle,-.45,.45),0,'YXZ');this.steer.position.copy(this._base).add(this._pivot0).sub(this._pv.copy(this._anchor).applyQuaternion(this.steer.quaternion));
-  this._elbows();
+  this._elbows();this._setBrake(st.brake);
   // The frame leans into the corner; the helmet mostly stays level. The bar is
   // rendered in relative coordinates rather than rolling an entire screen.
   const relRoll=clamp(bike-roll,-.72,.72),bikePitch=st.bikePitch??st.pitch??0,grade=head?.grade??bikePitch;
@@ -202,10 +217,13 @@ export class Cockpit{
 }
 function mergeStatic(group){
  const by=new Map();for(const obj of [...group.children]){if(!obj.isMesh)continue;obj.updateMatrix();const geom=obj.geometry.clone().applyMatrix4(obj.matrix),m=obj.material;
- let b=by.get(m);if(!b)by.set(m,b={pos:[],norm:[],uv:[],col:[],ix:[]});const base=b.pos.length/3;
+ let b=by.get(m);if(!b)by.set(m,b={pos:[],norm:[],uv:[],col:[],ix:[],brakes:[],holds:[]});const base=b.pos.length/3;
+ if(obj.userData.holdDigit)b.holds.push({base,count:geom.attributes.position.count,firstIndex:b.ix.length,indexCount:geom.index.count,...obj.userData.holdDigit});
+ if(obj.userData.brake)b.brakes.push({base:base*3,...obj.userData.brake});
  for(const [a,key] of [['position','pos'],['normal','norm'],['uv','uv']]){const q=geom.attributes[a];if(q)for(const v of q.array)b[key].push(v);}
- const tint=new T.Color(obj.userData.tint??0xffffff);const ns=geom.attributes.normal;for(let i=0;i<geom.attributes.position.count;i++){const a=.79+.21*clamp(.56+.44*ns.getY(i)+.14*ns.getZ(i),0,1);b.col.push(tint.r*a,tint.g*a,tint.b*a);}
+ const tint=new T.Color(obj.userData.tint??0xffffff),fp=obj.userData.fingerPaint,underside=fp?new T.Color(fp.pad):null,knuckle=fp?new T.Color(fp.knuckle):null,shade=new T.Color();const ns=geom.attributes.normal;for(let i=0;i<geom.attributes.position.count;i++){const a=.79+.21*clamp(.56+.44*ns.getY(i)+.14*ns.getZ(i),0,1);
+  if(fp){const t=Math.floor(i/11)/24,sn=Math.sin((i%11)/10*TAU),pad=clamp((t-.625)*5.2,0,1)*clamp((sn+.12)*1.35,0,1),ridge=clamp(1-Math.abs(t-.50)*8.6,0,1)*clamp(-sn,0,1)*.64;shade.copy(tint).lerp(knuckle,ridge).lerp(underside,pad);b.col.push(shade.r*a,shade.g*a,shade.b*a);}else b.col.push(tint.r*a,tint.g*a,tint.b*a);}
  if(geom.index){for(let i of geom.index.array)b.ix.push(base+i)}else{for(let i=0;i<geom.attributes.position.count;i++)b.ix.push(base+i);}
  geom.dispose();obj.geometry.dispose();group.remove(obj);}
- for(const [m,b] of by){const geo=new T.BufferGeometry();for(const [n,key,l] of [['position','pos',3],['normal','norm',3],['uv','uv',2],['color','col',3]])geo.setAttribute(n,new T.Float32BufferAttribute(b[key],l));geo.setIndex(b.ix);geo.computeBoundingSphere();group.add(new T.Mesh(geo,m));}
+ for(const [m,b] of by){const geo=new T.BufferGeometry();for(const [n,key,l] of [['position','pos',3],['normal','norm',3],['uv','uv',2],['color','col',3]])geo.setAttribute(n,new T.Float32BufferAttribute(b[key],l));geo.setIndex(b.ix);geo.userData.holdDigits=b.holds;geo.computeBoundingSphere();if(b.brakes.length){const P=geo.attributes.position,N=geo.attributes.normal;P.setUsage(T.DynamicDrawUsage);N.setUsage(T.DynamicDrawUsage);(group.userData.brakeMeshes||=[]).push({P,N,ranges:b.brakes});geo.boundingSphere.radius+=.045;}group.add(new T.Mesh(geo,m));}
 }

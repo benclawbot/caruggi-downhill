@@ -1,6 +1,6 @@
 {
   "name": "caruggi-downhill",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "private": true,
   "type": "module",
   "description": "First-person urban downhill mountain-bike time trial through Genoa-inspired Ligurian streets.",

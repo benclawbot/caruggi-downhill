@@ -1,0 +1,568 @@
+{
+  "fingerprint": {
+    "course.mjs": "df763b3ca54afeb8471626302d18cae1e83fd610ce3e4f6b838819202abcd446",
+    "js/mesh.js": "f14255be0046c9f9adb6867e6726e523f31d049f4c1fe7f6a91dcc90f9802e41",
+    "js/world.js": "0d3c7d061fea27c062e4df620c3164a61f8a33522825a9950985e4ab93295ef5",
+    "js/building-kit.js": "4dd9e8f21c3b831aa133769f8c56815f4433512314495cd9d90546d81a167999",
+    "js/closed-buildings.js": "d6feae540159dd3f84f98e929be1ced9486c1ab1136603e3ca47aa1ec533acc4",
+    "js/street-detail.js": "7f83339c0f3c76db478ab5d40c7fb9184ef40b226493d6b266064215d0fc3353",
+    "js/surface-detail.js": "f136c09ceae05f250f351da78eabf7305ae4d877ce1010938ef8b3d7e8a6ebf5",
+    "js/landmarks.js": "927dbce0293e76bb27cac24dec95c78dae4091f8dc634f0a26cf2e2a354c2b1e"
+  },
+  "measurement": "Built-game scene, not a measured physical survey of Genoa. Authored near facades only; dedicated landmark, wall and prop envelopes are checked separately in tests/architecture-v2.test.mjs. Heights in bank-relative metres. Rebuilt per parcel; intersects full triangles against 0.5 m route cross-sections from 8 cm to 2.35 m above riding surface; examines 16 m past both parcel ends to catch projecting corners, shutters, slabs and downpipes.",
+  "totals": {
+    "buildings": 245,
+    "openings": 2555,
+    "doors": 245,
+    "shutters": 4846,
+    "tiltedPanels": 276,
+    "hinges": 5462,
+    "balconies": 224
+  },
+  "clearanceTriangles": 262712,
+  "qualifiedSections": 40574,
+  "authoredGeometrySlots": [
+    "brick",
+    "door",
+    "farFacade",
+    "flagstone",
+    "glass",
+    "metal",
+    "paint",
+    "painted_shutter",
+    "plaster",
+    "plaster_spalled",
+    "roof",
+    "stair",
+    "stone",
+    "wear",
+    "window_inset",
+    "wood"
+  ],
+  "allSceneSlots": [
+    "asphalt",
+    "brick",
+    "cobble",
+    "creuza",
+    "creuza_lane",
+    "crowd",
+    "dirt",
+    "door",
+    "farFacade",
+    "flagstone",
+    "foliage",
+    "glass",
+    "glove",
+    "label",
+    "mark",
+    "metal",
+    "net",
+    "paint",
+    "painted_shutter",
+    "plain",
+    "plaster",
+    "plaster_spalled",
+    "plywood",
+    "roof",
+    "rubber",
+    "rubble_wall",
+    "stair",
+    "stair_nose",
+    "stone",
+    "terraceStone",
+    "wear",
+    "window",
+    "window_inset",
+    "wood"
+  ],
+  "chunkCount": 56,
+  "largestChunk": {
+    "station": 1680,
+    "houses": 8,
+    "triangles": 17504,
+    "drawGroups": 19
+  },
+  "perSector": [
+    {
+      "id": "lanterna",
+      "name": "Terrazza del Righi",
+      "range": [
+        0,
+        96
+      ],
+      "buildings": 3,
+      "openings": 24,
+      "doors": 3,
+      "shutters": 47,
+      "tiltedPanels": 4,
+      "hinges": 84,
+      "balconies": 0,
+      "handDressedReaches": [
+        [
+          88,
+          96,
+          -1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 0.954,
+        "station": 78.5,
+        "material": "painted_shutter",
+        "parcel": [
+          70.03,
+          79.94,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "simone",
+      "name": "Salita Superiore San Simone",
+      "range": [
+        96,
+        365
+      ],
+      "buildings": 20,
+      "openings": 195,
+      "doors": 20,
+      "shutters": 369,
+      "tiltedPanels": 19,
+      "hinges": 416,
+      "balconies": 13,
+      "handDressedReaches": [
+        [
+          96,
+          188,
+          -1
+        ],
+        [
+          192,
+          264,
+          1
+        ],
+        [
+          267,
+          346,
+          -1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 0.66,
+        "station": 362,
+        "material": "painted_shutter",
+        "parcel": [
+          360.02,
+          364.94,
+          1
+        ]
+      }
+    },
+    {
+      "id": "pratone",
+      "name": "Il Pratone",
+      "range": [
+        365,
+        517
+      ],
+      "buildings": 0,
+      "openings": 0,
+      "doors": 0,
+      "shutters": 0,
+      "tiltedPanels": 0,
+      "hinges": 0,
+      "balconies": 0,
+      "handDressedReaches": [],
+      "minFacadeMargin": null
+    },
+    {
+      "id": "chiodo",
+      "name": "Via Domenico Chiodo",
+      "range": [
+        517,
+        798
+      ],
+      "buildings": 46,
+      "openings": 437,
+      "doors": 46,
+      "shutters": 836,
+      "tiltedPanels": 45,
+      "hinges": 1038,
+      "balconies": 32,
+      "handDressedReaches": [
+        [
+          567,
+          628,
+          -1
+        ],
+        [
+          768,
+          798,
+          1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 0.756,
+        "station": 736,
+        "material": "painted_shutter",
+        "parcel": [
+          730.02,
+          739.94,
+          1
+        ]
+      }
+    },
+    {
+      "id": "cavallo",
+      "name": "Salita Emanuele Cavallo",
+      "range": [
+        798,
+        953
+      ],
+      "buildings": 18,
+      "openings": 187,
+      "doors": 18,
+      "shutters": 357,
+      "tiltedPanels": 18,
+      "hinges": 428,
+      "balconies": 8,
+      "handDressedReaches": [
+        [
+          798,
+          799,
+          1
+        ],
+        [
+          890,
+          916,
+          -1
+        ],
+        [
+          952,
+          953,
+          1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 0.85,
+        "station": 905.5,
+        "material": "painted_shutter",
+        "parcel": [
+          900.02,
+          909.94,
+          1
+        ]
+      }
+    },
+    {
+      "id": "gerolamo",
+      "name": "Salita Superiore San Gerolamo",
+      "range": [
+        953,
+        1262
+      ],
+      "buildings": 10,
+      "openings": 127,
+      "doors": 10,
+      "shutters": 237,
+      "tiltedPanels": 12,
+      "hinges": 220,
+      "balconies": 8,
+      "handDressedReaches": [
+        [
+          953,
+          1040,
+          1
+        ],
+        [
+          978,
+          1060,
+          -1
+        ],
+        [
+          1040,
+          1128,
+          1
+        ],
+        [
+          1117,
+          1174,
+          -1
+        ],
+        [
+          1177,
+          1205,
+          -1
+        ],
+        [
+          1243,
+          1259,
+          1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 0.76,
+        "station": 1169,
+        "material": "painted_shutter",
+        "parcel": [
+          1160.03,
+          1169.94,
+          1
+        ]
+      }
+    },
+    {
+      "id": "costa",
+      "name": "Via Lorenzo Costa",
+      "range": [
+        1262,
+        1463
+      ],
+      "buildings": 34,
+      "openings": 316,
+      "doors": 34,
+      "shutters": 601,
+      "tiltedPanels": 36,
+      "hinges": 750,
+      "balconies": 27,
+      "handDressedReaches": [],
+      "minFacadeMargin": {
+        "metres": 0.706,
+        "station": 1291,
+        "material": "painted_shutter",
+        "parcel": [
+          1290.03,
+          1299.94,
+          1
+        ]
+      }
+    },
+    {
+      "id": "castelletto",
+      "name": "Verso Castelletto",
+      "range": [
+        1463,
+        1658
+      ],
+      "buildings": 27,
+      "openings": 213,
+      "doors": 27,
+      "shutters": 401,
+      "tiltedPanels": 24,
+      "hinges": 564,
+      "balconies": 14,
+      "handDressedReaches": [
+        [
+          1463,
+          1518,
+          -1
+        ],
+        [
+          1520,
+          1582,
+          1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 0.638,
+        "station": 1587,
+        "material": "painted_shutter",
+        "parcel": [
+          1580.03,
+          1589.94,
+          1
+        ]
+      }
+    },
+    {
+      "id": "villa",
+      "name": "Piazza Goffredo Villa",
+      "range": [
+        1658,
+        1797
+      ],
+      "buildings": 23,
+      "openings": 327,
+      "doors": 23,
+      "shutters": 618,
+      "tiltedPanels": 35,
+      "hinges": 520,
+      "balconies": 56,
+      "handDressedReaches": [
+        [
+          1762,
+          1797,
+          -1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 3.887,
+        "station": 1736,
+        "material": "painted_shutter",
+        "parcel": [
+          1730.03,
+          1739.94,
+          1
+        ]
+      }
+    },
+    {
+      "id": "carbonara",
+      "name": "Corso Carbonara",
+      "range": [
+        1797,
+        1888
+      ],
+      "buildings": 17,
+      "openings": 188,
+      "doors": 17,
+      "shutters": 353,
+      "tiltedPanels": 23,
+      "hinges": 356,
+      "balconies": 14,
+      "handDressedReaches": [
+        [
+          1797,
+          1800,
+          -1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 0.802,
+        "station": 1859,
+        "material": "painted_shutter",
+        "parcel": [
+          1853.36,
+          1866.61,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "incarnazione",
+      "name": "Salita dell’Incarnazione",
+      "range": [
+        1888,
+        1933
+      ],
+      "buildings": 8,
+      "openings": 96,
+      "doors": 8,
+      "shutters": 183,
+      "tiltedPanels": 16,
+      "hinges": 232,
+      "balconies": 5,
+      "handDressedReaches": [
+        [
+          1932,
+          1933,
+          -1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 0.402,
+        "station": 1891,
+        "material": "painted_shutter",
+        "parcel": [
+          1888.03,
+          1898.61,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "turchine",
+      "name": "Salita delle Monache Turchine",
+      "range": [
+        1933,
+        1997
+      ],
+      "buildings": 11,
+      "openings": 133,
+      "doors": 11,
+      "shutters": 248,
+      "tiltedPanels": 13,
+      "hinges": 206,
+      "balconies": 22,
+      "handDressedReaches": [
+        [
+          1933,
+          1956,
+          -1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 0.853,
+        "station": 1933,
+        "material": "wear",
+        "parcel": [
+          1920.03,
+          1932.94,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "nicolosio",
+      "name": "Salita San Nicolosio",
+      "range": [
+        1997,
+        2149
+      ],
+      "buildings": 21,
+      "openings": 211,
+      "doors": 21,
+      "shutters": 406,
+      "tiltedPanels": 20,
+      "hinges": 500,
+      "balconies": 9,
+      "handDressedReaches": [
+        [
+          2022,
+          2050,
+          1
+        ],
+        [
+          2080,
+          2122,
+          -1
+        ]
+      ],
+      "minFacadeMargin": {
+        "metres": 0.5,
+        "station": 2020.5,
+        "material": "painted_shutter",
+        "parcel": [
+          2020.03,
+          2029.94,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "zecca",
+      "name": "Largo della Zecca",
+      "range": [
+        2149,
+        2200
+      ],
+      "buildings": 7,
+      "openings": 101,
+      "doors": 7,
+      "shutters": 190,
+      "tiltedPanels": 11,
+      "hinges": 148,
+      "balconies": 16,
+      "handDressedReaches": [],
+      "minFacadeMargin": {
+        "metres": 0.877,
+        "station": 2149,
+        "material": "wear",
+        "parcel": [
+          2139.36,
+          2148.94,
+          1
+        ]
+      }
+    }
+  ]
+}

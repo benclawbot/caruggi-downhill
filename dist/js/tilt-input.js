@@ -25,6 +25,7 @@ export class TiltSteering{
   if(this.calibrating)this.baseline=raw;
   return true;
  }
+ hasNeutral(angle){return !this.calibrating&&finite(this.baseline)&&this.angle===normalizedAngle(angle)}
  hasReading(now,maxAge=2000){return finite(this.raw)&&now-this.last<=maxAge}
  finishCalibration(now){if(!this.hasReading(now,3500))return false;this.baseline=this.raw;this.calibrating=false;this.value=0;return true}
  target(now){
@@ -48,3 +49,10 @@ export async function requestMotionPermission(OrientationEvent){
  if(typeof OrientationEvent.requestPermission!=='function')return 'granted';
  try{return await OrientationEvent.requestPermission() === 'granted'?'granted':'denied'}catch{return 'denied'}
 }
+
+export function sensitivityPercent(value,legacy='standard'){
+ if(typeof value==='number'&&Number.isFinite(value))return clamp(Math.round(value),0,100);
+ return ({relaxed:9,standard:50,sensitive:82})[legacy]??50;
+}
+export function tiltFullAngle(percent){return 34-.22*sensitivityPercent(percent)}
+export function steeringGain(percent){return .55+.009*sensitivityPercent(percent)}

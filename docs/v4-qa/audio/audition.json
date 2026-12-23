@@ -1,0 +1,99 @@
+{
+  "source": "The V3 graph, V4 procedural fallback and field-recorded V4 graph are driven by the same actual run. Excerpt 1 = brake on stairs; excerpt 2 = approach, takeoff, air, touchdown. 11 ms cut fades; constant gain applied to each entire A/B half and no compression in the comparison mix.",
+  "targetForEachHalfLUFS": -19.0,
+  "gainDBByHalf": [
+    -4.4399999999999995,
+    -2.879999999999999
+  ],
+  "beforeRaw": {
+    "input_i": "-14.56",
+    "input_tp": "-2.81",
+    "input_lra": "0.70",
+    "input_thresh": "-24.56",
+    "output_i": "-19.01",
+    "output_tp": "-7.25",
+    "output_lra": "0.80",
+    "output_thresh": "-29.01",
+    "normalization_type": "dynamic",
+    "target_offset": "0.01"
+  },
+  "afterRaw": {
+    "input_i": "-16.12",
+    "input_tp": "-2.71",
+    "input_lra": "1.60",
+    "input_thresh": "-26.12",
+    "output_i": "-19.45",
+    "output_tp": "-5.91",
+    "output_lra": "1.20",
+    "output_thresh": "-29.45",
+    "normalization_type": "dynamic",
+    "target_offset": "0.45"
+  },
+  "syntheticVsRecordings": {
+    "file": "v4-synthetic-vs-recordings.mp3",
+    "syntheticRMSMatchedGainDB": -5.4,
+    "syntheticRaw": {
+      "input_i": "-13.60",
+      "input_tp": "-1.28",
+      "input_lra": "1.40",
+      "input_thresh": "-23.60",
+      "output_i": "-19.39",
+      "output_tp": "-7.05",
+      "output_lra": "1.10",
+      "output_thresh": "-29.39",
+      "normalization_type": "dynamic",
+      "target_offset": "0.39"
+    },
+    "synthetic": [
+      0,
+      6.345
+    ],
+    "field": [
+      7.065,
+      13.41
+    ]
+  },
+  "sectionsSec": {
+    "V3": [
+      0,
+      6.345
+    ],
+    "gap": [
+      6.345,
+      7.065
+    ],
+    "V4": [
+      7.065,
+      13.41
+    ]
+  },
+  "files": {
+    "v3-v4-bike-foley-comparison.mp3": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "13.440000",
+      "decoded_iLUFS": "-19.30",
+      "decoded_truePeakDBTP": "-5.86",
+      "sha256": "6c6e655507eacc02238162d208ff23ede19f8048ca7cf52bc96387d0514167f0"
+    },
+    "v4-bike-foley.mp3": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "6.384000",
+      "decoded_iLUFS": "-19.27",
+      "decoded_truePeakDBTP": "-5.86",
+      "sha256": "b9ddc151fbcfca75d0f1962ed004ba64b28122ca5db7be326352c524cc810849"
+    },
+    "v4-synthetic-vs-recordings.mp3": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "13.440000",
+      "decoded_iLUFS": "-19.24",
+      "decoded_truePeakDBTP": "-5.86",
+      "sha256": "cc4711a8a4b2e80e5967762575df2a64b0ae19696010c0e095a5c8084ddb8150"
+    }
+  }
+}

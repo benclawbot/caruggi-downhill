@@ -5,7 +5,10 @@ const cc=new Map();function color(v){if(Array.isArray(v))return v;if(!cc.has(v))
 export class Batch{
  constructor(){this.b=new Map()}
  quad(k,a,b,c,d,col=0xffffff,uv=null,sh=null){let g=this.b.get(k);if(!g)this.b.set(k,g={p:[],n:[],uv:[],c:[],i:[]});if(![a,b,c,d].every(p=>p.every(Number.isFinite)))return;
- const norm=unit(cross(sub(b,a),sub(d,a))), cs=color(col),at=g.p.length/3;let u=uv||[0,0,1,0,1,1,0,1]; const vs=[a,b,c,d];for(let i=0;i<4;i++){g.p.push(...vs[i]);g.n.push(...norm);g.uv.push(u[i*2],u[i*2+1]);let l=sh?sh[i]:1;g.c.push(cs[0]*l,cs[1]*l,cs[2]*l)}g.i.push(at,at+1,at+2,at,at+2,at+3)}
+ const ab=sub(b,a),ac=sub(c,a),ad=sub(d,a),n0=cross(ab,ac),n1=cross(ac,ad),q0=dot(n0,n0)>1e-19,q1=dot(n1,n1)>1e-19;
+ if(!q0&&!q1)return;let ref=cross(ab,ad);if(dot(ref,ref)<1e-19)ref=q0?n0:n1;
+ const norm=unit(ref), cs=color(col),at=g.p.length/3;let u=uv||[0,0,1,0,1,1,0,1]; const vs=[a,b,c,d];for(let i=0;i<4;i++){g.p.push(...vs[i]);g.n.push(...norm);g.uv.push(u[i*2],u[i*2+1]);let l=sh?sh[i]:1;g.c.push(cs[0]*l,cs[1]*l,cs[2]*l)}if(q0)g.i.push(at,at+1,at+2);if(q1)g.i.push(at,at+2,at+3)}
+ tri(k,a,b,c,col=0xffffff,uv=null,shade=null){const norm0=cross(sub(b,a),sub(c,a));if(![a,b,c].every(p=>p.every(Number.isFinite))||dot(norm0,norm0)<1e-19)return;let g=this.b.get(k);if(!g)this.b.set(k,g={p:[],n:[],uv:[],c:[],i:[]});const at=g.p.length/3,n=unit(norm0),rgb=color(col),tex=uv||[0,0,1,0,0,1];[a,b,c].forEach((p,i)=>{g.p.push(...p);g.n.push(...n);g.uv.push(tex[2*i],tex[2*i+1]);const f=shade?shade[i]:1;g.c.push(rgb[0]*f,rgb[1]*f,rgb[2]*f)});g.i.push(at,at+1,at+2)}
  box(k,o,rx,uy,fz,col,tex=1,ao=true){const a=mul(rx,-1),b=mul(uy,-1),c=mul(fz,-1),p=(r,u,f)=>add(o,add(r,add(u,f))); const x=Math.max(.01,Math.hypot(...rx)*2/tex),y=Math.max(.01,Math.hypot(...uy)*2/tex),z=Math.max(.01,Math.hypot(...fz)*2/tex),uv=(x,y)=>[0,0,x,0,x,y,0,y]; let l=ao?[.78,.80,1,1]:null;
  const q=(v,w,h,shade=l)=>this.quad(k,...v,col,uv(w,h),shade);
  q([p(a,b,c),p(rx,b,c),p(rx,uy,c),p(a,uy,c)],x,y);

@@ -1,0 +1,8 @@
+{
+  "872.7": {"name":"tight hairpin, outer upper corner","eye":[13,10,15],"at":[6,-1,5.0],"fov":69},
+  "884.8": {"name":"second hairpin shell","eye":[-15,4,13],"at":[-5,-1,5.0],"fov":69},
+  "1198.1": {"name":"salmon townhouse, rear and roof","eye":[13,4.8,8.7],"at":[4.6,-0.7,2.4],"fov":70},
+  "1198.2": {"name":"salmon townhouse, end and return","eye":[9.1,12.3,7.5],"at":[4.2,0.1,2.2],"fov":67},
+  "2199": {"name":"terminus east gable and roof","eye":[32,32,21],"at":[17,25,9],"fov":64},
+  "2200": {"name":"terminus oblique from west","eye":[-39,32,22],"at":[-22,24,8],"fov":63}
+}

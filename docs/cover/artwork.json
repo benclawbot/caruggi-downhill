@@ -3,9 +3,9 @@
   "stationMetres": 735,
   "sector": "Via Domenico Chiodo",
   "capture": "egl-0735.jpg",
-  "captureSha256": "a928a41b25efd0a884ec1ebabccbff0891862e1862bc7432ee2d7f519f4a568b",
+  "captureSha256": "2b1139d40d9588f73ab367249b3d901238bb5c7d0527bc0270de23a5b4bd7454",
   "gallerySource": "egl-1710.jpg",
-  "gallerySourceSha256": "a3c3ee84ff4b17159e3d3b89c02f96d0287b6bd78e193eb614445f43ab76d5b9",
+  "gallerySourceSha256": "46cd45988f11ce1fdaea5338a2bf5d3076017da994327c43b7181119dfdff563",
   "galleryStyle": "unlettered native game frame, 16:9",
   "heroStyle": "repository cover: original editorial typography and elevation line beside native gameplay frame, 3:1",
   "outputs": {
@@ -14,36 +14,36 @@
         1920,
         640
       ],
-      "bytes": 335416,
-      "sha256": "da104d5555fe8beb4ea99f4833a3cde740e4bb1da348034cb6fe56c90ef9ac1d"
+      "bytes": 337328,
+      "sha256": "118eceac2e16d0580ec547b59841a64e1c26def7dfa1d39469b1a7062fbb755a"
     },
     "caruggi-downhill-hero.webp": {
       "size": [
         1920,
         640
       ],
-      "bytes": 152718,
-      "sha256": "fa11379b689c6b96a382c3bb60454270d3d61e14399515b6a3a4f19f440a029b"
+      "bytes": 153958,
+      "sha256": "805e2a6ff281b66478db2c53d4a31b226199a1fe83ca6ffca5fc5944fc9213e7"
     },
     "caruggi-downhill-gallery.webp": {
       "size": [
         1920,
         1080
       ],
-      "bytes": 333838,
-      "sha256": "2f723b98146add701bf4038f00ca7a0dfab8f1724e16461508e8bdd9959e4252"
+      "bytes": 335412,
+      "sha256": "980d088774f6285cbdca3afa016c9abc6804453b3be06311cbe1c369df266ede"
     },
     "caruggi-downhill-gallery.jpg": {
       "size": [
         1920,
         1080
       ],
-      "bytes": 704537,
-      "sha256": "a3c3ee84ff4b17159e3d3b89c02f96d0287b6bd78e193eb614445f43ab76d5b9"
+      "bytes": 708537,
+      "sha256": "46cd45988f11ce1fdaea5338a2bf5d3076017da994327c43b7181119dfdff563"
     }
   },
-  "capturePath": "docs/v3-qa/hero/egl-0735.jpg",
-  "gallerySourcePath": "docs/v3-qa/hero/egl-1710.jpg",
+  "capturePath": "docs/v4-qa/hero/egl-0735.jpg",
+  "gallerySourcePath": "docs/v4-qa/hero/egl-1710.jpg",
   "captureNativeSize": [
     1920,
     1080
@@ -58,13 +58,13 @@
   "coverImageLicense": "CC-BY-SA-4.0",
   "loading": {
     "path": "dist/assets/loading.webp",
-    "source": "docs/v3-qa/hero/egl-1585.jpg",
-    "description": "V3 1,585 m residential street, resized directly from final native rider frame.",
+    "source": "docs/v4-qa/hero/egl-1585.jpg",
+    "description": "Residential street, resized directly from native rider frame.",
     "size": [
       1280,
       720
     ],
-    "sha256": "675cb4ba17f1ba5241e25b088b1f263abefb17e5fd091e8c26f1ba42586871da",
-    "sourceSha256": "8ae888569c37625382db6612cd39721e24972c822787fef2f8a8809dff51e30f"
+    "sha256": "31859fec0b2c6e49d34c7dbdba2cfdbc1a2673e2727081ea51b858e695253d01",
+    "sourceSha256": "70d09d85a49831fb46bebe0628c99eb0ddfe69dd6a5f6d6df3903264c69c92b2"
   }
 }

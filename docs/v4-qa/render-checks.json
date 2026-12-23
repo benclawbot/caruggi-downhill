@@ -1,0 +1,134 @@
+{
+  "visualSources": {
+    "vendor/three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
+    "js/brake-hand.js": "a57c3572fc7cedc07411aa69ac586a6864049a52ec0ac99b82033e9a9371f04d",
+    "js/building-kit.js": "4dd9e8f21c3b831aa133769f8c56815f4433512314495cd9d90546d81a167999",
+    "js/closed-buildings.js": "d6feae540159dd3f84f98e929be1ced9486c1ab1136603e3ca47aa1ec533acc4",
+    "js/cockpit.js": "c835931cb038bcd1bd03580329a253af1391458b8ac535aeb8756c62e54ce7f8",
+    "js/daylight.js": "39703155b31f2e98e4500c9b301d2b8c1114c20c5480fe9cbb2c8b2fff81838e",
+    "js/facade-palette.js": "1a74b1c9d9cc724e48f57bba53b2e38e8ce7dd9ddaf8a54796c65cc54b2ce5d8",
+    "js/helmet.js": "6413194c4b830255c772fe506937154bd3fefdfe369fabb8159f7f61a449e94e",
+    "js/hillside.js": "483240a48a93d28ac3a98b1f480446362ff1bc57a7c7ba39b569d960a742546c",
+    "js/landmarks.js": "927dbce0293e76bb27cac24dec95c78dae4091f8dc634f0a26cf2e2a354c2b1e",
+    "js/materials.js": "674a2cbacdc9f94670e211e4c93f7f21f98b977856ade21264d698dcd9615684",
+    "js/mesh.js": "f14255be0046c9f9adb6867e6726e523f31d049f4c1fe7f6a91dcc90f9802e41",
+    "js/optics.js": "f74a5df0d9d2bf8a36434e85a661b2f79d5c04bb78f148655b94b8ce85b34f0b",
+    "js/raster.js": "f2efc648183f6db3070c0407a364498e1567ffa7a70002cec1144c9e30f330c7",
+    "js/render.js": "aabcd71c74c86765d9b23a7a8370b2d66537a923ed54bd1b30a9dedd9c3d2f58",
+    "js/street-detail.js": "7f83339c0f3c76db478ab5d40c7fb9184ef40b226493d6b266064215d0fc3353",
+    "js/sunbake.js": "1978528a1627c23f9d4f02146bc3277bfa0b00ce577fec9ef46b440a7bd907fa",
+    "js/surface-detail.js": "f136c09ceae05f250f351da78eabf7305ae4d877ce1010938ef8b3d7e8a6ebf5",
+    "js/world.js": "0d3c7d061fea27c062e4df620c3164a61f8a33522825a9950985e4ab93295ef5",
+    "course.mjs": "df763b3ca54afeb8471626302d18cae1e83fd610ce3e4f6b838819202abcd446",
+    "physics.js": "70a2a594100cd59e298da51a2195ba7738a0143d0ba6b5c7a6b507e05f8cfe3f",
+    "assets/materials/manifest.json": "0772af028927fbb78e9291dfd76559ea319d816d4d94b1568ce15ad90629c017"
+  },
+  "pose": {
+    "872.7": {
+      "cameraError": 0.0,
+      "fov": 69,
+      "article": "tight hairpin, outer upper corner"
+    },
+    "884.8": {
+      "cameraError": 0.0,
+      "fov": 69,
+      "article": "second hairpin shell"
+    },
+    "1198.1": {
+      "cameraError": 0.0,
+      "fov": 70,
+      "article": "salmon townhouse, rear and roof"
+    },
+    "1198.2": {
+      "cameraError": 0.0,
+      "fov": 67,
+      "article": "salmon townhouse, end and return"
+    },
+    "2199": {
+      "cameraError": 0.0,
+      "fov": 64,
+      "article": "terminus east gable and roof"
+    },
+    "2200": {
+      "cameraError": 0.0,
+      "fov": 63,
+      "article": "terminus oblique from west"
+    }
+  },
+  "suites": {
+    "riding": {
+      "views": 10,
+      "size": [
+        1200,
+        675
+      ],
+      "mapsLoaded": 76,
+      "profile": "full",
+      "shaderStages": 42,
+      "programs": 21,
+      "draws": 5223
+    },
+    "hand-landscape": {
+      "views": 6,
+      "size": [
+        1600,
+        900
+      ],
+      "mapsLoaded": 76,
+      "profile": "full",
+      "shaderStages": 38,
+      "programs": 19,
+      "draws": 3459
+    },
+    "hand-portrait": {
+      "views": 6,
+      "size": [
+        520,
+        960
+      ],
+      "mapsLoaded": 76,
+      "profile": "compact",
+      "shaderStages": 38,
+      "programs": 19,
+      "draws": 3039
+    },
+    "inspection-v4": {
+      "views": 6,
+      "size": [
+        1100,
+        660
+      ],
+      "mapsLoaded": 76,
+      "profile": "full",
+      "shaderStages": 60,
+      "programs": 30,
+      "draws": 1481
+    },
+    "hero": {
+      "views": 4,
+      "size": [
+        1920,
+        1080
+      ],
+      "mapsLoaded": 76,
+      "profile": "full",
+      "shaderStages": 38,
+      "programs": 19,
+      "draws": 2247
+    }
+  },
+  "handRender": {
+    "closedLeverDegrees": 26.356,
+    "fixedCameraOpenReleaseIdenticalJPEG": true,
+    "matchingPartialDuringSqueezeAndReleaseIdenticalJPEG": true,
+    "matchedRigStudyPressure": [
+      0,
+      0.35,
+      0.72,
+      1,
+      0.35,
+      0
+    ]
+  },
+  "note": "Controlled rig and isolated architectural evidence are distinct from the ten rows in riding/. No physical GPU handset or real-world track survey is implied."
+}

@@ -1,3 +1,4 @@
+import {gatedWall,flatHouse} from './closed-buildings.js';
 import {facadeFinish,rossoWall} from './facade-palette.js';
 // Caruggi V2: four reference-led architectural sets, in world metres. The
 // course sampler and real level heights, not the perspective image, place them.
@@ -27,7 +28,7 @@ export const edgeSets=[
 ];
 // A main-world block whose center lies inside one of these runs is replaced.
 export function replacesStreetBlock(s,side){return s<62||edgeSets.some(([a,z,k])=>k===side&&s>=a&&s<z)}
-function startSet(b,from,to){
+function startSet(b,from,to,audit){
  const x0=6,x1=62.1,d=1.72,hw=s=>2.62+.98*Math.exp(-((s-30)**2)/190)+.12*Math.sin(s*.18);
  for(let j=0;x0+j*d<x1;j++){const a=x0+j*d,z=Math.min(x1,a+d),mid=(a+z)*.5;if(!own(a,from,to))continue;
   const y=q(mid).y,wall=(s,h,off=0)=>H(s,-1,.11+off,h),u=hw(a),v=hw(z);
@@ -52,7 +53,7 @@ function startSet(b,from,to){
  if(own(18,from,to)){
   const s=18,base=q(s).y,k=-1,off=4.65,ff=F(s),rr=R(s),O=W(s,k,off,base);
   const pt=(x,h,l)=>add(O,add(mul(ff,x),add([0,h,0],mul(rr,l))));
-  b.box('plaster',pt(-2,2.22,0),mul(ff,6.5),[0,2.25,0],mul(rr,1.75),0xb9ab97);
+  const spec={P:(x,z,y)=>pt(-2+x,y,z),w:6.5,d:1.75,bottom:-.03,eave:4.47,color:0xb9ab97};flatHouse(b,spec);if(audit)audit('uplift station',spec);
   b.box('metal',pt(-1.97,4.53,0),mul(ff,6.7),[0,.085,0],mul(rr,1.97),0x8e8e86);
   for(let j=0;j<6;j++){const x=-7.3+j*1.93;const f=(dx,h)=>pt(x+dx,h,1.77);b.quad('glass',f(-.76,2.7),f(.76,2.7),f(.76,3.93),f(-.76,3.93),0x728685,U(1.5,1.23));span(b,'metal',f(0,2.71),f(0,3.91),.025,0xb4b3a7);}
  }
@@ -89,7 +90,7 @@ function bankSet(b,a,z){
 }
 // Set piece: alternating terrace garden, physical doorway in real recess, arched
 // worn spring, tall masonry and occupied upper rim; house loads no imported video.
-function terraceSet(b,from,to,block){
+function terraceSet(b,from,to,block,audit){
  const [a,z,k,type]=block,hill=type==='olive'||type==='steps'||type==='close',rose=type==='rose';
  const lane=type==='close'?.23:type==='steps'?.33:hill?.40:.47,kind=hill?'rubble_wall':rose?'plaster_spalled':'plaster',seed=Math.round(a*11)+(k+1)*13,Rand=rand(seed),rh=[.93,1.3,2.08,.82,1.52,1.99];
  const wave=s=>.30*Math.sin(s*.073+seed)+.105*Math.cos(s*.24);
@@ -102,10 +103,17 @@ function terraceSet(b,from,to,block){
   const start=t; t=end;const i=ii++; if(end<from-1||start>to+1||len<.26)continue;
   const ms=(start+end)*.5,base=q(ms).y,rawTop=base+ht(ms),col=hill?([0xb3afa3,0x9da09a,0xbbb9a7,0xb0a599][i%4]):rose?rossoWall[i%4]:facadeFinish(q(ms).zone,Math.abs(Math.sin(seed*.37+(i+1)*3.74)*278.33)%1,.675,.364).wall;
   const gate=(hill?i%3===1:i%3!==0)&&len>4.65,center=start+len*(.44+.08*Math.sin(i*4.2)),cw=hill?.61:.69,breaks=gate?[start,center-cw,center+cw,end]:[start,end],top=gate?Math.max(rawTop,q(center).y+(hill?2.42:2.92)):rawTop;
+  // Give each independent parcel ONE construction volume. Preserve the old
+  // street's slight plan curvature, but extrude the rear face in the lot's
+  // stable direction so the back cannot fold across a tight corner.
+  if(own(ms,from,to)){const Rm=R(ms),stable=(t,dep,y)=>{if(dep<=.40)return P0(t,dep,y);const p=P0(t,.40,y);return [p[0]+k*Rm[0]*(dep-.40),y,p[2]+k*Rm[2]*(dep-.40)]};
+   const ground=q(center).y+.069,y=ground+(hill?.25:.070),g=gate?{x:center,r:cw,floor:y,spring:y+(hill?1.67:2),rise:hill?.17:.53,depth:.37,n:13,doorColor:hill?0xb1afa0:0xc9bfae,doorUV:atlasUV(hill?(i%2?1:0):(i%3?0:3),2,2,.005),glassUV:atlasUV(i%4,2,2,.005)}:null;
+   const spec={a:start,z:end,O:stable,bottom:t=>Math.min(q(t).y-.18,gate?y-.33:Infinity),high:t=>top+.04*Math.sin(t*.72),depth:hill?.44:3.21+((i+seed)%4)*.35,roofRise:hill?0:1.0,wall:kind,color:col,roof:i%2?0xae7c61:0xc28f76,gate:g,style:hill?'retaining':'house'};
+   gatedWall(b,spec);if(audit)audit('street parcel',spec);
+  }
   for(let m=1;m<breaks.length;m++){if(gate&&m===2)continue;let first=breaks[m-1],last=breaks[m],step=1.38,count=Math.ceil((last-first)/step);
    for(let j=0;j<count;j++){let t0=first+(last-first)*j/count,t1=first+(last-first)*(j+1)/count;if(!own(t0,from,to))continue;
     const y0=q(t0).y-.12,y1=q(t1).y-.12,T0=top+.04*Math.sin(t0*.72),T1=top+.04*Math.sin(t1*.72),uv=[t0*.92,y0,t1*.92,y1,t1*.92,T1,t0*.92,T0];
-    b.quad(kind,P0(t0,0,y0),P0(t1,0,y1),P0(t1,0,T1),P0(t0,0,T0),col,uv,[.68,.66,.96,1]);
     if(!hill){const h0=.56+.08*Math.sin(t0*.63),h1=.56+.08*Math.sin(t1*.63);b.quad('plaster',P0(t0,-.024,y0),P0(t1,-.024,y1),P0(t1,-.024,y1+h1),P0(t0,-.024,y0+h0),0x978f80,U(t1-t0,.58,t0*.91,0));}
     const depth=.37,cap=.083;b.quad('stair',P0(t0,-.042,T0-cap),P0(t1,-.042,T1-cap),P0(t1,-.042,T1+.028),P0(t0,-.042,T0+.028),0xc0b5a2,U(t1-t0,.12));
     b.quad('stair',P0(t0,-.042,T0+.028),P0(t1,-.042,T1+.028),P0(t1,depth,T1+.016),P0(t0,depth,T0+.016),0xc6b9a5,U(t1-t0,depth+.042));
@@ -123,13 +131,8 @@ function terraceSet(b,from,to,block){
    // Cut out the stone/plaster arch, reveal lintel stone thickness and the deep cool return.
    const recess=.37,H=(ss,offset,h)=>P0(ss,offset,h),N=13;
    for(let n=0;n<N;n++){const i0=PI*n/N,i1=PI*(n+1)/N;const arc0=(t,off,rad=0)=>H(center+(cw+rad)*Math.cos(t),off,level+opening+(arch+rad)*Math.sin(t));const x=center+cw*Math.cos(i0),xx=center+cw*Math.cos(i1);
-    b.quad(kind,arc0(i0,0),arc0(i1,0),H(xx,0,top),H(x,0,top),col,U(Math.abs(x-xx),Math.max(.1,top-level-opening)));
-    b.quad('stair',arc0(i0,-.023),arc0(i1,-.023),arc0(i1,recess),arc0(i0,recess),0x958777,U(.15,recess));b.quad('stair',arc0(i0+.003,-.034),arc0(i1-.003,-.034),arc0(i1-.003,-.034,.098),arc0(i0+.003,-.034,.098),0xc9b8a3,U(.16,.098));
-    // Dark fanlight has real upper arch reveal.
-    b.quad('glass',H(center,recess,level+opening-.004),arc0(i0,recess),arc0(i1,recess),H(center,recess,level+opening-.004),0x5e665a,U(cw,arch));
+    b.quad('stair',arc0(i0+.003,-.034),arc0(i1-.003,-.034),arc0(i1-.003,-.034,.098),arc0(i0+.003,-.034,.098),0xc9b8a3,U(.16,.098));
    }
-   for(const sign of [-1,1]){let t=center+cw*sign; b.quad('stair',H(t,0,ground-.1),H(t,recess,ground-.1),H(t,recess,level+opening),H(t,0,level+opening),0xaca18c,U(recess,opening));}
-   b.quad('door',H(center-cw,recess,level),H(center+cw,recess,level),H(center+cw,recess,level+opening),H(center-cw,recess,level+opening),hill?0xa2a397:0xc2bcb0,atlasUV(hill?(i%2?1:0):(i%3?0:3),2,2,.005));
    // Three real shallow steps recessed into a garden dwelling. Their outside edge never enters the track.
    const ct=hill?3:1;for(let n=0;n<ct;n++){const t=ground+(level-ground)*(n+1)/ct,x=-.088+n*.13,d=.15;const A=H(center-cw-.095,x,t),Z=H(center+cw+.09,x,t),D=H(center-cw-.10,x+d,t),C=H(center+cw+.09,x+d,t);
     b.quad('flagstone',A,Z,C,D,0xcac1a9,U(cw*2+.18,.15));b.quad('stair',add(A,[0,-.12,0]),add(Z,[0,-.12,0]),Z,A,0xaaa291,U(cw*2+.18,.12));}
@@ -141,9 +144,8 @@ function terraceSet(b,from,to,block){
     stoneLeaf(b,ms+.4,k,sideOffset(ms)+.97,top-.12,2.6+(i%3)*.33,1.24+.35*(i%3),3,.30);if(i%4===2)stoneLeaf(b,ms-.9,k,sideOffset(ms)+2.7,top-.10,3.99,4.10,2,.36);
     if(i%3===0){const l=sideOffset(ms)+.28,bot=top+.03;for(let j=-2;j<=2;j++){const u=ms+j*.47;span(b,'metal',W(u,k,l,bot-.13),W(u,k,l,bot+.76),.016,0x757868,6)}span(b,'metal',W(ms-.96,k,l,bot+.70),W(ms+.96,k,l,bot+.70),.027,0x81816f);}
    }else if(!hill){
-    // Real upper facade and a set-back roof, not a blank termination behind a decal.
-    const fc=sideOffset(ms),Y=top+.052,back=2.37,lo=q(ms).y;
-    b.quad('roof',W(start,k,fc,Y),W(end,k,fc,Y),W(end,k,fc+back,Y+1.0),W(start,k,fc+back,Y+1.0),0xbf9b84,U(len,2.55));
+    // The connected sloping roof is part of the audited structural envelope.
+    const fc=sideOffset(ms),Y=top+.052;
     span(b,'metal',W(start,k,fc-.045,Y-.012),W(end,k,fc-.045,Y-.012),.043,0x717873,7);
     const st=ms+Math.min(len*.22,2.1),winH=1.17,winW=1.11,op=top-.45;
     b.quad('window',W(st-winW/2,k,sideOffset(st)-.042,op-winH),W(st+winW/2,k,sideOffset(st)-.042,op-winH),W(st+winW/2,k,sideOffset(st)-.042,op),W(st-winW/2,k,sideOffset(st)-.042,op),0xf7f3e9,atlasUV((i+2)%4,2,2));
@@ -153,7 +155,7 @@ function terraceSet(b,from,to,block){
   }
  }
 }
-export function addStreetDetail(b,from,to){
- if(to>5&&from<63)startSet(b,from,to); if(to>420&&from<466)bankSet(b,from,to);
- for(const row of edgeSets){if(row[0]<to+1&&row[1]>from-1)terraceSet(b,from,to,row);}
+export function addStreetDetail(b,from,to,audit=null){
+ if(to>5&&from<63)startSet(b,from,to,audit); if(to>420&&from<466)bankSet(b,from,to);
+ for(const row of edgeSets){if(row[0]<to+1&&row[1]>from-1)terraceSet(b,from,to,row,audit);}
 }

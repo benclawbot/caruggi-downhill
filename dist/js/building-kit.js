@@ -1,5 +1,6 @@
 // Original measured-in-metres, modular Genoese palazzi. Holes are omitted from
 // the street wall, not covered by a painted "hole": window glass is behind jambs.
+import {streetShell} from './closed-buildings.js';
 import {sampleCourse} from '../course.mjs';
 import {add,sub,mul,unit,rand,mix} from './mesh.js';
 import {atlasUV} from './materials.js';
@@ -9,7 +10,8 @@ const station=s=>{const q=sampleCourse(s);if(q.s===s)return q;const t=s-q.s;retu
 const loc=(s,d,y)=>{const v=station(s);return[v.x+v.rx*d,y,v.z+v.rz*d]};
 function panel(b,k,a,z,t,h,C,U,sh=null){b.quad(k,a,z,t,h,C,U,sh)}
 function rod(b,k,o,e,r,c,n=4){b.cyl(k,o,e,r,r,c,n)}
-export function addStreetBuilding(b,a,z,side,l,theme){
+export function addStreetBuilding(b,a,z,side,l,theme,audit=null){
+ const bays=[];
  const metrics={start:a,end:z,side,offset:l,theme,openings:0,doors:0,shutters:0,tiltedPanels:0,hinges:0,balconies:0};
  const m=(a+z)/2,len=z-a,Q=sampleCourse(m),isPal=theme==='square'||theme==='finish',inside=theme==='caruggi'||theme==='tunnel',resident=theme==='residential';
  const rr=rand((Math.round(a*17)*1103+Math.round(z/2)*41+side*89)>>>0),K=side,d=side*l;
@@ -19,35 +21,26 @@ export function addStreetBuilding(b,a,z,side,l,theme){
 
  const glass=[0xf5efe5,0xf1ebde,0xf0efe6,0xf6f1e7][Math.floor(rr()*4)],wall=rr()>.54?'plaster_spalled':'plaster',cap=seed>.79?'stone':'stair',salt=rr()*27;
  const full=Math.max(2,Math.round(len/(2.75+rr()*.31))),pitch=len/full,door=Math.floor(rr()*full),phase=rr();
- const O=(s,e,y)=>loc(s,d+K*e,y),axis=(s)=>{let q=sampleCourse(s);return {x:[Math.sin(q.heading),0,-Math.cos(q.heading)],r:[q.rx*K,0,q.rz*K]}}; 
+ const O=(s,e,y)=>{if(e<=.39)return loc(s,d+K*e,y);const p=loc(s,d+K*.39,y),extra=(e-.39)*K;return [p[0]+Q.rx*extra,p[1],p[2]+Q.rz*extra]},axis=(s)=>{let q=sampleCourse(s);return {x:[Math.sin(q.heading),0,-Math.cos(q.heading)],r:[q.rx*K,0,q.rz*K]}}; 
  const fQ=(mat,x,z,e,y,h,c,stain=true)=>{if(z-x<.001||h-y<.001)return;b.quad(mat,O(x,e,y),O(z,e,y),O(z,e,h),O(x,e,h),c,(mat==='plaster'||mat==='plaster_spalled')?UV((x+salt)*finish.grainScale,(y+finish.grainOrigin)*finish.grainScale,(z+salt)*finish.grainScale,(h+finish.grainOrigin)*finish.grainScale):UV(x+salt,y,z+salt,h),stain?[.88,.89,1,1]:null)};
  const box=(key,s,e,y,w,h,t,col)=>{const v=axis(s);b.box(key,O(s,e,y),mul(v.x,w*.5),[0,h*.5,0],mul(v.r,t*.5),col)};
  const cornice=(y,th,proj,color,key='stair')=>{const zz=z-.006,aa=a+.006,at=y+th;
   b.quad(key,O(aa,-proj,y),O(zz,-proj,y),O(zz,-proj,at),O(aa,-proj,at),color,UV(0,0,len,th));b.quad(key,O(aa,-.006,y+.03),O(zz,-.006,y+.03),O(zz,-proj,y),O(aa,-proj,y),0xb9ac95,UV(0,0,len,proj));b.quad(key,O(aa,-proj,at),O(zz,-proj,at),O(zz,.03,at+.02),O(aa,.03,at+.02),color,UV(0,0,len,proj));};
  // Irregular side walls and pitched tile roofs; occasionally a corniced rooftop stairwell.
- for(const t of [a,z]){b.quad('farFacade',O(t,0,bot),O(t,depth,bot),O(t,depth,top),O(t,0,top),chrom,UV(0,0,depth,top-bot),[.69,.70,.96,.93])}
- fQ('farFacade',a,z,depth,bot,top,chrom); const roofRise=.60+rr()*1.30,spine=depth*(.36+rr()*.21),style=rr(),ridgeRise=(style<.15?.31:roofRise),roofTint=roofTints[Math.floor(rr()*roofTints.length)];
- for(const [e,lower] of [[-.19,top+.09],[depth+.20,top+(style>.78?.53:.09)]]){b.quad('roof',O(a-.06,e,lower),O(z+.06,e,lower),O(z+.06,spine,top+ridgeRise),O(a-.06,spine,top+ridgeRise),roofTint,UV(salt,0,salt+len,Math.abs(spine-e)));}
- for(const t of [a,z])b.quad('plaster',O(t,-.16,top+.08),O(t,depth+.16,top+.08),O(t,spine,top+ridgeRise-.016),O(t,spine,top+ridgeRise-.016),chrom,UV(0,0,depth,ridgeRise));
+ const roofRise=.60+rr()*1.30,spine=depth*(.36+rr()*.21),style=rr(),ridgeRise=(style<.15?.31:roofRise),roofTint=roofTints[Math.floor(rr()*roofTints.length)];
  if(seed>.53&&len>5){const unit=m+(phase-.5)*len*.59,y=top+ridgeRise*.81;box('brick',unit,spine,y+.365,.39,.89,.47,0xad8571);box('roof',unit,spine,y+.87,.55,.105,.64,0xb4896a);if(seed>.84){const Y=top+.25;box('plaster',m-len*.27,depth*.63,Y+.29,1.25,.65,1.08,0xc8baa3);box('roof',m-len*.27,depth*.63,Y+.68,1.43,.125,1.26,roofTint)}}
  const corn=inside?.13:isPal?.29:.20;cornice(top-.28,.11,corn*.72,trim);cornice(top-.112,.105,corn,trim);if(isPal||phase>.55)cornice(base+floor-.085,.082,isPal?.16:.087,trim);
  rod(b,'metal',O(a,-corn-.04,top-.024),O(z,-corn-.04,top-.024),.046,0x858779,6);
  // Distinct per-bay variation while window apertures remain coherent within a facade.
  for(let j=0;j<full;j++){
   const x=a+j*pitch,zj=a+(j+1)*pitch,s=(x+zj)*.5+(.035*Math.sin(j*3.74+salt)),w=Math.min((isPal?1.49:1.18)+rr()*.22,pitch*.53);
-  let prev=bot;for(let row=0;row<rows;row++){
+  const bay={x,e:zj,holes:[]};bays.push(bay);for(let row=0;row<rows;row++){
    const cell=(j*11+row*7+Math.round(seed*39))%19,doorHere=row===0&&j===door,gy=sampleCourse(s).y,low=doorHere?gy+.105:base+row*floor+(isPal?.70:.55)+(row===0?.24:0)+.035*Math.sin(j*2.23),
    tall=doorHere?Math.min(isPal?2.87:2.59,base+floor+.06-low):(isPal?1.82:1.53)+.15*Math.sin(row*.64+phase)+rr()*.12,
    wide=doorHere?Math.min(pitch*.70,isPal?1.68:1.43):w,hi=low+tall,L=s-wide*.5,R=s+wide*.5,back=doorHere?.25+seed*.12:.135+seed*.10;
-   fQ(wall,x,zj,0,prev,low,chrom);fQ(wall,x,L,0,low,hi,chrom);fQ(wall,R,zj,0,low,hi,chrom);prev=hi;
-   // Return walls darken into a real reveal: four surfaces, independent stone grain directions.
-   const mat=doorHere?cap:'plaster',rc=doorHere?trim:0xc2b49f;
-   b.quad(mat,O(L,0,low),O(L,back,low),O(L,back,hi),O(L,0,hi),rc,UV(0,0,back,tall),[.91,.60,.65,1]);
-   b.quad(mat,O(R,back,low),O(R,0,low),O(R,0,hi),O(R,back,hi),rc,UV(0,0,back,tall),[.62,.91,1,.68]);
-   b.quad(mat,O(L,0,hi),O(R,0,hi),O(R,back,hi),O(L,back,hi),0xb8b09b,UV(0,0,wide,back),[.92,.91,.62,.61]);
-   b.quad('stair',O(L,-.029,low),O(R,-.029,low),O(R,back,low+.027),O(L,back,low+.027),trim,UV(0,0,wide,back+.029));
+   const opening={L,R,lo:low,hi,d:back,door:doorHere,atlas:null};bay.holes.push(opening);
    if(doorHere){metrics.doors++;
-    const uv=atlasUV((Math.floor(seed*4)+j)%4,2,2,.006);b.quad('door',O(L,back,low+.025),O(R,back,low+.025),O(R,back,hi),O(L,back,hi),0xfff2de,uv);
+    opening.atlas=atlasUV((Math.floor(seed*4)+j)%4,2,2,.006);
     // Piers, modest lintel cap, frequently a 3-pane transom and recessed door furniture.
     const jamb=isPal?.126:.097;for(const n of [-1,1]){let t=s+(wide*.5+jamb*.5)*n;box(cap,t,-.058,(low+hi)*.5,jamb,tall+.03,.13,trim);if(isPal||cell%3===1){box(cap,t,-.084,low+.15,jamb+.055,.33,.17,trim);box(cap,t,-.08,hi-.12,jamb+.04,.19,.145,trim)}}
     box(cap,s,-.063,hi+.105,wide+2*jamb+.12,.17,.18,trim);box('flagstone',s,-.113,gy+.046,wide+.25,.128,.32,0xc9baa2);
@@ -56,7 +49,7 @@ export function addStreetBuilding(b,a,z,side,l,theme){
     const hand=s+wide*.30;rod(b,'metal',O(hand,back-.072,low+.89),O(hand,back-.072,low+1.087),.020,0xad9b75,5);continue
    }
    metrics.openings++;const inGlass=atlasUV((Math.floor(seed*4)+j+row)%4,2,2,.006);
-   b.quad('window_inset',O(L,back,low),O(R,back,low),O(R,back,hi),O(L,back,hi),glass,inGlass);
+   opening.atlas=inGlass;
    // A physical timber casement (double single-light) and projecting bevel/drip on sill.
    if(row<2||isPal&&row===2){fQ('wood',s-.020,s+.020,back-.029,low+.014,hi-.014,0xc1b9a3,false);fQ('wood',L+.013,R-.013,back-.031,low+tall*.57,low+tall*.57+.033,0xbdb5a3,false)}
    const out=isPal?.17:.126;box(cap,s,-out*.43,low-.051,wide+.20,.096,out+.09,trim);
@@ -93,7 +86,7 @@ export function addStreetBuilding(b,a,z,side,l,theme){
      if((cell+n)%3===1){const A=BB(t,e,.09),Z=BB(t,e,.66),C=BB(t+.042,e-.031,.33);rod(b,'metal',A,C,.010,0x58605b,4);rod(b,'metal',C,Z,.010,0x58605b,4)}else rod(b,'metal',BB(t,e,.09),BB(t,e,.67),.011,0x616760,4)}
    }
   }
-  fQ(wall,x,zj,0,prev,top,chrom);
+
  }
  // Independent downpipe elbows, stand-offs, erosion around a plinth and entrances.
  const pipeS=a+.21,yy=sampleCourse(pipeS).y,at=(t,e,h)=>O(t,e,h),color=0x8b8b7c;
@@ -101,5 +94,7 @@ export function addStreetBuilding(b,a,z,side,l,theme){
  for(let row=0;row<rows;row++){const h=base+.57+row*floor;box('metal',pipeS,-.081,h,.12,.035,.155,0x777d73)}
  if((seed>.70||isPal)&&len>6){let e=z-.31,H=sampleCourse(e).y;box('paint',e,-.054,H+.73,.33,.46,.09,0xabaa98);box('metal',e+.09,-.114,H+.70,.021,.076,.015,0x777568)}
  if(seed>.34){const xx=z-.68,sz=cl(len*.28,.8,1.78),gy=sampleCourse(xx).y;b.quad('wear',O(xx-sz*.5,-.038,gy+.09),O(xx+sz*.5,-.038,gy+.09),O(xx+sz*.5,-.038,gy+.99),O(xx-sz*.5,-.038,gy+.99),0xbfb5a6,atlasUV(Math.floor(seed*4)%4,4,1,.006));}
+ const spec={a,z,side,offset:l,O,bays,depth,bot,top,spine,ridgeRise,stepped:style>.78,roofTint,chrom,wall,grain:finish,salt,cap,trim,glass};
+ streetShell(audit?.shell||b,spec);if(audit)audit.spec=spec;
  return metrics;
 }

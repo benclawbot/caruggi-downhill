@@ -1,3 +1,4 @@
+import {hipHouse} from './closed-buildings.js';
 import {skyline} from './facade-palette.js';
 import * as T from '../vendor/three.module.min.js';
 import {length as courseLength,sampleCourse,samples} from '../course.mjs';
@@ -23,10 +24,12 @@ vec3 photo=texture2D(harbor,clamp(uv,0.,1.)).rgb;c=mix(c,photo,hasHarbor*edge);g
 #include <tonemapping_fragment>
 #include <colorspace_fragment>
 }`;
-function farTown(mats){let r=rand(19847),bins=new Map(),points=samples.filter((_,i)=>i%20===0).map(q=>[q.x,q.y,q.z]);let x0=Math.min(...points.map(p=>p[0]))-170,x1=Math.max(...points.map(p=>p[0]))+170,z0=Math.min(...points.map(p=>p[2]))-170,z1=Math.max(...points.map(p=>p[2]))+170;const nearest=(x,z)=>{let ds=Infinity,q=null;for(let p of points){let d=(x-p[0])**2+(z-p[2])**2;if(d<ds){ds=d;q=p}}return [Math.sqrt(ds),q[1]-.038*(x-q[0])+.096*(z-q[2])]};
+export function farTown(mats,audit=null){let r=rand(19847),bins=new Map(),points=samples.filter((_,i)=>i%20===0).map(q=>[q.x,q.y,q.z]);let x0=Math.min(...points.map(p=>p[0]))-170,x1=Math.max(...points.map(p=>p[0]))+170,z0=Math.min(...points.map(p=>p[2]))-170,z1=Math.max(...points.map(p=>p[2]))+170;const nearest=(x,z)=>{let ds=Infinity,q=null;for(let p of points){let d=(x-p[0])**2+(z-p[2])**2;if(d<ds){ds=d;q=p}}return [Math.sqrt(ds),q[1]-.038*(x-q[0])+.096*(z-q[2])]};
  const batchAt=(x,z)=>{let key=Math.floor(x/110)+','+Math.floor(z/110);let b=bins.get(key);if(!b)bins.set(key,b=new Batch());return b};const garden=makeHillside({points,batchAt,bounds:[x0,x1,z0,z1]});
  let pal=skyline;for(let x=x0;x<x1;x+=23){for(let z=z0;z<z1;z+=22){let cx=x+r()*9,cz=z+r()*10,[d,h]=nearest(cx,cz);if(d<22||d>170)continue;const bin=(Math.floor(cx/110))+','+Math.floor(cz/110);let b=bins.get(bin);if(!b)bins.set(bin,b=new Batch());let sx=4+r()*5,sz=3.9+r()*5.3,yt=clamp(r()*13+5,5,17.5),rot=(r()-.5)*.80,co=Math.cos(rot),si=Math.sin(rot);const p=(xx,zz,yy)=>[cx+co*xx-si*zz,h+yy-5,cz+si*xx+co*zz];if(r()>.19){let col=pal[Math.floor(r()*pal.length)],rr=[co*sx,0,si*sx],ff=[-si*sz,0,co*sz],baseTop=yt-1,hip=Math.min(sx*.42,sz*.55),rise=1.05+r()*1.55,red=r()>.55?0xcb997b:0xbd917b;
- b.box('farFacade',[cx,h+yt/2-11,cz],rr,[0,yt/2+5,0],ff,col);b.box('stone',[cx,h+baseTop-5-.19,cz],rr.map(t=>t*1.024),[0,.115,0],ff.map(t=>t*1.028),0xc6b69a);for(let dir of [-1,1]){b.quad('roof',p(-sx,dir*sz,baseTop),p(sx,dir*sz,baseTop),p(sx-hip,0,baseTop+rise),p(-sx+hip,0,baseTop+rise),red,[0,0,sx*2,0,sx*2-hip,sz,hip,sz]);let a=p(dir*sx,-sz,baseTop),c=p(dir*sx,sz,baseTop),z=p(dir*(sx-hip),0,baseTop+rise);b.quad('roof',a,c,z,z,red,[0,0,sz*2,0,sz,hip,sz,hip]);}
+ const spec={P:p,w:sx,d:sz,bottom:-11,eave:baseTop,rise,hip,color:col,tiles:red};
+ hipHouse(b,spec);if(audit)audit(spec);
+ b.box('stone',[cx,h+baseTop-5-.19,cz],rr.map(t=>t*1.024),[0,.115,0],ff.map(t=>t*1.028),0xc6b69a);
  if(r()>.45)b.box('brick',p((r()-.5)*sx,.1,baseTop+rise+.30),[.38,0,0],[0,.45,0],[0,0,.28],0xb68b71);if(yt>13&&r()>.5){let aa=p((r()-.5)*sx,.1,baseTop+rise),bb=[aa[0],aa[1]+1.24,aa[2]];b.cyl('metal',aa,bb,.022,.018,0x777567,4);}
  }else{garden(b,cx,cz,d)}
  r(); // preserve the established parcel/building distribution from the V1.1 seed

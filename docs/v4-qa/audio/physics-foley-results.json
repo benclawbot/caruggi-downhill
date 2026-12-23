@@ -1,0 +1,130 @@
+{
+  "method": "Real CC0 recordings decoded by native Web Audio at each output rate. Actual fixed-step BikePhysics route trace scheduled into native Web Audio, full stereo master and independent source-bus taps. Gravel vs asphalt is the explicitly substituted controlled surface fixture, not a claim of a gravel stage. No physical Android loudspeaker assessment.",
+  "sourceSha256": {
+    "dist/audio.js": "e99e1d40907e874582d20ddeaf9a0080d6528e449a76871cd836e2771090fc06",
+    "dist/assets/audio/mtb-field-bank.wav": "6c6f6e83be3e2ff8847e6501ef3bf3976d1e2983230c368d9e252424f49c7268",
+    "dist/assets/audio/mtb-field-cues.js": "a0e66da582a672405eb63b4a3dd4b1faf1d5ceb53ce2a612aad783e9d0a2cebb",
+    "dist/physics.js": "70a2a594100cd59e298da51a2195ba7738a0143d0ba6b5c7a6b507e05f8cfe3f",
+    "dist/course.mjs": "df763b3ca54afeb8471626302d18cae1e83fd610ce3e4f6b838819202abcd446",
+    "tests/ride-pilot.mjs": "efdf606d7637d3f36bdfce08bdee77bd13b4e1e6b9301c02d5210fca3620f622"
+  },
+  "highSpeedTrace": {
+    "time": 27.75,
+    "station": 349.77,
+    "kmh": 79.42
+  },
+  "hardLanding": {
+    "type": "land",
+    "s": 756.6908911110909,
+    "time": 56.708333333330756,
+    "verticalSpeed": 8.00540413900026,
+    "airtime": 1.274999999999998,
+    "height": 2.8077087450343754
+  },
+  "softLanding": {
+    "type": "land",
+    "s": 16.172322509245433,
+    "time": 3.8666666666666556,
+    "verticalSpeed": 1.678174154953747,
+    "airtime": 0.33333333333333354,
+    "height": 0.10041130314300517
+  },
+  "sampleRates": [
+    {
+      "sampleRate": 44100,
+      "rotorOnRms": 0.08840131074636205,
+      "rotorBeforeBrakeRms": 0,
+      "tireScrubOnRms": 0.03313550417857693,
+      "brakeFullMixDifferenceRms": 0.07765793232380844,
+      "leverEvents": [
+        "leverOn",
+        "leverOff"
+      ],
+      "frontRms": 0.07330319356397619,
+      "rearRms": 0.071726987167943,
+      "firstAxleSeparationMs": 42.63370582151142,
+      "realFrontEvents": 21,
+      "realRearEvents": 22,
+      "chainRms": 0.012456991699336012,
+      "suspensionRms": 0.0020170638763832723,
+      "midAirSuspensionRms": 0,
+      "midAirWindRms": 0.08099123747272453,
+      "midAirAxleRms": 0,
+      "midAirRotorRms": 0,
+      "midAirGritRms": 0,
+      "hardLandingRms": 0.17672103182962332,
+      "softLandingRms": 0.07575979455353762,
+      "unweightRms": 0.03774359321639436,
+      "gravelFixtureRms": 0.13328880250498343,
+      "asphaltFixtureRms": 0.001861008637759774,
+      "highSpeedStereoDifferenceRms": 0.09709220374793946,
+      "highSpeedRms": 0.14493388225460013,
+      "maxNativeOutputPeak": 0.6841158270835876,
+      "maxAdjacentChange": 0.3479057929944247
+    },
+    {
+      "sampleRate": 48000,
+      "rotorOnRms": 0.08760372196684775,
+      "rotorBeforeBrakeRms": 0,
+      "tireScrubOnRms": 0.03310687853651014,
+      "brakeFullMixDifferenceRms": 0.07695212476723208,
+      "leverEvents": [
+        "leverOn",
+        "leverOff"
+      ],
+      "frontRms": 0.07347749176616838,
+      "rearRms": 0.07192632517548504,
+      "firstAxleSeparationMs": 42.63370582151142,
+      "realFrontEvents": 21,
+      "realRearEvents": 22,
+      "chainRms": 0.012700469673219892,
+      "suspensionRms": 0.0020769222544661,
+      "midAirSuspensionRms": 0,
+      "midAirWindRms": 0.07953284306062322,
+      "midAirAxleRms": 0,
+      "midAirRotorRms": 0,
+      "midAirGritRms": 0,
+      "hardLandingRms": 0.1782180565270483,
+      "softLandingRms": 0.07648702299593309,
+      "unweightRms": 0.037226699801823755,
+      "gravelFixtureRms": 0.13333103240712546,
+      "asphaltFixtureRms": 0.0018616231556045644,
+      "highSpeedStereoDifferenceRms": 0.09592629616548358,
+      "highSpeedRms": 0.14513952365054933,
+      "maxNativeOutputPeak": 0.8134178519248962,
+      "maxAdjacentChange": 0.33253151923418045
+    },
+    {
+      "sampleRate": 96000,
+      "rotorOnRms": 0.08832266121746732,
+      "rotorBeforeBrakeRms": 0,
+      "tireScrubOnRms": 0.033499900141998745,
+      "brakeFullMixDifferenceRms": 0.07734476630918016,
+      "leverEvents": [
+        "leverOn",
+        "leverOff"
+      ],
+      "frontRms": 0.07366637260280917,
+      "rearRms": 0.07198635684913939,
+      "firstAxleSeparationMs": 42.63370582151142,
+      "realFrontEvents": 21,
+      "realRearEvents": 22,
+      "chainRms": 0.012697844257087962,
+      "suspensionRms": 0.001769778205436772,
+      "midAirSuspensionRms": 0,
+      "midAirWindRms": 0.07130719411074629,
+      "midAirAxleRms": 0,
+      "midAirRotorRms": 0,
+      "midAirGritRms": 0,
+      "hardLandingRms": 0.17780367585526868,
+      "softLandingRms": 0.0765478594655834,
+      "unweightRms": 0.028115037386046766,
+      "gravelFixtureRms": 0.13422191076392823,
+      "asphaltFixtureRms": 0.0018739530603407442,
+      "highSpeedStereoDifferenceRms": 0.08586676546014659,
+      "highSpeedRms": 0.14050113229174285,
+      "maxNativeOutputPeak": 0.7027781009674072,
+      "maxAdjacentChange": 0.18539265543222427
+    }
+  ]
+}
